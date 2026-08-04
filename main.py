@@ -72,7 +72,6 @@ class Player:
         self.role_id: int | None = None
         self.explore_i = 0
         self.local_stage = 0
-        self.pave_home = False  # after placing a harvester, pave while walking home
 
     def run(self, ct: Controller) -> None:
         etype = ct.get_entity_type()
@@ -245,33 +244,6 @@ class Player:
         if ct.can_build_conveyor(conv_pos, facing):
             ct.build_conveyor(conv_pos, facing)
             ct.write_store(SLOT_CONVEYOR_COUNT, ct.read_store(SLOT_CONVEYOR_COUNT) + 1)
-
-    def _pave_step_toward_core(self, ct: Controller) -> bool:
-        """Lay one conveyor on / toward the next tile closer to the core."""
-        if self.core_pos is None:
-            return False
-        if ct.read_store(SLOT_CONVEYOR_COUNT) >= MAX_CONVEYORS:
-            return False
-        if ct.get_global_resources() < ct.get_conveyor_cost() + 10:
-            return False
-        pos = ct.get_position()
-        facing = nearest_cardinal(pos.direction_to(self.core_pos))
-        if facing == Direction.CENTRE:
-            return False
-        # Prefer paving the tile we stand on is impossible (occupied by us as bot
-        # but building under bot allows conveyors in some engines). Starter paves
-        # the *next* tile before moving onto it.
-        step = pos.add(facing)
-        if ct.is_tile_empty(step) and ct.can_build_conveyor(step, facing):
-            ct.build_conveyor(step, facing)
-            ct.write_store(SLOT_CONVEYOR_COUNT, ct.read_store(SLOT_CONVEYOR_COUNT) + 1)
-            return True
-        # Also try current tile if empty of buildings (bot may stand on empty).
-        if ct.get_tile_building_id(pos) is None and ct.can_build_conveyor(pos, facing):
-            ct.build_conveyor(pos, facing)
-            ct.write_store(SLOT_CONVEYOR_COUNT, ct.read_store(SLOT_CONVEYOR_COUNT) + 1)
-            return True
-        return False
 
     def _try_build_gunner(self, ct: Controller) -> bool:
         if ct.read_store(SLOT_HARVESTER_COUNT) < DEFENSE_HARVESTERS:
