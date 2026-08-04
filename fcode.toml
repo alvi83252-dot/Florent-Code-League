@@ -1,0 +1,4 @@
+bots_dir = "."
+maps_dir = "maps"
+replay = "replay.replay26"
+seed = 1
