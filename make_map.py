@@ -1,4 +1,4 @@
-"""Create a simple .map26 for local fcode testing."""
+"""Create a balanced .map26 for local fcode testing (more ore, fairer sides)."""
 
 from pathlib import Path
 
@@ -36,21 +36,15 @@ def encode_pos(x: int, y: int) -> bytes:
 
 
 def encode_tile_row(tiles: list[int]) -> bytes:
-    # proto3 packed repeated enum
     packed = b"".join(_varint(t) for t in tiles)
     return _len_delim(1, packed)
 
 
 def encode_core(cid: int, team: int, x: int, y: int) -> bytes:
-    body = b""
-    body += _int32(1, cid)
-    body += _int32(2, team)
-    body += _len_delim(3, encode_pos(x, y))
-    return body
+    return _int32(1, cid) + _int32(2, team) + _len_delim(3, encode_pos(x, y))
 
 
-def build_map(width: int = 24, height: int = 24) -> bytes:
-    # 2x2 core footprints with rotational symmetry.
+def build_map(width: int = 28, height: int = 28) -> bytes:
     core_a = (3, 3)
     core_b = (width - 5, height - 5)
 
@@ -64,17 +58,20 @@ def build_map(width: int = 24, height: int = 24) -> bytes:
         grid[y][0] = ENV_WALL
         grid[y][width - 1] = ENV_WALL
 
-    # Dense ore near each core so economy races are meaningful.
+    # Local ore near each core + mid contested ore (rotationally mirrored).
     ores = [
         (6, 4), (7, 4), (6, 5), (7, 5), (5, 6), (8, 5), (6, 7), (8, 6),
         (9, 4), (5, 5), (9, 7), (7, 8), (10, 5), (4, 7), (8, 8), (5, 8),
-        (11, 6), (6, 9), (10, 8), (9, 9),
+        (11, 6), (6, 9), (10, 8), (9, 9), (7, 6), (8, 7),
+        # mid band
+        (12, 10), (13, 11), (12, 12), (14, 10), (11, 13), (13, 13),
+        (14, 12), (12, 14), (15, 11), (11, 11),
     ]
     for x, y in ores:
-        if 0 <= x < width and 0 <= y < height:
+        if 0 < x < width - 1 and 0 < y < height - 1:
             grid[y][x] = ENV_ORE
         mx, my = width - 1 - x, height - 1 - y
-        if 0 <= mx < width and 0 <= my < height:
+        if 0 < mx < width - 1 and 0 < my < height - 1:
             grid[my][mx] = ENV_ORE
 
     for cx, cy in (core_a, core_b):
@@ -83,8 +80,6 @@ def build_map(width: int = 24, height: int = 24) -> bytes:
                 xx, yy = cx + dx, cy + dy
                 if 0 <= xx < width and 0 <= yy < height:
                     if dx in (0, 1) and dy in (0, 1):
-                        grid[yy][xx] = ENV_EMPTY
-                    elif grid[yy][xx] == ENV_WALL:
                         grid[yy][xx] = ENV_EMPTY
 
     rows = b"".join(_len_delim(3, encode_tile_row(grid[y])) for y in range(height))
