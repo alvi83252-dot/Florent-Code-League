@@ -1,0 +1,132 @@
+{
+  "candidate_replay_team": 0,
+  "candidate_side": "A",
+  "candidate_won": false,
+  "collected_at": "2026-08-09T12:52:59+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_counter_election/4d7cec9d-d14a-4f04-b1b3-10b819b89dfa/game_4.replay26",
+  "final_counts": [
+    {
+      "barrier": 5,
+      "builder": 5,
+      "conveyor": 90,
+      "gunner": 5,
+      "harvester": 14,
+      "sentinel": 1
+    },
+    {
+      "barrier": 5,
+      "builder": 4,
+      "conveyor": 77,
+      "core": 1,
+      "gunner": 8,
+      "harvester": 8,
+      "sentinel": 4
+    }
+  ],
+  "fires": [
+    200,
+    323
+  ],
+  "first_core_damage": [
+    131,
+    null
+  ],
+  "first_placement": [
+    {
+      "barrier": 65,
+      "builder": 0,
+      "conveyor": 8,
+      "gunner": 76,
+      "harvester": 6,
+      "sentinel": 505
+    },
+    {
+      "barrier": 62,
+      "builder": 0,
+      "conveyor": 8,
+      "gunner": 77,
+      "harvester": 6,
+      "sentinel": 234
+    }
+  ],
+  "game_number": 4,
+  "gate_job": "group-1-A",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          5,
+          5
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          18,
+          18
+        ],
+        "team": 1
+      }
+    ],
+    "height": 25,
+    "width": 25
+  },
+  "map_name": "drumlin",
+  "match_id": "4d7cec9d-d14a-4f04-b1b3-10b819b89dfa",
+  "placements": [
+    {
+      "barrier": 10,
+      "builder": 14,
+      "conveyor": 111,
+      "gunner": 18,
+      "harvester": 18,
+      "sentinel": 2
+    },
+    {
+      "barrier": 9,
+      "builder": 14,
+      "conveyor": 86,
+      "gunner": 15,
+      "harvester": 13,
+      "sentinel": 10
+    }
+  ],
+  "players": [
+    {
+      "ammo": 240,
+      "resources_collected": 14050,
+      "titanium": 7760,
+      "titanium_collected": 14050
+    },
+    {
+      "ammo": 230,
+      "resources_collected": 11800,
+      "titanium": 5473,
+      "titanium_collected": 11800
+    }
+  ],
+  "removals": [
+    {
+      "barrier": 5,
+      "builder": 9,
+      "conveyor": 21,
+      "core": 1,
+      "gunner": 13,
+      "harvester": 4,
+      "sentinel": 1
+    },
+    {
+      "barrier": 4,
+      "builder": 10,
+      "conveyor": 9,
+      "gunner": 7,
+      "harvester": 5,
+      "sentinel": 6
+    }
+  ],
+  "turns": 652,
+  "win_condition": "core_destroyed",
+  "winner": 1
+}

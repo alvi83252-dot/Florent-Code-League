@@ -1,0 +1,126 @@
+{
+  "collected_at": "2026-08-08T00:28:28+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v33_p3/9ea3a349-fe3a-42fb-8e4d-8f5cd1b6dddd/game_5.replay26",
+  "final_counts": [
+    {
+      "barrier": 1,
+      "builder": 2,
+      "conveyor": 7,
+      "gunner": 2,
+      "harvester": 1
+    },
+    {
+      "barrier": 13,
+      "builder": 9,
+      "conveyor": 121,
+      "core": 1,
+      "gunner": 15,
+      "harvester": 11,
+      "sentinel": 9
+    }
+  ],
+  "fires": [
+    0,
+    168
+  ],
+  "first_core_damage": [
+    422,
+    null
+  ],
+  "first_placement": [
+    {
+      "barrier": 435,
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 41,
+      "harvester": 5
+    },
+    {
+      "barrier": 37,
+      "builder": 0,
+      "conveyor": 9,
+      "gunner": 32,
+      "harvester": 7,
+      "sentinel": 243
+    }
+  ],
+  "game_number": 5,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          4,
+          4
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          18,
+          18
+        ],
+        "team": 1
+      }
+    ],
+    "height": 24,
+    "width": 24
+  },
+  "map_name": "saga",
+  "match_id": "9ea3a349-fe3a-42fb-8e4d-8f5cd1b6dddd",
+  "opponent_rank": 2,
+  "opponent_team_id": "3a7b78b8-5d79-4e55-94a3-7732fcaa4105",
+  "opponent_team_name": "Pantheon",
+  "own_replay_team": 0,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "barrier": 1,
+      "builder": 6,
+      "conveyor": 37,
+      "gunner": 4,
+      "harvester": 5
+    },
+    {
+      "barrier": 15,
+      "builder": 9,
+      "conveyor": 129,
+      "gunner": 15,
+      "harvester": 11,
+      "sentinel": 9
+    }
+  ],
+  "players": [
+    {
+      "ammo": 0,
+      "resources_collected": 420,
+      "titanium": 14,
+      "titanium_collected": 420
+    },
+    {
+      "ammo": 36,
+      "resources_collected": 7120,
+      "titanium": 191,
+      "titanium_collected": 7120
+    }
+  ],
+  "removals": [
+    {
+      "builder": 4,
+      "conveyor": 30,
+      "core": 1,
+      "gunner": 2,
+      "harvester": 4
+    },
+    {
+      "barrier": 2,
+      "conveyor": 8
+    }
+  ],
+  "replay_sha256": "04147e07d9678b053cb0067687b8511d81cb8ccf3d9f8a410dc33fd4a214e08d",
+  "turns": 477,
+  "winner": 1,
+  "winner_team_id": "3a7b78b8-5d79-4e55-94a3-7732fcaa4105",
+  "won": false
+}

@@ -1,0 +1,114 @@
+{
+  "collected_at": "2026-08-07T06:21:15+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/official_top10_v24/cf89a7dc-c6c1-4e60-9e95-48a2b2c7f2e5/game_1.replay26",
+  "final_counts": [
+    {
+      "builder": 5,
+      "gunner": 4
+    },
+    {
+      "barrier": 3,
+      "builder": 4
+    }
+  ],
+  "fires": [
+    9,
+    152
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "barrier": 527,
+      "builder": 0,
+      "conveyor": 6,
+      "gunner": 4,
+      "harvester": 4
+    },
+    {
+      "barrier": 8,
+      "builder": 0,
+      "gunner": 4,
+      "harvester": 8
+    }
+  ],
+  "game_number": 1,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          2
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          6,
+          6
+        ],
+        "team": 1
+      }
+    ],
+    "height": 10,
+    "width": 10
+  },
+  "map_name": "fjordgate",
+  "match_id": "cf89a7dc-c6c1-4e60-9e95-48a2b2c7f2e5",
+  "opponent_rank": 4,
+  "opponent_team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+  "opponent_team_name": "Jython",
+  "own_replay_team": 0,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "barrier": 1,
+      "builder": 5,
+      "conveyor": 2,
+      "gunner": 8,
+      "harvester": 2
+    },
+    {
+      "barrier": 12,
+      "builder": 4,
+      "gunner": 6,
+      "harvester": 1
+    }
+  ],
+  "players": [
+    {
+      "ammo": 0,
+      "resources_collected": 0,
+      "titanium": 10,
+      "titanium_collected": 0
+    },
+    {
+      "ammo": 0,
+      "resources_collected": 0,
+      "titanium": 19,
+      "titanium_collected": 0
+    }
+  ],
+  "removals": [
+    {
+      "barrier": 1,
+      "conveyor": 2,
+      "gunner": 4,
+      "harvester": 2
+    },
+    {
+      "barrier": 9,
+      "gunner": 6,
+      "harvester": 1
+    }
+  ],
+  "replay_sha256": "64e08cbe320ec5c84121259d62fb901d40fc691f516103f09baf94348f044a92",
+  "turns": 1000,
+  "winner": 1,
+  "winner_team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+  "won": false
+}

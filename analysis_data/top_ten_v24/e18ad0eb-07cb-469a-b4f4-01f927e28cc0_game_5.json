@@ -1,0 +1,117 @@
+{
+  "collected_at": "2026-08-07T06:30:15+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/official_top10_v24/e18ad0eb-07cb-469a-b4f4-01f927e28cc0/game_5.replay26",
+  "final_counts": [
+    {
+      "builder": 1,
+      "conveyor": 2,
+      "gunner": 2
+    },
+    {
+      "barrier": 14,
+      "builder": 6,
+      "conveyor": 60,
+      "gunner": 16,
+      "harvester": 7
+    }
+  ],
+  "fires": [
+    51,
+    388
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 8,
+      "gunner": 31,
+      "harvester": 6
+    },
+    {
+      "barrier": 72,
+      "builder": 0,
+      "conveyor": 2,
+      "gunner": 30,
+      "harvester": 10
+    }
+  ],
+  "game_number": 5,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          5,
+          5
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          18,
+          18
+        ],
+        "team": 1
+      }
+    ],
+    "height": 25,
+    "width": 25
+  },
+  "map_name": "drumlin",
+  "match_id": "e18ad0eb-07cb-469a-b4f4-01f927e28cc0",
+  "opponent_rank": 9,
+  "opponent_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "opponent_team_name": "Besvikomat",
+  "own_replay_team": 0,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 13,
+      "conveyor": 89,
+      "gunner": 13,
+      "harvester": 17
+    },
+    {
+      "barrier": 23,
+      "builder": 6,
+      "conveyor": 60,
+      "gunner": 22,
+      "harvester": 7
+    }
+  ],
+  "players": [
+    {
+      "ammo": 12,
+      "resources_collected": 2340,
+      "titanium": 37,
+      "titanium_collected": 2340
+    },
+    {
+      "ammo": 16,
+      "resources_collected": 6040,
+      "titanium": 398,
+      "titanium_collected": 6040
+    }
+  ],
+  "removals": [
+    {
+      "builder": 12,
+      "conveyor": 87,
+      "gunner": 11,
+      "harvester": 17
+    },
+    {
+      "barrier": 9,
+      "gunner": 6
+    }
+  ],
+  "replay_sha256": "9f0d959bf306e10bda10c516308f00b539a49274c97831593a3dc7d9e43b32cc",
+  "turns": 585,
+  "winner": 1,
+  "winner_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "won": false
+}

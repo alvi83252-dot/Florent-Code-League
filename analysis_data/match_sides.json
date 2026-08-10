@@ -1,0 +1,4585 @@
+{
+ "meta": {
+  "00da4d4b-5689-4a16-bbf2-487bc2856d87": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 44,
+   "type": "unrated"
+  },
+  "01252f3f-0812-44a3-a241-1ef32e901496": {
+   "opponent": "The Flotte Experience",
+   "our_version": 50,
+   "type": "unrated"
+  },
+  "016ab77c-48e1-4141-9c64-12795daea9db": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "019771d2-2100-49ef-ba7e-b06be36e7cbf": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "019ef320-a660-42ec-8d87-372d84fd72bf": {
+   "opp_rating": 1720.7689940714706,
+   "opponent": "Focalground",
+   "our_version": 45,
+   "type": "ladder"
+  },
+  "023a1506-0a74-403c-87a4-0c888fc44814": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "02aa5ed0-8156-4e0f-a9b3-72358e9dfb60": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 45,
+   "type": "ladder"
+  },
+  "03d6a223-ec80-4369-af6d-b1590776380b": {
+   "opponent": "Pantheon",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "03de05c7-a011-4244-a788-8c494d61c014": {
+   "opponent": "farming_200s",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "04300042-bd29-4607-8f95-e664dcfde889": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "045cf469-882c-4089-b59f-ab8c40706482": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "045d5009-5471-469a-ba8f-a98e9b22b44e": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "04b91366-3a68-4af4-80e4-3e5d8d418861": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "04f2e5f5-4689-4179-b965-22a6253e188e": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "0501ccf5-80c9-4687-b18a-285a7eaee184": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "05084957-c553-48c5-b55b-e8a92edecfe5": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "05b47745-4feb-463b-8d94-b310eb0cc26d": {
+   "opp_rating": 1717.7136032096387,
+   "opponent": "Landers",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "06526778-14ee-4534-8b48-f9e47d8a83e8": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "0686f9be-fd9a-4d06-9bc5-7fd2b83938df": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 45,
+   "type": "unrated"
+  },
+  "07a914e4-f1ff-4c1d-93a5-08ba8bc3fd4c": {
+   "opponent": "Ouroboros",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "07be0107-bb54-4ffb-a6e0-033a5a04a8be": {
+   "opp_rating": 1720.7689940714706,
+   "opponent": "Focalground",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "08272499-a390-4d06-8ff6-cd1c958b54c2": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 43,
+   "type": "ladder"
+  },
+  "08352bb8-8150-470b-b3e7-8f20a76ad94d": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 38,
+   "type": "ladder"
+  },
+  "08636b3e-a440-47d6-8012-150d1b740def": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "086c34b2-394e-4051-8bf0-a4945067430e": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 37,
+   "type": "ladder"
+  },
+  "08f586b0-bed1-428c-bd42-1c13d3a32d29": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "09209511-61e3-409b-afc0-21770d4ea913": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 39,
+   "type": "ladder"
+  },
+  "09d4902b-d459-4b4e-bcbb-25be7729644a": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 36,
+   "type": "unrated"
+  },
+  "0a0624ac-6ed6-4c6c-98c9-1628f02a6305": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 27,
+   "type": "ladder"
+  },
+  "0ad1cfbd-ec08-4605-b94d-a265ceb1c25f": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "0ae2d3a8-3e6b-476c-9078-2fd05291417e": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "0b35091c-edad-4c98-b446-a22cc7c29da7": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "0b48eac7-0af1-4a30-baa4-ddb4c1f200f4": {
+   "opponent": "farming_200s",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "0b796458-ec97-4930-b4c1-271963cea14b": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 25,
+   "type": "ladder"
+  },
+  "0bf5bfa6-2685-4ccd-af82-0f2964c0412b": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "0c52fbf9-dd45-489b-861d-a5de21597bd6": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "0cd3ed1a-71ad-4d0e-b1b6-ea2e8fdddafb": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "0d90d84a-931f-49fe-8a62-b20e8d362a9a": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 45,
+   "type": "unrated"
+  },
+  "0dcff655-1296-49d8-99df-f9d1333b19ae": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "0dd6226c-a42a-40e4-879b-41a12685cd50": {
+   "opponent": "team lazy",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "0dfad798-283f-47d0-8430-4385b2ac0808": {
+   "opp_rating": 1439.369953789234,
+   "opponent": "Oresund Overflow",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "0e8715e2-ce4e-44f4-83da-18811183cfae": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "0fe2e378-bc38-40cb-8723-49cc894731d8": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "105c78dc-f753-4997-b4de-9e86d130ef3e": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 18,
+   "type": "unrated"
+  },
+  "105ca854-010c-47cf-a2b7-380b58c7ef08": {
+   "opp_rating": 1447.419493522545,
+   "opponent": "LingLing40",
+   "our_version": 42,
+   "type": "ladder"
+  },
+  "10a206f8-8d7d-44c2-8de8-8f70aa743d61": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "10dd4961-7a76-48d8-a41f-b50d789b56dc": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "10fa4fd5-1ef0-4f9f-b33c-8763439c1497": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "1136e3f7-fe3d-427a-96f6-f42f3bbaf826": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "11c7f70a-98be-45da-abad-03d5c2f7b9aa": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "121f5d57-e920-435e-abd2-6105da50d50c": {
+   "opp_rating": 1717.7136032096387,
+   "opponent": "Landers",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "125414d8-45e5-4e19-946d-4e2ff2936f99": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "1293eb7a-5d56-470c-9f71-0e3609526e3b": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "129b61ce-2e64-4bc7-895a-bc53007c4a04": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "12d6b9f8-bbb0-4b6b-8a99-d202f921cf9a": {
+   "opp_rating": 1762.0060388010772,
+   "opponent": "0033",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "1437f039-9d1c-48c7-b996-b593e5b0c38b": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "14770a82-b914-480d-8ce2-cb12bfabe218": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "14dcd093-5e24-421e-85db-a03336ab1e5f": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "14ddc74b-aced-4404-9df4-6a4f04d2375e": {
+   "opponent": "team lazy",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "1553e054-19df-4475-b5e0-ddc9e5599da9": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "1583ffdc-5560-4b2c-b771-45ed476ffdc9": {
+   "opp_rating": 1405.2423112020417,
+   "opponent": "Jacobs Code",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "15cf2f2f-1c47-4de0-a163-f5b9fbb5bd92": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "15d84a2b-25db-4a42-8cb3-3609487a2804": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "16d51f63-4d76-4145-ba43-cd556b31f299": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 36,
+   "type": "unrated"
+  },
+  "16d67f50-aed0-4fa5-8741-efb793a522d0": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "17b97d5b-5c46-4821-849b-8e0e542ce5a8": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "181efcc3-a124-403c-884b-a80b8b640960": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "1832d6bd-c492-4f5e-97ea-c2190de27c88": {
+   "opp_rating": 1717.7136032096387,
+   "opponent": "Landers",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "18dd7e46-aa89-4168-a3ba-d5936f4ce45d": {
+   "opp_rating": 1530.7094823275056,
+   "opponent": "Leviathan",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "19543280-2beb-4cfc-b482-7c84fce246a6": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "1987905e-7003-42cf-bd69-a9549aa8535e": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "19ab62c2-f341-449a-8d19-74341e2d5aa3": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "19c8e1af-19ab-46f9-8a71-8a2836734f1c": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 31,
+   "type": "unrated"
+  },
+  "19ecbe72-6166-44a7-bd7d-316738d751b1": {
+   "opp_rating": 1530.7094823275056,
+   "opponent": "Leviathan",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "1a24931f-1c8e-481c-8706-9d490f250ada": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "1a8961dc-30f0-4722-a0db-03cfc8cf518f": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "1a98b0e2-5f40-4dbc-9143-c6d996ebdbdf": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "1aa1891d-779a-41a1-86a0-3f9a08706f8a": {
+   "opp_rating": 1717.7136032096387,
+   "opponent": "Landers",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "1b102248-4718-4dc3-b70f-d327e0357dc5": {
+   "opp_rating": 1742.5457267110955,
+   "opponent": "arsonist duck",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "1b24e13c-dea9-4070-940b-ed3d0f9a3dc4": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "1b63f794-d827-4531-bafd-f83c20741d5b": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "1b663ab0-e701-4d33-bc2c-f7a0c68b39c9": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "1e32460d-4c17-4529-8014-3c16a1464c0f": {
+   "opp_rating": 1439.369953789234,
+   "opponent": "Oresund Overflow",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "1e5c1d1b-af20-44af-a85f-c33ecced0f46": {
+   "opponent": "not adgato",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "1e7e9a3f-1da7-4582-a077-a97d728e9fcb": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "1fde4e66-b442-41cb-ba93-e1ad89ffd4a4": {
+   "opponent": "team lazy",
+   "our_version": 51,
+   "type": "unrated"
+  },
+  "203f1ccc-87e6-4bfc-bd7c-a8aeaa1a5db0": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "20e5391f-2c00-4806-8709-4a80b11b0792": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "220a69f5-f516-47b9-9eb8-8700013579a5": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "2309d830-fc9b-474a-83e0-8b85529b4ff9": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "2347f882-c138-41bf-8215-36d1c354a83f": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "23e36f0a-6c3a-4ae3-922b-aac0ed74a1e9": {
+   "opponent": "Leviathan",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "2418fd44-b085-4c55-822f-92b71723a86d": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 38,
+   "type": "unrated"
+  },
+  "24b76acf-0ef9-4f18-bed3-b2454e6da86f": {
+   "opponent": "OpenSverige",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "25122615-bd55-4d76-96ec-0a3ce2dcd107": {
+   "opp_rating": 1479.5231552480327,
+   "opponent": "opensverige - plan B",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "255b2bd5-cca0-41ec-80ea-1207b12163b3": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "256d5ec0-135a-4ee8-b4c5-051699dc1d0f": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "259b773b-dfca-445f-8c90-97789469e95c": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "259dca38-b265-43c6-ba9e-0d68fd7137aa": {
+   "opponent": "I Stone",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "25edae7c-12fd-4fcd-9579-03653ddad8f1": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "260e4f60-c6d5-4356-9525-f51be5ed9fb7": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "2630976c-9adf-4ba4-bbdd-f4c7dc0f9d34": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "263858fc-5f22-430b-a2dd-b8a937805dbd": {
+   "opponent": "Lunds Stallions",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "2674af71-eb95-49c1-ada9-7cccccf77aab": {
+   "opponent": "Leviathan",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "26c986ce-5983-426a-8fd6-53f2ed775317": {
+   "opponent": "O(1)",
+   "our_version": 51,
+   "type": "unrated"
+  },
+  "26fb1ce9-ada1-4333-8c02-af487c619bc6": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 39,
+   "type": "unrated"
+  },
+  "27057826-6276-4867-9c73-116e0d697527": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "274b75e7-25e9-44d5-92de-575431af4562": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "2767a323-d44c-4878-90d7-90f2df56fe1f": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "279d33eb-dded-45d6-83c9-f22b991ff7d8": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 35,
+   "type": "unrated"
+  },
+  "27b12470-f77b-459d-a3f1-8e7a0746e307": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "283b9c72-9b4d-4401-8bfa-1445a0c6ae81": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "28526ef9-91ab-4fa1-81d2-098891572347": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 23,
+   "type": "ladder"
+  },
+  "28a7baa9-8f5a-4ba4-974d-869ec72c3ec0": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "29373cd5-89a4-46f8-927e-e0c0815d8365": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "29e70a95-bcc1-4529-9cad-28416eeeb1da": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "2a263813-1571-4438-b6d8-b30040218d50": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "2a4526a9-1aee-4b00-8bfe-7ec2d6f0f434": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 44,
+   "type": "ladder"
+  },
+  "2a6581ae-48c3-4f6e-9ff6-ac7654969a6f": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "2a780de5-bb42-4183-8ba3-c459dd6a7765": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "2b14474c-344f-4536-bb9e-23d4dab02e8f": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "2b285ef0-85b3-4393-9780-0dd4da832da9": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 27,
+   "type": "ladder"
+  },
+  "2b3651ae-a420-4709-9d40-1e9e08e9f882": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 44,
+   "type": "unrated"
+  },
+  "2c4e4b11-8cf9-4f49-9b85-29b090279c4b": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "2d2ac27a-434f-4962-95f4-dd970e84f568": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "2d90c50b-5f93-423d-9e56-f5decaea193e": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "2dc309ff-2ef8-4815-a7cb-f3e39371c3e6": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "2de11caa-4a41-4983-a9b0-2ffc32202f9a": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "2e64d44f-60c6-42ad-a2d0-9a2dcb82e080": {
+   "opp_rating": 1806.2968430784927,
+   "opponent": "O(1)",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "2ef81685-954b-472f-9643-1399d831a968": {
+   "opp_rating": 1297.0039856594124,
+   "opponent": "Kleos",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "2f50c4fa-e00b-40b7-b910-7c5c7fe21237": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "2ff2df20-697d-4e05-b345-eb7805a3e6e7": {
+   "opponent": "gsxWins",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "302a74d8-52b3-42b0-83db-c39d4dce5413": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 35,
+   "type": "unrated"
+  },
+  "31917012-c88b-4098-a136-5a4fc7a7266e": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 25,
+   "type": "ladder"
+  },
+  "31a5d60e-86b9-4b57-87c9-58e9dc6daee9": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "31dd99a6-9cf4-4600-96aa-df8dc1c7ad16": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "334b6002-0b85-4303-bb5a-6b4f4432792f": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "33fcc3cb-da77-48b2-8a53-9639c5a0a37b": {
+   "opponent": "0033",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "350fb3d9-f23f-415b-ac52-b26aefbf0861": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "35718b81-4521-4b12-a416-7ea2fdffa8b3": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 35,
+   "type": "unrated"
+  },
+  "35db95b0-1c49-4e8a-aa0e-fad9cf23f8c6": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "37039553-3aac-4256-8aa5-a03ac55f7f6a": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 37,
+   "type": "unrated"
+  },
+  "378ec0f9-6662-43ff-ab49-e3d74471d08a": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 41,
+   "type": "unrated"
+  },
+  "38135c01-b17a-4612-920c-8173a312830f": {
+   "opponent": "Askar City",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "38deb56a-584c-4cc7-b0bc-909eae8755fc": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "39ed61f4-d509-480d-b937-667ee360229d": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 38,
+   "type": "unrated"
+  },
+  "39f1dbc2-b798-4f28-abe9-edb082454c65": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "3a571ad3-a3c8-4c58-b2f8-a619427fac1e": {
+   "opponent": "Big O",
+   "our_version": 51,
+   "type": "unrated"
+  },
+  "3a909368-c5b7-4bdc-868e-02b0d9a02fbc": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "3ad19120-41a1-4a61-90a9-aeb2235d7850": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "3b31de14-97e2-4fae-b479-d8a880a57c0e": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "3bc747a3-1421-4ef5-95b5-99e960838b18": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "3be32332-462e-472f-94f8-dbb58542a227": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "3beb63a1-8638-4989-b3f3-434e8b481aac": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "3c36b198-b5e9-461a-9060-321c84df90b4": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "3c852050-7bab-4550-a167-e2975ff1c5e8": {
+   "opponent": "Big O",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "3ce47fe9-802e-4650-ab93-0ceb4c277b59": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "3d47cda4-9ead-485b-80ea-28ecbcdf55f5": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "3da83fdd-c84a-4c72-ad87-a9e0e3c2696d": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "3dd41e76-2d57-4671-9308-1385d8ce5107": {
+   "opp_rating": 1954.7695461585845,
+   "opponent": "Lorem Ipsum",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "3f77fba2-d5a2-4c9f-89fd-fc789d405e10": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "3fd70c75-c76d-4720-b10d-a524bec7a70c": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "40b928a9-1c21-4c9a-b4a6-4e44b6cfa035": {
+   "opp_rating": 1405.2423112020417,
+   "opponent": "Jacobs Code",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "417021e1-cfb6-4f91-b47c-dd2cd0aa5b88": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "41727e6d-e5ff-4955-baf2-513b45c73291": {
+   "opp_rating": 1720.7689940714706,
+   "opponent": "Focalground",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "425828cd-ac71-4ddd-a388-cbc05aec9445": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "42b1fda4-706c-41a5-af25-4a27a054daee": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "42fcf8ce-0b07-451d-a2a4-620ca9683a6f": {
+   "opponent": "OpenSverige",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "4373bb45-0df8-419d-a7de-2f1b77b1b400": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 45,
+   "type": "unrated"
+  },
+  "43a76915-14b9-4335-b8b0-36559424136a": {
+   "opponent": "Pivot",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "43cfd8cb-a2f3-4710-bff3-184fb3c304fd": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "4479f68d-94e4-414a-9d39-64fe7fdc9af2": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "4484e4a6-51c7-4321-ae0f-df985297c64f": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "44f94dbd-e2b3-4702-a685-e3a2e2630055": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "457fd2d6-17d9-4770-b91e-b96ccfeb6ba1": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "45d50f63-5bef-42e4-aa0a-cd961c8b2997": {
+   "opponent": "Pantheon",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "463eb3e4-cf81-4758-986d-ac28bf66a746": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 45,
+   "type": "ladder"
+  },
+  "46a74176-4511-4d24-bf19-2959281fbcb0": {
+   "opponent": "I Stone",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "47843913-9972-441a-8d82-bc246ebb6354": {
+   "opp_rating": 1762.0060388010772,
+   "opponent": "0033",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "47e83a64-751a-4900-af74-6e4c038b07f9": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 44,
+   "type": "unrated"
+  },
+  "48bff2fe-dc12-4ea0-a466-2c1b1ac04ff6": {
+   "opp_rating": 1806.2968430784927,
+   "opponent": "O(1)",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "48f0527b-c727-4818-927b-715d664a941b": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "4a4c3414-baaf-4905-bf7b-d40a4e31a4fe": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 44,
+   "type": "ladder"
+  },
+  "4a7f65ea-e14f-4231-9362-df839ef4b304": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "4ab06ded-c354-444d-813c-6d1e6d0894cf": {
+   "opp_rating": 1954.7695461585845,
+   "opponent": "Lorem Ipsum",
+   "our_version": 45,
+   "type": "unrated"
+  },
+  "4b1076c3-8e21-49ed-9eda-4d2527030d72": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 44,
+   "type": "unrated"
+  },
+  "4b77b9a4-bb1e-4e72-b416-23d6540e8c20": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "4b7b5816-f6fd-481f-9743-a63f26bd9372": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 45,
+   "type": "unrated"
+  },
+  "4bad25f4-ecf5-41fe-9670-2af849a63e87": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 18,
+   "type": "unrated"
+  },
+  "4c9d9d7d-a9ab-4d1a-8da0-584c9900e5ae": {
+   "opponent": "OpenSverige",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "4cb1b2da-24f0-44bf-a9a2-8e1228153225": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 43,
+   "type": "ladder"
+  },
+  "4cee8b76-b68e-4419-b519-5ff305340583": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 29,
+   "type": "ladder"
+  },
+  "4cf07192-3424-4b2f-be8c-ca0bdfe8d157": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "4d9dbc76-b802-48a0-9acf-284487dab5ba": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 38,
+   "type": "unrated"
+  },
+  "4e31e46e-f403-4bb0-bf6d-6d3b19314a78": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 32,
+   "type": "ladder"
+  },
+  "4e4244df-d66b-41df-b32d-1c0e856642b9": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "4ed194c3-82fd-4c45-93eb-b586775fc7dd": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "4f05d3ac-5d79-47c8-ac34-076c67876fe5": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "4f796bfa-c820-4e4b-92df-063a80891ff9": {
+   "opponent": "Clankers",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "4fc253d5-6305-4df1-8829-c9cd47854ae7": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "504893bb-f486-487d-8760-a02cf3528c1c": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "50f568f9-66a9-446d-97a4-80e3f79ebf07": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "5206c875-7e07-4ea7-8e3d-25bb5e8f6285": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "5260b6ab-a70e-424c-8eec-469f794e2902": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 25,
+   "type": "ladder"
+  },
+  "5293d563-85b1-4771-a689-27c441bc8b99": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "52aa27b7-14c1-450e-aa24-73aa12c64641": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "53911905-6889-467c-970e-0f9ebf127c02": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "53ca5dc5-9c60-4f2a-b8a0-989248148f34": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "540db5e1-2271-4b60-b1c7-e33decabab4b": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "54107b82-c56c-4712-bd6d-611254395cfb": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "54deab01-86a5-4ef3-8230-5ca04c9253f8": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 38,
+   "type": "ladder"
+  },
+  "552d5e75-bc0c-4533-a422-da90f44d305c": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "55982791-eea3-43cd-bd43-45b9697416d3": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "56586503-5020-4e9e-bcbe-39e0232eeab7": {
+   "opp_rating": 1530.7094823275056,
+   "opponent": "Leviathan",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "57773f85-e225-4e88-b21c-9697c300ae05": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "5836ef79-6252-4576-a85a-f40fcae41482": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "59825a92-61a1-4123-a52d-d98c7557766d": {
+   "opponent": "CtrlAltDefeat",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "5a2407a3-d712-4144-b088-21c8212b34f8": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "5ac76013-eaba-4c92-872c-b135d7d071f8": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "5ad74d8d-bcaa-4957-bdae-57dc642a94b3": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "5b3fec2f-3da2-4653-adc4-8a47492486f2": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "5c402ea1-72bb-458b-97d0-1c811e4c9d4d": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 39,
+   "type": "unrated"
+  },
+  "5ccfd1ad-aa36-4a30-a4f4-825d8a98c6e6": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 48,
+   "type": "ladder"
+  },
+  "5cd5fc22-2cb2-40e4-87b1-fd5012580d9c": {
+   "opp_rating": 1479.5231552480327,
+   "opponent": "opensverige - plan B",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "5ce06c4d-e616-4a78-bc35-7124e30f9ae4": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 18,
+   "type": "unrated"
+  },
+  "5ce9dc3e-0880-4dce-972a-7ccc50bbdc53": {
+   "opp_rating": 1415.5524971675752,
+   "opponent": "SingleCore",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "5d04f1fc-3b18-469a-9f2c-c46cc236c83c": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "5d0530c4-ebcd-4d5d-9c2c-572745c788b3": {
+   "opponent": "OpenSverige",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "5d14491e-7b35-42e8-9573-d730dab69adb": {
+   "opp_rating": 1720.7689940714706,
+   "opponent": "Focalground",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "5d380939-a8f2-4829-b515-f39af501ab10": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "5d7836f2-90f5-4c60-ae42-c68afe5f03e1": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 29,
+   "type": "unrated"
+  },
+  "5df98530-9fa6-4c23-9215-b1d0f14f4320": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "5f4bc803-5fcd-4f70-94a0-27dae694b8f7": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "5f51fe6f-a215-4f6f-9810-8e17a377a72c": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "5f8341b7-0776-4e32-827d-e9d9884658db": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "5f8bbe0f-345a-4a8f-8803-1975b671f574": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "5fcd63ef-9165-442e-b325-a78046e5b304": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 38,
+   "type": "unrated"
+  },
+  "5fe99a07-d303-429f-b908-a71e1ed2d35b": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 36,
+   "type": "unrated"
+  },
+  "60007ea6-1a50-47dd-b62c-8b4943ccd42a": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "6003839c-1506-41bb-a23f-e95848b1bc8d": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "60b44127-083d-4030-863b-3f142fb88408": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "60d0cd09-c562-40fe-a772-fcf0fd961bfe": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "61105b0c-8f86-423b-80bc-944e76f7cb2f": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "6117b8c6-4725-4c01-8dce-968e63a01d8f": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "6172c76c-1e5b-468c-b774-3f10cb22254b": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 25,
+   "type": "ladder"
+  },
+  "61e9baae-c0fd-47c2-8c5b-aca3789622ce": {
+   "opponent": "farming_200s",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "61ff3f0b-3545-4f85-892b-a5ebbc76e43a": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "624012f1-07f8-4688-a996-a0274e216953": {
+   "opp_rating": 1297.0039856594124,
+   "opponent": "Kleos",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "6285dd46-fd32-4be2-90a7-8db777d3eb4f": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 29,
+   "type": "unrated"
+  },
+  "630a9c72-e9e2-475f-b954-5567c8dea152": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 39,
+   "type": "unrated"
+  },
+  "637072ba-61ac-4b26-ba50-92597a08df3b": {
+   "opp_rating": 1717.7136032096387,
+   "opponent": "Landers",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "63935099-3a93-4f0a-9bdf-c36d816242a8": {
+   "opp_rating": 1742.5457267110955,
+   "opponent": "arsonist duck",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "64000473-8fc4-4020-a60e-863705fac407": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "641eac64-0553-4c83-9477-58aada2be716": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "64406590-ae5f-4725-9e6d-5ddddc2312dd": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "64639ca2-67db-4b66-8d24-466a789e76ca": {
+   "opp_rating": 2012.8428889831323,
+   "opponent": "Clankers",
+   "our_version": 36,
+   "type": "unrated"
+  },
+  "64a7c7b7-1f30-4e25-8107-f19d0a18d300": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "64bbb886-cfd2-4f7f-a347-aa0140b3e502": {
+   "opponent": "Banminary",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "64c781a5-0860-460e-ab71-a8ce68d8c0b8": {
+   "opponent": "Askar City",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "654ff1e1-0495-47d2-b3b7-ca0ded09c205": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "65c5ae48-0ed5-454e-bfd3-2ce17ff2dda8": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "6615ae92-6faf-4f85-962e-0360159426e2": {
+   "opponent": "kladde chatte tville (och oss)",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "66290cc7-60ad-4775-9df2-f998ec08033e": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "66511f9e-c76e-4c39-ac09-4a0d5aa6a40b": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 25,
+   "type": "unrated"
+  },
+  "66a20690-6618-4583-ac4f-ac7ad51c53fc": {
+   "opponent": "Clankers",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "6712eae6-4dac-4b20-8420-c71922b1999b": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "67138062-3950-49bb-b4ca-697304ded069": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "671499ad-e6b7-4836-a2a6-e43c9df219b1": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 41,
+   "type": "unrated"
+  },
+  "679b786f-082c-43dc-bc2c-5972f2184238": {
+   "opponent": "Ouroboros",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "68bcc2cb-e059-4210-a596-dbf425bbcaee": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "6928d2bc-ba59-4686-b8ec-4d6dcbd01eb6": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "696186b6-eb13-43df-a6b6-541eb0b498c3": {
+   "opp_rating": 1803.293958115108,
+   "opponent": "Big O",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "69c42e6e-6548-457a-b693-1f0b8873df50": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "69e7189f-8963-493d-ab2c-9acc52b62f6c": {
+   "opponent": "OpenSverige",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "69f659b6-c16d-40fb-80af-144bb1ce4db2": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "6a257f1a-ef50-46a4-b3a9-bfefc5f91f35": {
+   "opp_rating": 1762.0060388010772,
+   "opponent": "0033",
+   "our_version": 21,
+   "type": "unrated"
+  },
+  "6a71318b-7598-456d-88c9-6152223dae0c": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "6ab0f11a-b0bc-442d-8fc1-68d512c70fc5": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "6afd2703-e6ea-4746-8714-ba3c6ae6c007": {
+   "opponent": "The Flotte Experience",
+   "our_version": 51,
+   "type": "unrated"
+  },
+  "6b1b8f62-5eeb-4271-8661-011ab0de8bb7": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "6b9986b1-f95e-4111-bc18-30cf7cf8e7a9": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "6bc8dc14-f087-4cff-9f36-e7b7548fcd22": {
+   "opp_rating": 1433.1643363144328,
+   "opponent": "the one piece",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "6bf6353e-c890-41f6-8f6d-0e8aad926a8d": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "6c9ac0d5-6358-4ac9-b6af-87651f58eed4": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "6d2b5829-dbee-43cc-bc6f-a2858c84cd41": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "6e14794a-2590-4931-a698-62f4632060c3": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "6e4ce35a-ed2d-4c7f-9d61-210b29513d38": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 41,
+   "type": "unrated"
+  },
+  "6e57c91e-b52b-427b-90d2-6ab30bbb8316": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 44,
+   "type": "unrated"
+  },
+  "6e7bbf5c-504b-403b-ad3a-a03927b45a44": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "6ffde366-99f1-4aed-9460-fbbb126e7063": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "70c59219-8162-42bb-92e9-a2debd610fcb": {
+   "opp_rating": 1717.7136032096387,
+   "opponent": "Landers",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "70c5d65a-772f-4f2f-bce7-4cd06038eaf5": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 25,
+   "type": "unrated"
+  },
+  "7122c0bc-8049-46ed-bde5-3a770fb1d106": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 29,
+   "type": "unrated"
+  },
+  "716c08fa-641f-4af8-9299-2f5ca820968a": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "71f0a22c-a835-4f50-8d6a-954d378b462d": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "72f91175-8ff1-4db2-8f5f-73c81936c59c": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "74324d9a-f276-46f9-af4c-f4505cfb413d": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "752e950c-c4ff-48af-8e2b-0c1691f90595": {
+   "opp_rating": 1762.0060388010772,
+   "opponent": "0033",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "75d9161d-631d-4287-acc3-032aca11fe5c": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "76345367-429e-4b1e-bb6f-ac48483a7710": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "765ae7a6-769b-45f1-8a07-c0b08b45023e": {
+   "opponent": "Coreflood",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "76d83d30-5905-4451-92b5-73b4ba4a114f": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "77a7a174-2083-4f85-8fc5-711a918ccdf1": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "77e87e17-e48a-4540-bf7b-89d985c1a7ef": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 21,
+   "type": "unrated"
+  },
+  "788bbb8d-9ebb-4965-b474-f300c088cd33": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 21,
+   "type": "unrated"
+  },
+  "795f6a28-e861-4914-a486-015ef6192002": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "7a6bcda4-6b91-43c8-9a5c-95b69e37bb67": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "7af2630b-9135-42c5-a795-5dd8df5518d7": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "7bf673ef-8846-48d4-9f80-cfd4f41a7d5c": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 43,
+   "type": "ladder"
+  },
+  "7c2382d0-7a2c-40cf-aec2-0c0a8e7e6b51": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "7ca42066-0a35-4cec-8a26-0910064e8b0c": {
+   "opponent": "sporks",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "7ca48858-d54f-4813-8e36-40374fb072f6": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "7d7a03dd-1c53-4a7b-9ffb-05ca21190a58": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "7e09cd79-8be7-458d-90c7-ca38e6a3b177": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "7e8b59d9-7a23-48eb-8d32-c82a6b8383dc": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "7ed13336-9b3f-4b84-8a1b-b74cd1b17475": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 32,
+   "type": "ladder"
+  },
+  "7f949fcf-4b2c-4e14-b004-bb8815c2327b": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "8145c4fb-4df5-44c8-ad89-97b46a229d09": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 41,
+   "type": "unrated"
+  },
+  "81b1f66b-9c7a-4056-b519-6ce7ab5c6d60": {
+   "opp_rating": 1447.419493522545,
+   "opponent": "LingLing40",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "82076ddf-154a-4261-b781-1d7fd8e904da": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 28,
+   "type": "ladder"
+  },
+  "820cb8ce-8506-41ce-9612-5249b914fbbe": {
+   "opponent": "I Stone",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "8255e4d4-fd47-47cd-a86c-1fd120a491e1": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "83031cd8-cd58-45e4-b592-077768189825": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "8327d8a0-535d-49ca-8272-40d9afa27c7d": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "843ba659-c5b4-4fd9-9166-63f5c9901d33": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "84a86678-e13a-47a7-b9cd-3d7bba196ea8": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "85a6d160-5c7d-44e5-81f3-9f455854a2df": {
+   "opponent": "Pivot",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "862cbeda-8855-445f-a6f8-143b1a455e3f": {
+   "opp_rating": 1720.7689940714706,
+   "opponent": "Focalground",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "86918646-16f3-43a0-beb4-0bb18e77c094": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 35,
+   "type": "unrated"
+  },
+  "86ae554d-3b93-4efe-835d-c7d055ad79dc": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "8763653e-c658-4ffe-b233-180b0224c573": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 37,
+   "type": "unrated"
+  },
+  "87eb067e-9335-411b-9311-ca56cdf06971": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "883a73dd-1f6f-4ed6-adc4-5415525c42f4": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "88e1c9b6-d58d-4c33-b165-2abef7a9ce14": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "89438071-d8df-437e-ad28-85973dfd093b": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "89e4f8e0-fbc8-4d4d-ba09-d2389a8caaa7": {
+   "opponent": "0033",
+   "our_version": 51,
+   "type": "unrated"
+  },
+  "8a458a2b-a226-43cb-8f27-68cffe17be5c": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "8a9b2059-cf37-4fe5-b64e-b125fbfada90": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 21,
+   "type": "unrated"
+  },
+  "8aa0f976-6169-42a1-8372-cde5e51b41cf": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "8ac7fbba-b002-4af4-9026-5707a9db8e0a": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "8af1110b-8900-4f5a-9a4a-23fa7a75e73e": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "8b015c36-25b4-432b-815e-78fa9ba919ce": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 33,
+   "type": "ladder"
+  },
+  "8b70c3b6-d4c7-4903-a0bb-061e81bf1bdd": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "8ba9a137-4038-479b-8fda-5ff4600b5af4": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "8bec05d8-3b76-45f4-b195-31f5e80bf049": {
+   "opp_rating": 1954.7695461585845,
+   "opponent": "Lorem Ipsum",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "8c5cff30-028c-4512-a3eb-70e7cad66f9e": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "8c8a0bf6-86b8-4653-a557-241afd95b3c4": {
+   "opp_rating": 1405.2423112020417,
+   "opponent": "Jacobs Code",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "8d3fcc53-7039-409f-b6fe-ef186dea1523": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "8e54b173-4ebc-473e-9df9-d09a1e839884": {
+   "opponent": "diverge",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "8ea24178-7693-446b-9531-f1865fbf6eeb": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "8ec0a515-4593-4564-9558-4b572c6c1997": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "8efb4c5b-587c-41f2-ae06-e111b68a45f8": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "8f1a4a80-9bd9-4b47-bfe1-9393ccb8a3fb": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 18,
+   "type": "unrated"
+  },
+  "8f853f5f-8683-4ca8-95a5-f936e4dd9da2": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "8f87f96b-6fc0-4155-8bb1-871b201a7751": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "8fb0441e-f8d2-4553-84b0-1c0fa85aaa8f": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "8ff42699-4f2a-4a74-95c6-28a9a257da10": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 42,
+   "type": "ladder"
+  },
+  "9050b0f2-52f6-4f8a-89a8-e140cd8c5d0a": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "90f74730-b244-485c-b48a-078e10ff6ca1": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "92ac5d15-b8ef-400b-a083-f9f1a6e670ea": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "92d2e09a-819b-4c5a-ac45-b9d1e0aec04d": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 23,
+   "type": "ladder"
+  },
+  "93b96ddc-a155-4a33-818e-57df24dabf1d": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 29,
+   "type": "unrated"
+  },
+  "94cfeac4-4d06-4e22-9e7d-76ea56317eaf": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "95b22999-a39c-450b-a143-c4e966c1fa5d": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 47,
+   "type": "ladder"
+  },
+  "96690a8f-9bd9-440a-bb7e-24e7b9b95c1b": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "96af7555-67f5-4084-9995-1fb9431e1f6b": {
+   "opponent": "O(1)",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "97674f39-ac13-488d-92a8-35088a1a6e63": {
+   "opponent": "Jython",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "97d3b119-ed80-42d1-a5b2-0ef4175ef911": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "97edfa81-e140-42ef-b5b2-3f4277c6e301": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "98923886-d00a-430b-8748-b12e509b0cb4": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "990fe062-dd05-4162-865b-4042cfacb1e2": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "992e6c38-0ff9-45cf-9aea-525fc4620f63": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "99ffb810-7e7c-4522-9729-0a0fc00e3402": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "9a2cc407-85b3-40dd-82a9-97f8b1220a08": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "9a7919e6-a216-4664-8e1c-06d43f020a38": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "9af608fb-1846-4e15-9fc4-5729b75046f9": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "9b5e8225-c45b-41c3-bbd6-a9c52b2fb9df": {
+   "opp_rating": 1954.7695461585845,
+   "opponent": "Lorem Ipsum",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "9c40afb9-1cd4-4d48-b2a8-0769c88a3ee3": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "9c817da2-ea51-4a3b-a197-a4d04472de5b": {
+   "opp_rating": 1530.7094823275056,
+   "opponent": "Leviathan",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "9ca2af51-d3ec-4156-a3c5-ea91915e375a": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "9cb4c486-75b3-4562-b472-0856325cb099": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 41,
+   "type": "unrated"
+  },
+  "9dbb39ed-bcbb-4b74-b749-324c067681bd": {
+   "opp_rating": 1742.5457267110955,
+   "opponent": "arsonist duck",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "9dda3ead-523b-4b29-81d8-85ad01c3eb00": {
+   "opp_rating": 1954.7695461585845,
+   "opponent": "Lorem Ipsum",
+   "our_version": 35,
+   "type": "unrated"
+  },
+  "9ddcd8b2-9c69-4884-993b-70489965b142": {
+   "opponent": "Askar City",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "9ea3a349-fe3a-42fb-8e4d-8f5cd1b6dddd": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "9efdbecc-21b9-4977-88a5-ad209354b6db": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "9f45323d-31a2-45dc-a40e-069a3752ba64": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 21,
+   "type": "unrated"
+  },
+  "9f63bdf5-c977-4226-ae91-dee3306cd36f": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "9f8e583c-d494-4d61-9f77-aa24235460a9": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "a0b7a67f-c1d1-4e5d-bf46-3a00b9bd5821": {
+   "opponent": "Big O",
+   "our_version": 50,
+   "type": "unrated"
+  },
+  "a12eaa76-76ae-45f8-b4b1-b6d403f82764": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "a163f737-4a91-4155-af1b-861a7a1c97b3": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 37,
+   "type": "unrated"
+  },
+  "a16b452f-6950-4ff0-867f-0d2618e3d2a1": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "a17cc2aa-49ec-4b78-8faf-be92812e47f5": {
+   "opponent": "0033",
+   "our_version": 50,
+   "type": "unrated"
+  },
+  "a189f386-b4b5-44b9-b315-8d327313fe49": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 39,
+   "type": "unrated"
+  },
+  "a1e7ce8b-1e70-4f6a-9af2-1fccc1ed6667": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "a1fc1139-c3f0-4f81-916c-4d8ab86a40d4": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "a2380dc0-2dd7-4426-928d-2ed23fa2acfb": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "a284df73-71f8-473c-ad26-26b807bfb861": {
+   "opponent": "Big O",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "a2a7ab50-8b18-418d-8e9c-0a32defb8962": {
+   "opp_rating": 1742.5457267110955,
+   "opponent": "arsonist duck",
+   "our_version": 37,
+   "type": "ladder"
+  },
+  "a3013e34-9d21-44fa-bc55-c6dd0a668c76": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "a30aa7d8-5198-4ac5-b360-54334717df8e": {
+   "opp_rating": 1405.2423112020417,
+   "opponent": "Jacobs Code",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "a32745f3-abae-4cca-8988-b7adb6d19a62": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "a35af61c-b402-4ca4-9169-9420e0fb4718": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "a3b3edd3-1ca5-44d0-a684-5906d4754c23": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 45,
+   "type": "unrated"
+  },
+  "a3ba8ca6-95aa-467c-8dfb-d6549845d08e": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 18,
+   "type": "unrated"
+  },
+  "a3d1e7e9-47b2-43d0-9a79-25da23736352": {
+   "opp_rating": 1479.5231552480327,
+   "opponent": "opensverige - plan B",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "a4493bc7-2779-4b32-bd84-3152b0a5a074": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "a49ea96d-43ff-4a7b-9cee-89ad8a656301": {
+   "opponent": "gsxWins",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "a4b594cd-9fab-4a5b-8dc3-9d00f3f68f80": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 39,
+   "type": "ladder"
+  },
+  "a4b9c6d7-9d50-4c15-9dba-9382f37b8ab0": {
+   "opp_rating": 1415.5524971675752,
+   "opponent": "SingleCore",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "a4cc6a78-71c7-4d11-9526-6ea69c3b1b20": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "a542f87b-80f7-432f-9318-8724d7a06c1e": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "a549c67e-df48-4998-b3f4-3ecc27a84d1e": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "a56b5733-acac-4c89-b32b-8a8e542417ef": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "a60e99bc-1e72-4d94-9ef3-8e2181e71f3f": {
+   "opp_rating": 1704.9181254440136,
+   "opponent": "kladde chatte tville (och oss)",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "a69272dd-e18c-4b64-a739-2f00483ea4f0": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 35,
+   "type": "unrated"
+  },
+  "a7c7db2a-adcb-4f7f-9715-ab080d47a5c0": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 44,
+   "type": "unrated"
+  },
+  "a7c81b2e-9220-43bc-9773-892a172c569d": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 45,
+   "type": "unrated"
+  },
+  "a7ee15cb-8477-467e-8088-7005e8cf9765": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "a80157f3-1cbb-4383-a164-72f9604f9ad2": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "a813da7d-38fc-4cd1-8e39-9214c92e012a": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "a891041b-4746-4e74-a749-2efec2da76aa": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "a8bde2e6-e56e-4800-8fd1-75eb6562c848": {
+   "opp_rating": 1736.672316040178,
+   "opponent": "Coreflood",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "a92bde95-eab2-4c92-9454-3ff396763efa": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 38,
+   "type": "ladder"
+  },
+  "a9522c6a-f950-4ae2-b7e2-f8b1c74aa650": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "a9866c40-0ba6-41be-8159-53f7501ac24d": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "a9e94919-035c-4790-8930-70ea08b80a9e": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "aa223353-6bb1-4d2d-b83d-a40d5b0efe89": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 44,
+   "type": "ladder"
+  },
+  "aa27b296-ff22-437a-8a1f-d43a810a3e63": {
+   "opponent": "diverge",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "abdbcfa4-f7f7-4db2-9ef1-13b1926a5aae": {
+   "opp_rating": 1530.7094823275056,
+   "opponent": "Leviathan",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "abfe50d5-d74e-42f1-bd3a-23ac4fbd0250": {
+   "opponent": "OpenSverige",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "ac34db13-a0e4-4b6f-9c67-71104688f83a": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "ad5f346e-1a76-483d-a36d-eb362f123636": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "ad8eb02f-de50-4f47-95b0-b5565503ebe1": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "adbadf04-01c2-434a-9060-78d6f32139e1": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "adc31748-2d34-4413-83b9-ab4b701c6e42": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "adc9e908-9564-4b9b-b96e-e0ff8908043f": {
+   "opponent": "team lazy",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "add5d7cc-a5ea-4856-bf97-8d83f1176c40": {
+   "opp_rating": 1954.7695461585845,
+   "opponent": "Lorem Ipsum",
+   "our_version": 44,
+   "type": "unrated"
+  },
+  "ade2e989-1e42-4eee-a4f6-e447546e7b4c": {
+   "opponent": "diverge",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "ae1021a1-d7b6-48fa-b8e3-e8f582c3983e": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "ae1b86af-c11c-4665-8fd0-0034f6d7436d": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 42,
+   "type": "ladder"
+  },
+  "ae1d0e83-5435-44e3-a864-0e070d707844": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 37,
+   "type": "unrated"
+  },
+  "ae385705-7d68-48b2-b3eb-4d3f407011ef": {
+   "opponent": "Ouroboros",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "ae47be6a-4158-4068-8f78-bf065732343e": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "ae66a0b5-5454-4d77-a5ad-ad0818f16f44": {
+   "opponent": "not adgato",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "af779549-12ef-4257-8802-15a10ee3a2b2": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "af9941d0-a70d-44b9-81a8-b36ac3561635": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "b07d1c0a-dffc-4b03-b20c-bba88fb97786": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 43,
+   "type": "ladder"
+  },
+  "b08d95d1-6cdb-4c49-a5fe-9c65ad614380": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 32,
+   "type": "ladder"
+  },
+  "b0e90143-24e8-4809-b98f-e6a0f68128e3": {
+   "opponent": "ph",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "b24e5fd7-9028-4c8f-824f-ac15e64fdfa2": {
+   "opp_rating": 1297.0039856594124,
+   "opponent": "Kleos",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "b26cc4c4-6406-4b6f-aa6e-70d7a40efdca": {
+   "opponent": "diverge",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "b3d2c1fd-64e7-48da-bff0-fd903e9e958e": {
+   "opponent": "O(1)",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "b3dbdef4-56f8-4de9-b8de-689bbf386913": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "b40e7c45-be6e-4bcf-8909-008a2c0f5cfd": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "b40f0ce3-12b1-4f43-b944-72659d614a68": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "b45ffa5e-06c2-4076-a411-a50b6ace45d7": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 45,
+   "type": "unrated"
+  },
+  "b4add3ad-b984-42cf-8232-37c6c88fd1a8": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "b4b471fe-8881-4b81-be1a-97cd542af54e": {
+   "opponent": "Besvikomat",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "b53a6666-fc10-4c20-a528-ca3410301ee6": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "b592e0a4-3723-4ecd-8917-d21688f01174": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "b600d33a-fb21-4324-a1ca-c1d7a0477385": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "b61434e6-50aa-44b2-b71a-28f92f3b9a0c": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "b65ae5a7-98db-4d7e-a61d-f817c3ab1128": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "b663ce6d-54bd-4d27-92ab-f9933303912c": {
+   "opponent": "0033",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "b68dcd4e-fe32-43fe-8623-c23180d2a7ff": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 29,
+   "type": "unrated"
+  },
+  "b6a2c0ed-0e9a-42d2-954e-45a04684475b": {
+   "opp_rating": 1762.0060388010772,
+   "opponent": "0033",
+   "our_version": 23,
+   "type": "ladder"
+  },
+  "b6a7b765-eca1-4e3a-b4cd-9b034cd58967": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "b72e8227-739f-4cb9-a05b-fc805dad42c8": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "b799a4f6-262d-40ab-9062-57f20b80e5d2": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 18,
+   "type": "unrated"
+  },
+  "b7c0bfc2-67b1-4d75-9282-809fcdbf7359": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "b87d5297-c950-4065-83a7-bdd9e4b1d57f": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "b9f1dccb-c0c2-404c-9816-0e4f063c9fea": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "bac19a6a-78b6-41b7-8ff6-e76bef28ca57": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "bad0a7e1-343c-429f-b5a3-2ef19f738309": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "bb1d9900-9dca-46b1-8b5a-1ca8f71b217c": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "bbca9b7f-f597-463f-ae97-c07ba446d2f5": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "bc344ab0-a68d-4e9b-8e54-7b15b66e51b7": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "bcdef367-7cbf-42f7-9e0d-03c538830f4b": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 25,
+   "type": "unrated"
+  },
+  "bd46d4c3-19d2-4bae-90d8-59b59791fb51": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 25,
+   "type": "unrated"
+  },
+  "be19ad6d-957a-4296-aefc-82568ba143a6": {
+   "opponent": "OpenSverige",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "be6517e1-4cce-4b25-90ec-cec4c2004caa": {
+   "opponent": "The Flotte Experience",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "bedca51f-6219-44c3-b645-01315de4948d": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 36,
+   "type": "ladder"
+  },
+  "bf79d987-69e6-4056-b159-a47144d60b20": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "bfb354ec-5e60-4f8a-a2bc-153c292c4da4": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 50,
+   "type": "unrated"
+  },
+  "c02cfa0f-d509-4969-aa44-2c9f0aad0cbf": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "c13f6d9a-caff-41fc-b4f5-4e182fb0c2de": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 27,
+   "type": "ladder"
+  },
+  "c267e19f-bfe9-466e-bc34-194e76e24419": {
+   "opp_rating": 1530.7094823275056,
+   "opponent": "Leviathan",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "c3e72849-2718-40fc-9d41-357c4e3e0640": {
+   "opp_rating": 1405.2423112020417,
+   "opponent": "Jacobs Code",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "c45a5580-ae56-42f3-8c88-a2a5ff6d3ae0": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "c4849fc8-5be4-4a59-b263-a1a25e1f577b": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "c506f3e3-8f40-4bf7-81ea-281cc877d970": {
+   "opp_rating": 1479.5231552480327,
+   "opponent": "opensverige - plan B",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "c50710ed-a0cf-4b27-9ca3-db918927146f": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 39,
+   "type": "unrated"
+  },
+  "c52c44d4-c45c-46ac-9469-d0b72041804f": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "c65818bb-330f-4ea8-9c0e-7be9c97ebbf2": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "c753683e-18c6-4a92-ba47-5f3d7ed658e0": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "c781b730-2cda-4072-8c45-ab602d5ff5c3": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "c7a85004-a252-4b8a-96ba-321921e52fde": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "c807ff5d-1b7b-48aa-bcda-493bfa190cce": {
+   "opponent": "team lazy",
+   "our_version": 50,
+   "type": "unrated"
+  },
+  "c8243fc0-d96f-4e9b-a225-33de6dffbd05": {
+   "opp_rating": 2012.8428889831323,
+   "opponent": "Clankers",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "c884b1f2-44f1-400f-85e0-9456eb260eed": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "c8bf312b-b9aa-4777-a452-ac4142c5b03a": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 44,
+   "type": "unrated"
+  },
+  "c933ac6c-42b1-4747-90f1-f0c04af50e0b": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "c982a75b-d9b4-4517-bf2f-a81fc84899fb": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "c9bccf6b-7468-483a-9362-24d5aca77c14": {
+   "opponent": "sporks",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "c9ca5fde-1959-4aa0-9c4a-1972e1d33698": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "caa6de88-ba1e-4757-a497-55d1eb6301f3": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "caa8839d-9e62-4ba7-b3b6-9ba95d2c6b02": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "cae4198b-c482-4348-a935-c6de2f239572": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "cbf79f34-3ce4-4aef-b261-fa63e4664539": {
+   "opp_rating": 1473.5640345714492,
+   "opponent": "Torsko",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "cc41b9fe-c0c8-455a-922a-2983aa11fa9e": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "cc7bb3cc-a13d-48fd-918a-b8359089cf67": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "cd0ce4aa-62b7-4684-8f0b-06e9eb5e327b": {
+   "opp_rating": 1762.0060388010772,
+   "opponent": "0033",
+   "our_version": 18,
+   "type": "unrated"
+  },
+  "cd45b0eb-1b13-4f31-9bac-5f55f7083fbc": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 42,
+   "type": "ladder"
+  },
+  "cd4b575f-b046-442a-b56d-12466c11a848": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "cd6b36d3-b92b-4030-9df4-9a1a67396770": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "cd7222d1-e61f-4110-ad98-bee36a89313e": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "cda4512d-22d2-44a1-87f5-4d26df894603": {
+   "opponent": "O(1)",
+   "our_version": 50,
+   "type": "unrated"
+  },
+  "ce097ff6-0179-4466-b4ca-12b64cc2297c": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "cefc4cf4-310b-45e7-b8e8-2c5509087e1c": {
+   "opp_rating": 1954.7695461585845,
+   "opponent": "Lorem Ipsum",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "cf57f1e4-b234-4579-b9f4-fa59ad1f4e5c": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "cffc5c92-d9d8-4f7f-9a5f-36d4ced7d9f9": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "d088d1ab-d50a-420c-b4e1-093f22dde740": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "d0a04395-bfa2-4813-b7da-a51dcb66fc54": {
+   "opponent": "farming_200s",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "d0e6701d-2c36-4ec4-9204-cee46d42899c": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 29,
+   "type": "unrated"
+  },
+  "d0f583e2-e507-444d-888c-cbad058da885": {
+   "opp_rating": 1562.539029604202,
+   "opponent": "Banminary",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "d2c65e58-e053-47a9-bc29-ca61f55f3e42": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "d37d61f4-d6ce-41ed-beae-52c51c54501b": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "d3d24980-13b7-4154-9db8-0a06cbb4da1e": {
+   "opp_rating": 1942.2860840486903,
+   "opponent": "Jython",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "d4155dd5-aea7-4761-9776-6687dd0113dd": {
+   "opp_rating": 2012.8428889831323,
+   "opponent": "Clankers",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "d4cbdc3d-ee36-44c5-8427-904bc3556713": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "d540fe5a-b907-47aa-b255-4bbdcf397c0f": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "d567ac0a-a96a-4dd0-bd06-88fd7df9552b": {
+   "opp_rating": 1736.672316040178,
+   "opponent": "Coreflood",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "d5c318b8-7aa5-4075-b9a6-b85617f408e9": {
+   "opp_rating": 1762.0060388010772,
+   "opponent": "0033",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "d5c3fa50-9510-4a1e-bbb3-4fc6fb174920": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "d61337ce-b406-4474-9081-bc07a7d4fe3f": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "d6d69b7a-f76d-4d2c-a4f6-57c9fb8298f0": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 21,
+   "type": "unrated"
+  },
+  "d6e3beda-b01c-41f7-8a15-fb10f75d3a70": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 40,
+   "type": "ladder"
+  },
+  "d7017def-a27b-4314-881b-47b678da66cf": {
+   "opp_rating": 1720.7689940714706,
+   "opponent": "Focalground",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "d7c77b39-85dc-4187-93ac-f5b71937781d": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 39,
+   "type": "unrated"
+  },
+  "d81410fb-c647-4cad-afd8-2413627af49b": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "d89a7f0a-2ff0-40f6-ba3a-67e7bd7e73b9": {
+   "opponent": "The Flotte Experience",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "d8eb4b63-c2d7-4cb6-ab6b-ed06793f3d4c": {
+   "opponent": "Besvikomat",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "d8f42052-25c4-4653-8f3c-e73b16bc5962": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 43,
+   "type": "unrated"
+  },
+  "d9380bcb-9ada-4af7-a7c6-03b43b276a3b": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "d9418079-4828-4834-817c-e03011c82808": {
+   "opponent": "Lunds Stallions",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "d94939cb-7e99-4d4e-9d32-920bd78d532b": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "da907cc1-5eae-410b-acbb-65134ea5f3b7": {
+   "opponent": "CtrlAltDefeat",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "dae83f21-7bd8-4f40-9948-3cd61b11c150": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "db271346-2469-410d-acae-fdea603e64b8": {
+   "opponent": "Banminary",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "db56cad6-a4ce-440c-9579-d23b95691cb1": {
+   "opp_rating": 866.4026843678305,
+   "opponent": "TKB",
+   "our_version": 29,
+   "type": "unrated"
+  },
+  "db5fb1a7-d821-4b1a-9f75-ff6d03c1ad2f": {
+   "opp_rating": 1297.0039856594124,
+   "opponent": "Kleos",
+   "our_version": 33,
+   "type": "ladder"
+  },
+  "db65289a-d465-4508-b282-482116207d66": {
+   "opponent": "HTTP 418",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "db893e65-abd5-4700-8dc4-ebc73af9c379": {
+   "opp_rating": 1616.593560757337,
+   "opponent": "I Stone",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "db950014-53ca-491d-81d7-98c80d747e98": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "dbb0b217-f526-45ec-8fa3-641bd917657d": {
+   "opp_rating": 1530.7094823275056,
+   "opponent": "Leviathan",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "dc691d17-85ef-4c4c-8577-31cdfb24b91d": {
+   "opponent": "Lorem Ipsum",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "dc7bb39e-b38e-4df8-99f9-c0bd9bb5f776": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "dd319cd5-5288-4325-b28d-845a0d4ade08": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "dd6fbf35-4ae7-4eda-9122-fe46d9d84883": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "ddacb097-78cc-42f7-822a-4dbf928fdc92": {
+   "opp_rating": 1954.7695461585845,
+   "opponent": "Lorem Ipsum",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "ddca8c45-4c14-4de4-b5d2-2cd3e30bb72d": {
+   "opponent": "Besvikomat",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "de31412a-9b87-4653-bf2c-a29d17ecaf94": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "de631aea-8208-4542-b4e1-efdca6f47de3": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 48,
+   "type": "ladder"
+  },
+  "de91de48-32c8-4433-b072-2fdc1364fe0d": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "dea0adda-bd6b-42dd-82c1-01904dfcc9e4": {
+   "opp_rating": 1736.672316040178,
+   "opponent": "Coreflood",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "ded92605-3a45-4a21-b784-da7f891c8fa0": {
+   "opp_rating": 1305.2327592171948,
+   "opponent": "Viktor5776",
+   "our_version": 21,
+   "type": "ladder"
+  },
+  "def88752-3b27-4ae4-a629-ab8f58c00021": {
+   "opponent": "CtrlAltDefeat",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "df19703d-a67b-4df5-ae26-21bca506229e": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "df7887eb-15fd-44e5-9ff5-44dce8292fc7": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "e049381b-4b1f-44ad-a375-29b0689002b4": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "e063940e-46e5-4226-896c-15abbd958c58": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 23,
+   "type": "ladder"
+  },
+  "e1377370-3938-483e-b4bf-c993c3d20724": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "e1ac7900-8c1a-40ab-bb5e-6a513906b1d6": {
+   "opp_rating": 1591.432434269925,
+   "opponent": "gsxWins",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "e1bfa54b-3487-45ac-8c7c-9c462b469229": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 47,
+   "type": "ladder"
+  },
+  "e2306c89-9f21-4c3c-954f-3245051720b6": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 26,
+   "type": "unrated"
+  },
+  "e252d4f1-1108-4953-8b11-2c73d51604c8": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "e2691d91-2a87-4f6f-9e52-3af9fc297244": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "e2e031a8-5631-4da9-a7fb-489ff31bcf3e": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "e370ff4e-be9b-4341-8e52-af8a9b15a068": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "e4678016-ea6e-46e4-8e41-e6c2cb3debbc": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "e58d6b06-8179-415f-90f0-34cb158fd5e5": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 37,
+   "type": "unrated"
+  },
+  "e6e3774f-b72d-483b-9695-1373e568d99d": {
+   "opp_rating": 1625.9865368819458,
+   "opponent": "Askar City",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "e6f5b4c3-bc7c-4cd2-b48f-5557ac43199e": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "e73cd43f-4db7-4e8b-827f-cfe5bf4d391f": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 41,
+   "type": "ladder"
+  },
+  "e76e5b31-1fa7-4960-a60d-1b532e4c7076": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 28,
+   "type": "unrated"
+  },
+  "e792c81c-c010-4d7a-819d-6a00e8f6e5b9": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 38,
+   "type": "unrated"
+  },
+  "e7931834-80d0-4d8a-8776-79fd4f27f540": {
+   "opp_rating": 1477.4856979368444,
+   "opponent": "The Bisons",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "e7af5ce0-ee85-488d-8b46-0d25ebcb71e3": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 38,
+   "type": "unrated"
+  },
+  "e854a91c-132d-4334-9bcd-31e101aa4483": {
+   "opponent": "Kings College Munich",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "e8801545-d8ae-429c-83b2-7da844b6ca0d": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "e8fec5af-8bb0-4422-b39b-0a9b3db1db05": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "e9c415cd-a77c-4746-8c76-5ef4bb0485da": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "ea5ac52a-f946-43fc-9825-53392a4914e7": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "eb035128-ed24-49c4-a200-3ac681626aad": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 44,
+   "type": "unrated"
+  },
+  "eb2720ae-bf89-4af1-b7d5-aead4a96d9eb": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "ebaa1bf6-4766-4e77-9cee-2b5e43c868bc": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "ec4a27cf-90aa-4235-9894-0bbff5e41adf": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "ec7b06f9-3b98-454b-9358-258f5c54c798": {
+   "opp_rating": 1691.004324510041,
+   "opponent": "farming_200s",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "ec975d38-d302-40e6-aa16-cfc0969334fb": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "ecbde634-cf81-48fc-ac59-e1862bdceaed": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "ee11f928-d67a-4214-9870-ece8de8e4ee0": {
+   "opponent": "Erebus",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "ee12c648-016b-4957-b944-35de0cd56ea1": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "eeab593a-82f3-4b69-a330-25c9d9b08818": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "f00fc982-a0e9-49a7-baa5-b928d82e81bb": {
+   "opp_rating": 1592.3682502165527,
+   "opponent": "Lunds Stallions",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "f055b768-9989-4b39-92bc-418b58f42c55": {
+   "opp_rating": 1888.542526543911,
+   "opponent": "The Flotte Experience",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "f0579f63-4677-41dd-a18f-ea37c87cb1e1": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "f0d54441-96c0-4b43-9f91-4c603076eabe": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 36,
+   "type": "unrated"
+  },
+  "f199eaff-cab0-4a9b-bae9-07841ed16cc6": {
+   "opponent": "HTTP 418",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "f1a80d29-b90f-4c8d-bf67-ba3363726ee1": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "f1e1ed40-a9e2-4c28-9319-1733a5e4822d": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 40,
+   "type": "unrated"
+  },
+  "f1f45954-9f39-47db-867d-538b1e3f977c": {
+   "opp_rating": 1806.2968430784927,
+   "opponent": "O(1)",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "f1f87b69-3243-4947-8aa9-8d1128362b19": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "f24cd186-1a76-4233-b9d0-592409d84e45": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "f25765ee-3b6a-40cf-bd75-f8b36c2be68c": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "f291c849-3b61-4307-92fa-882dae7ef35b": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 34,
+   "type": "ladder"
+  },
+  "f3216407-4c65-476e-883a-4e2709bb5ce3": {
+   "opponent": "gsxWins",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "f37f8b9b-8e52-4b8c-b3ba-a05e9d016dba": {
+   "opponent": "The Flotte Experience",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "f3cd0a59-6950-42fb-b01c-4b3f8e70c34e": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 45,
+   "type": "unrated"
+  },
+  "f3e68141-5b99-42be-93da-a2d8ffbca268": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "f41c9aa8-3332-48f5-ac99-09b621583113": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "f53aa94f-fd1d-4823-a58a-324660c686f7": {
+   "opp_rating": 1815.5417023715847,
+   "opponent": "team lazy",
+   "our_version": 32,
+   "type": "unrated"
+  },
+  "f5437594-9feb-4f99-85be-4a47ee5c9308": {
+   "opp_rating": 1988.8801162530601,
+   "opponent": "Pantheon",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "f636be39-d55e-43f2-a98a-2feb099060b1": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "f6418452-267d-4853-b29b-1d5b16b26d29": {
+   "opponent": "Landers",
+   "our_version": 49,
+   "type": "ladder"
+  },
+  "f67e7794-9dd0-4cd9-8d2e-900cf501e22b": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "f6843189-c57b-4bda-9a33-91dafa1d773c": {
+   "opp_rating": 1768.134055060731,
+   "opponent": "HTTP 418",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "f735ac18-1363-46e9-bd31-4860e7b42687": {
+   "opp_rating": 1675.765428502374,
+   "opponent": "Powered by SmartFridge",
+   "our_version": 46,
+   "type": "unrated"
+  },
+  "f79841a2-5b88-4c89-a63d-a94f1035c8fd": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "f7e72506-7108-4d3c-8298-3cb5503da109": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 33,
+   "type": "unrated"
+  },
+  "f8428e38-3eeb-4fd1-8aff-30a8259a1294": {
+   "opp_rating": 1551.671377156715,
+   "opponent": "Kings College Munich",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "f85cc3af-a6b7-4db3-8b36-f76c3b17eac3": {
+   "opp_rating": 1535.4882231052168,
+   "opponent": "Ouroboros",
+   "our_version": 33,
+   "type": "ladder"
+  },
+  "f86aa3f9-0d1a-4e17-b986-b52478dd0fad": {
+   "opp_rating": 1554.3747616188193,
+   "opponent": "OopsGotYourElo",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "f871a1ed-17d6-4b54-8166-834df57c8999": {
+   "opp_rating": 1762.0060388010772,
+   "opponent": "0033",
+   "our_version": 26,
+   "type": "ladder"
+  },
+  "f8911297-88e0-4b7e-a18b-c5852bbaeccf": {
+   "opponent": "Erebus",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "f914f3a0-0178-4eaa-b513-7978bde8c44a": {
+   "opp_rating": 1498.4896135463455,
+   "opponent": "Team 48",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "f95159ee-a9ee-47bc-b877-e51dd31051fb": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "f9610702-2ed4-45e1-9758-cebc9e76a360": {
+   "opp_rating": 1575.5463322350176,
+   "opponent": "CtrlAltDefeat",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "f9c05e16-1453-445e-a6fe-4dda729d9810": {
+   "opp_rating": 1423.7160889108916,
+   "opponent": "Orizon",
+   "our_version": 18,
+   "type": "ladder"
+  },
+  "f9cc398e-3e1b-42f7-ba6d-28c86762fa0d": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "f9ccca9a-3d87-4b94-b376-6ecd66a95631": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 42,
+   "type": "unrated"
+  },
+  "fa5e237c-676f-4712-afbf-d9c14ca640c8": {
+   "opp_rating": 1507.821499231385,
+   "opponent": "Memtrace",
+   "our_version": 35,
+   "type": "ladder"
+  },
+  "fa8af858-1163-405f-a882-07d2aab64860": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "fbd3dc82-ec17-4996-9ed3-25cee01bf4cd": {
+   "opponent": "Powered by SmartFridge",
+   "our_version": 49,
+   "type": "unrated"
+  },
+  "fd0baeba-5f70-46d0-8964-06f2619bf8dc": {
+   "opp_rating": 1610.4756403605984,
+   "opponent": "OpenSverige",
+   "our_version": 46,
+   "type": "ladder"
+  },
+  "fd75dc77-9913-46ae-9972-ff74e34e401a": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 34,
+   "type": "unrated"
+  },
+  "fd8338d0-0331-4087-9047-0bfc3e43b386": {
+   "opp_rating": 1992.0496406588802,
+   "opponent": "not adgato",
+   "our_version": 25,
+   "type": "unrated"
+  },
+  "fd9d9a92-7ca6-4c7f-95d8-a47ead2ae726": {
+   "opp_rating": 1999.504684667518,
+   "opponent": "Pivot",
+   "our_version": 48,
+   "type": "unrated"
+  },
+  "fe37bd1d-b3ad-42b1-a59a-bb81ebda24db": {
+   "opp_rating": 2098.5115559654096,
+   "opponent": "sporks",
+   "our_version": 47,
+   "type": "unrated"
+  },
+  "ff80d03c-d1a7-4ede-a99d-3a93bdc5c722": {
+   "opp_rating": 1925.498942495548,
+   "opponent": "Erebus",
+   "our_version": 27,
+   "type": "unrated"
+  },
+  "ff8f590c-0834-4446-b1f9-b52f214734ac": {
+   "opp_rating": 1702.6200130265822,
+   "opponent": "Besvikomat",
+   "our_version": 46,
+   "type": "unrated"
+  }
+ },
+ "sides": {
+  "00da4d4b-5689-4a16-bbf2-487bc2856d87": 1,
+  "01252f3f-0812-44a3-a241-1ef32e901496": 0,
+  "016ab77c-48e1-4141-9c64-12795daea9db": 0,
+  "019771d2-2100-49ef-ba7e-b06be36e7cbf": 1,
+  "019ef320-a660-42ec-8d87-372d84fd72bf": 0,
+  "023a1506-0a74-403c-87a4-0c888fc44814": 1,
+  "02aa5ed0-8156-4e0f-a9b3-72358e9dfb60": 1,
+  "03d6a223-ec80-4369-af6d-b1590776380b": 0,
+  "03de05c7-a011-4244-a788-8c494d61c014": 1,
+  "04300042-bd29-4607-8f95-e664dcfde889": 0,
+  "045cf469-882c-4089-b59f-ab8c40706482": 1,
+  "045d5009-5471-469a-ba8f-a98e9b22b44e": 1,
+  "04b91366-3a68-4af4-80e4-3e5d8d418861": 1,
+  "04f2e5f5-4689-4179-b965-22a6253e188e": 1,
+  "0501ccf5-80c9-4687-b18a-285a7eaee184": 0,
+  "05084957-c553-48c5-b55b-e8a92edecfe5": 1,
+  "05b47745-4feb-463b-8d94-b310eb0cc26d": 1,
+  "06526778-14ee-4534-8b48-f9e47d8a83e8": 1,
+  "0686f9be-fd9a-4d06-9bc5-7fd2b83938df": 1,
+  "07a914e4-f1ff-4c1d-93a5-08ba8bc3fd4c": 0,
+  "07be0107-bb54-4ffb-a6e0-033a5a04a8be": 1,
+  "08272499-a390-4d06-8ff6-cd1c958b54c2": 1,
+  "08352bb8-8150-470b-b3e7-8f20a76ad94d": 1,
+  "08636b3e-a440-47d6-8012-150d1b740def": 0,
+  "086c34b2-394e-4051-8bf0-a4945067430e": 1,
+  "08f586b0-bed1-428c-bd42-1c13d3a32d29": 1,
+  "09209511-61e3-409b-afc0-21770d4ea913": 1,
+  "09d4902b-d459-4b4e-bcbb-25be7729644a": 1,
+  "0a0624ac-6ed6-4c6c-98c9-1628f02a6305": 1,
+  "0ad1cfbd-ec08-4605-b94d-a265ceb1c25f": 0,
+  "0ae2d3a8-3e6b-476c-9078-2fd05291417e": 1,
+  "0b35091c-edad-4c98-b446-a22cc7c29da7": 0,
+  "0b48eac7-0af1-4a30-baa4-ddb4c1f200f4": 1,
+  "0b796458-ec97-4930-b4c1-271963cea14b": 0,
+  "0bf498d9-cf24-46ed-ba7d-d0442b40c417": 0,
+  "0bf5bfa6-2685-4ccd-af82-0f2964c0412b": 1,
+  "0c52fbf9-dd45-489b-861d-a5de21597bd6": 0,
+  "0c5e67dd-2808-4372-b124-37fc8553f604": 1,
+  "0cd3ed1a-71ad-4d0e-b1b6-ea2e8fdddafb": 0,
+  "0d90d84a-931f-49fe-8a62-b20e8d362a9a": 1,
+  "0dcff655-1296-49d8-99df-f9d1333b19ae": 1,
+  "0dd6226c-a42a-40e4-879b-41a12685cd50": 0,
+  "0dfad798-283f-47d0-8430-4385b2ac0808": 1,
+  "0e8715e2-ce4e-44f4-83da-18811183cfae": 1,
+  "0ea03952-9f7d-4494-816f-bd3c57f0f4eb": 1,
+  "0fa1fb9c-3e6e-4e4b-83db-96f5e7382316": 1,
+  "0fe2e378-bc38-40cb-8723-49cc894731d8": 0,
+  "105c78dc-f753-4997-b4de-9e86d130ef3e": 0,
+  "105ca854-010c-47cf-a2b7-380b58c7ef08": 1,
+  "10a206f8-8d7d-44c2-8de8-8f70aa743d61": 0,
+  "10dd4961-7a76-48d8-a41f-b50d789b56dc": 1,
+  "10fa4fd5-1ef0-4f9f-b33c-8763439c1497": 1,
+  "1136e3f7-fe3d-427a-96f6-f42f3bbaf826": 0,
+  "118be01a-658e-4430-a263-135dd48c7c69": 1,
+  "11c7f70a-98be-45da-abad-03d5c2f7b9aa": 1,
+  "11f3473f-32a3-4e8b-86bd-230c8b4d4bef": 1,
+  "121f5d57-e920-435e-abd2-6105da50d50c": 0,
+  "125414d8-45e5-4e19-946d-4e2ff2936f99": 1,
+  "1293eb7a-5d56-470c-9f71-0e3609526e3b": 0,
+  "129b61ce-2e64-4bc7-895a-bc53007c4a04": 1,
+  "12d6b9f8-bbb0-4b6b-8a99-d202f921cf9a": 1,
+  "1437f039-9d1c-48c7-b996-b593e5b0c38b": 1,
+  "14770a82-b914-480d-8ce2-cb12bfabe218": 0,
+  "14dcd093-5e24-421e-85db-a03336ab1e5f": 0,
+  "14ddc74b-aced-4404-9df4-6a4f04d2375e": 0,
+  "1553e054-19df-4475-b5e0-ddc9e5599da9": 0,
+  "155d6f0c-c70c-47cd-a90c-328dba44dac2": 0,
+  "156b41be-187e-442d-a95a-d78972017107": 0,
+  "1583ffdc-5560-4b2c-b771-45ed476ffdc9": 1,
+  "15b5d04d-e891-43cd-9f72-bf4eed37009e": 1,
+  "15cf2f2f-1c47-4de0-a163-f5b9fbb5bd92": 1,
+  "15d84a2b-25db-4a42-8cb3-3609487a2804": 1,
+  "168bb81a-4b29-4d2c-9088-413f4ca173af": 0,
+  "16d51f63-4d76-4145-ba43-cd556b31f299": 1,
+  "16d67f50-aed0-4fa5-8741-efb793a522d0": 1,
+  "17b97d5b-5c46-4821-849b-8e0e542ce5a8": 0,
+  "181efcc3-a124-403c-884b-a80b8b640960": 1,
+  "1832d6bd-c492-4f5e-97ea-c2190de27c88": 1,
+  "18dd7e46-aa89-4168-a3ba-d5936f4ce45d": 1,
+  "19543280-2beb-4cfc-b482-7c84fce246a6": 0,
+  "1987905e-7003-42cf-bd69-a9549aa8535e": 0,
+  "19ab62c2-f341-449a-8d19-74341e2d5aa3": 1,
+  "19c8e1af-19ab-46f9-8a71-8a2836734f1c": 1,
+  "19ecbe72-6166-44a7-bd7d-316738d751b1": 1,
+  "1a24931f-1c8e-481c-8706-9d490f250ada": 1,
+  "1a8961dc-30f0-4722-a0db-03cfc8cf518f": 0,
+  "1a93f46d-28a6-48ba-8700-e6a16ceecdd5": 0,
+  "1a98b0e2-5f40-4dbc-9143-c6d996ebdbdf": 0,
+  "1aa1891d-779a-41a1-86a0-3f9a08706f8a": 1,
+  "1b102248-4718-4dc3-b70f-d327e0357dc5": 1,
+  "1b24e13c-dea9-4070-940b-ed3d0f9a3dc4": 1,
+  "1b63f794-d827-4531-bafd-f83c20741d5b": 0,
+  "1b663ab0-e701-4d33-bc2c-f7a0c68b39c9": 0,
+  "1d798ed8-53c4-4926-a06b-11ce00a274eb": 0,
+  "1e1a8ccf-a0cc-444e-b782-cf21c32d60f1": 0,
+  "1e32460d-4c17-4529-8014-3c16a1464c0f": 1,
+  "1e5c1d1b-af20-44af-a85f-c33ecced0f46": 1,
+  "1e7e9a3f-1da7-4582-a077-a97d728e9fcb": 0,
+  "1e990112-7fac-4b61-8af7-3efac4b4198d": 0,
+  "1fde4e66-b442-41cb-ba93-e1ad89ffd4a4": 1,
+  "203f1ccc-87e6-4bfc-bd7c-a8aeaa1a5db0": 1,
+  "205936b6-5076-4c4c-8031-58625af68d04": 0,
+  "20e5391f-2c00-4806-8709-4a80b11b0792": 0,
+  "211ee122-8dff-44f3-ad1d-f7b67b46b93c": 1,
+  "220a69f5-f516-47b9-9eb8-8700013579a5": 1,
+  "22837a74-5aa1-44dc-b9ce-8ef162bbb623": 0,
+  "2309d830-fc9b-474a-83e0-8b85529b4ff9": 1,
+  "2347f882-c138-41bf-8215-36d1c354a83f": 0,
+  "23c614dc-395c-4194-afe0-6a019ae6eb3f": 0,
+  "23e36f0a-6c3a-4ae3-922b-aac0ed74a1e9": 0,
+  "2418fd44-b085-4c55-822f-92b71723a86d": 0,
+  "24b76acf-0ef9-4f18-bed3-b2454e6da86f": 1,
+  "25122615-bd55-4d76-96ec-0a3ce2dcd107": 0,
+  "255b2bd5-cca0-41ec-80ea-1207b12163b3": 0,
+  "256d5ec0-135a-4ee8-b4c5-051699dc1d0f": 0,
+  "259b773b-dfca-445f-8c90-97789469e95c": 1,
+  "259dca38-b265-43c6-ba9e-0d68fd7137aa": 0,
+  "25edae7c-12fd-4fcd-9579-03653ddad8f1": 0,
+  "260e4f60-c6d5-4356-9525-f51be5ed9fb7": 1,
+  "2630976c-9adf-4ba4-bbdd-f4c7dc0f9d34": 1,
+  "263858fc-5f22-430b-a2dd-b8a937805dbd": 1,
+  "2674af71-eb95-49c1-ada9-7cccccf77aab": 1,
+  "26c986ce-5983-426a-8fd6-53f2ed775317": 0,
+  "26fb1ce9-ada1-4333-8c02-af487c619bc6": 0,
+  "27057826-6276-4867-9c73-116e0d697527": 0,
+  "274b75e7-25e9-44d5-92de-575431af4562": 1,
+  "2767a323-d44c-4878-90d7-90f2df56fe1f": 0,
+  "279d33eb-dded-45d6-83c9-f22b991ff7d8": 1,
+  "27b12470-f77b-459d-a3f1-8e7a0746e307": 1,
+  "27d7b0f6-e07d-4c05-a610-badbad00ab4a": 0,
+  "283b9c72-9b4d-4401-8bfa-1445a0c6ae81": 0,
+  "28526ef9-91ab-4fa1-81d2-098891572347": 1,
+  "28a7baa9-8f5a-4ba4-974d-869ec72c3ec0": 0,
+  "29373cd5-89a4-46f8-927e-e0c0815d8365": 0,
+  "297eaca1-10eb-44f5-8197-8388a0de7880": 0,
+  "29e70a95-bcc1-4529-9cad-28416eeeb1da": 1,
+  "2a263813-1571-4438-b6d8-b30040218d50": 1,
+  "2a4526a9-1aee-4b00-8bfe-7ec2d6f0f434": 1,
+  "2a6581ae-48c3-4f6e-9ff6-ac7654969a6f": 0,
+  "2a780de5-bb42-4183-8ba3-c459dd6a7765": 1,
+  "2aac5c3b-b063-47b2-94de-87881af87003": 1,
+  "2b14474c-344f-4536-bb9e-23d4dab02e8f": 0,
+  "2b285ef0-85b3-4393-9780-0dd4da832da9": 1,
+  "2b3651ae-a420-4709-9d40-1e9e08e9f882": 1,
+  "2c4e4b11-8cf9-4f49-9b85-29b090279c4b": 0,
+  "2d2ac27a-434f-4962-95f4-dd970e84f568": 0,
+  "2d90c50b-5f93-423d-9e56-f5decaea193e": 0,
+  "2d90ccf8-40b7-4367-9487-f720dd166a48": 0,
+  "2dc309ff-2ef8-4815-a7cb-f3e39371c3e6": 1,
+  "2de11caa-4a41-4983-a9b0-2ffc32202f9a": 0,
+  "2e64d44f-60c6-42ad-a2d0-9a2dcb82e080": 1,
+  "2ef81685-954b-472f-9643-1399d831a968": 1,
+  "2f50c4fa-e00b-40b7-b910-7c5c7fe21237": 0,
+  "2ff2df20-697d-4e05-b345-eb7805a3e6e7": 1,
+  "302a74d8-52b3-42b0-83db-c39d4dce5413": 1,
+  "309f67d5-3855-4913-a3f5-b7d1c30e5ee5": 0,
+  "31917012-c88b-4098-a136-5a4fc7a7266e": 1,
+  "31a5d60e-86b9-4b57-87c9-58e9dc6daee9": 1,
+  "31dd99a6-9cf4-4600-96aa-df8dc1c7ad16": 1,
+  "31de57f9-a31c-4411-a6b4-1c142b2f4353": 0,
+  "334b6002-0b85-4303-bb5a-6b4f4432792f": 1,
+  "33e5e486-695e-4c2c-8901-3f2211b39980": 1,
+  "33fcc3cb-da77-48b2-8a53-9639c5a0a37b": 0,
+  "344977e0-9931-4318-ada5-e7462b06ad16": 1,
+  "345dede1-e50b-406d-92ae-5dcf44a077d2": 0,
+  "350fb3d9-f23f-415b-ac52-b26aefbf0861": 1,
+  "352c72b1-5d4b-44a9-8a42-a676507cfed1": 0,
+  "35718b81-4521-4b12-a416-7ea2fdffa8b3": 0,
+  "35db95b0-1c49-4e8a-aa0e-fad9cf23f8c6": 1,
+  "37039553-3aac-4256-8aa5-a03ac55f7f6a": 1,
+  "378ec0f9-6662-43ff-ab49-e3d74471d08a": 0,
+  "38135c01-b17a-4612-920c-8173a312830f": 0,
+  "38deb56a-584c-4cc7-b0bc-909eae8755fc": 0,
+  "39ed61f4-d509-480d-b937-667ee360229d": 0,
+  "39f1dbc2-b798-4f28-abe9-edb082454c65": 1,
+  "3a0f2c3a-9991-4b78-9288-27dd6a3c7546": 0,
+  "3a571ad3-a3c8-4c58-b2f8-a619427fac1e": 1,
+  "3a909368-c5b7-4bdc-868e-02b0d9a02fbc": 0,
+  "3ad19120-41a1-4a61-90a9-aeb2235d7850": 0,
+  "3b31de14-97e2-4fae-b479-d8a880a57c0e": 0,
+  "3bc747a3-1421-4ef5-95b5-99e960838b18": 0,
+  "3be32332-462e-472f-94f8-dbb58542a227": 0,
+  "3beb63a1-8638-4989-b3f3-434e8b481aac": 1,
+  "3c36b198-b5e9-461a-9060-321c84df90b4": 1,
+  "3c4d09e8-a1b7-4163-b2ee-141491da4e42": 0,
+  "3c852050-7bab-4550-a167-e2975ff1c5e8": 0,
+  "3c892081-dafb-458b-99ec-9ae4bb0fc436": 1,
+  "3c967f2e-cce0-40a4-a87e-d16d9695d0bb": 1,
+  "3ce47fe9-802e-4650-ab93-0ceb4c277b59": 0,
+  "3d47cda4-9ead-485b-80ea-28ecbcdf55f5": 0,
+  "3da83fdd-c84a-4c72-ad87-a9e0e3c2696d": 1,
+  "3dd41e76-2d57-4671-9308-1385d8ce5107": 0,
+  "3f77fba2-d5a2-4c9f-89fd-fc789d405e10": 0,
+  "3fb33e44-696a-4042-ac71-a1fca09508dc": 0,
+  "3fd70c75-c76d-4720-b10d-a524bec7a70c": 0,
+  "40b928a9-1c21-4c9a-b4a6-4e44b6cfa035": 1,
+  "40bd6bf1-4d4b-4b96-b911-854d9a114989": 0,
+  "41690dcc-5207-41c0-81e3-015a3008f767": 1,
+  "417021e1-cfb6-4f91-b47c-dd2cd0aa5b88": 1,
+  "41727e6d-e5ff-4955-baf2-513b45c73291": 1,
+  "425828cd-ac71-4ddd-a388-cbc05aec9445": 0,
+  "42b1fda4-706c-41a5-af25-4a27a054daee": 0,
+  "42fcf8ce-0b07-451d-a2a4-620ca9683a6f": 0,
+  "4373bb45-0df8-419d-a7de-2f1b77b1b400": 0,
+  "43a76915-14b9-4335-b8b0-36559424136a": 0,
+  "43cfd8cb-a2f3-4710-bff3-184fb3c304fd": 1,
+  "4479f68d-94e4-414a-9d39-64fe7fdc9af2": 1,
+  "4484e4a6-51c7-4321-ae0f-df985297c64f": 1,
+  "44f94dbd-e2b3-4702-a685-e3a2e2630055": 0,
+  "4534b9a5-7596-497e-a59d-629434ec2b99": 0,
+  "457fd2d6-17d9-4770-b91e-b96ccfeb6ba1": 1,
+  "45be0582-7b36-46e0-83b6-6d34b70da99f": 1,
+  "45d50f63-5bef-42e4-aa0a-cd961c8b2997": 0,
+  "45e642e0-833d-420f-b637-0492f35cf93c": 1,
+  "463eb3e4-cf81-4758-986d-ac28bf66a746": 0,
+  "46a74176-4511-4d24-bf19-2959281fbcb0": 0,
+  "46f4bd38-c24b-476d-88ef-1bb0da0a9a79": 1,
+  "47843913-9972-441a-8d82-bc246ebb6354": 1,
+  "47e83a64-751a-4900-af74-6e4c038b07f9": 0,
+  "48bff2fe-dc12-4ea0-a466-2c1b1ac04ff6": 1,
+  "48f0527b-c727-4818-927b-715d664a941b": 0,
+  "49a5a235-72ba-45b6-921a-f058d28391d2": 1,
+  "49d5a8b3-515e-470c-95b2-fe0d59c432b1": 1,
+  "4a4c3414-baaf-4905-bf7b-d40a4e31a4fe": 0,
+  "4a7f65ea-e14f-4231-9362-df839ef4b304": 1,
+  "4ab06ded-c354-444d-813c-6d1e6d0894cf": 0,
+  "4b1076c3-8e21-49ed-9eda-4d2527030d72": 1,
+  "4b77b9a4-bb1e-4e72-b416-23d6540e8c20": 0,
+  "4b7b5816-f6fd-481f-9743-a63f26bd9372": 0,
+  "4bad25f4-ecf5-41fe-9670-2af849a63e87": 1,
+  "4c9d9d7d-a9ab-4d1a-8da0-584c9900e5ae": 0,
+  "4cb1b2da-24f0-44bf-a9a2-8e1228153225": 1,
+  "4cee8b76-b68e-4419-b519-5ff305340583": 0,
+  "4cf07192-3424-4b2f-be8c-ca0bdfe8d157": 0,
+  "4d30c38f-1bcd-4c2e-9376-12f6b83bc483": 0,
+  "4d9dbc76-b802-48a0-9acf-284487dab5ba": 1,
+  "4e31e46e-f403-4bb0-bf6d-6d3b19314a78": 0,
+  "4e4244df-d66b-41df-b32d-1c0e856642b9": 1,
+  "4ed194c3-82fd-4c45-93eb-b586775fc7dd": 0,
+  "4f05d3ac-5d79-47c8-ac34-076c67876fe5": 1,
+  "4f796bfa-c820-4e4b-92df-063a80891ff9": 0,
+  "4f7a2bd0-bf42-44c3-8988-3be70b10783e": 1,
+  "4fb2c4ff-cb0c-4ee6-a071-ebad8315164c": 1,
+  "4fc253d5-6305-4df1-8829-c9cd47854ae7": 0,
+  "4ff97967-bce2-4227-ba8f-3dfe672d288c": 1,
+  "504893bb-f486-487d-8760-a02cf3528c1c": 0,
+  "50f568f9-66a9-446d-97a4-80e3f79ebf07": 0,
+  "5120f5a1-c8bd-4c40-bf5a-570eb672e234": 0,
+  "51cbba89-2799-403a-a769-fce4b1e7fec2": 0,
+  "5206c875-7e07-4ea7-8e3d-25bb5e8f6285": 0,
+  "5260b6ab-a70e-424c-8eec-469f794e2902": 0,
+  "5293d563-85b1-4771-a689-27c441bc8b99": 0,
+  "52aa27b7-14c1-450e-aa24-73aa12c64641": 1,
+  "53911905-6889-467c-970e-0f9ebf127c02": 0,
+  "53ca5dc5-9c60-4f2a-b8a0-989248148f34": 1,
+  "540db5e1-2271-4b60-b1c7-e33decabab4b": 1,
+  "54107b82-c56c-4712-bd6d-611254395cfb": 0,
+  "54deab01-86a5-4ef3-8230-5ca04c9253f8": 0,
+  "552d5e75-bc0c-4533-a422-da90f44d305c": 1,
+  "55491439-9171-445f-ae77-6651c2eadc81": 1,
+  "55982791-eea3-43cd-bd43-45b9697416d3": 0,
+  "56586503-5020-4e9e-bcbe-39e0232eeab7": 0,
+  "57773f85-e225-4e88-b21c-9697c300ae05": 0,
+  "5836ef79-6252-4576-a85a-f40fcae41482": 1,
+  "59825a92-61a1-4123-a52d-d98c7557766d": 1,
+  "5a2407a3-d712-4144-b088-21c8212b34f8": 0,
+  "5ac76013-eaba-4c92-872c-b135d7d071f8": 0,
+  "5ad74d8d-bcaa-4957-bdae-57dc642a94b3": 0,
+  "5b3fec2f-3da2-4653-adc4-8a47492486f2": 1,
+  "5b5d026e-6aaa-4bb9-81f9-0a04b66e5ef6": 1,
+  "5c402ea1-72bb-458b-97d0-1c811e4c9d4d": 1,
+  "5c5a217a-fd3e-4706-934d-1ff8c7452127": 0,
+  "5ccfd1ad-aa36-4a30-a4f4-825d8a98c6e6": 1,
+  "5cd5fc22-2cb2-40e4-87b1-fd5012580d9c": 1,
+  "5ce06c4d-e616-4a78-bc35-7124e30f9ae4": 1,
+  "5ce9dc3e-0880-4dce-972a-7ccc50bbdc53": 0,
+  "5d04f1fc-3b18-469a-9f2c-c46cc236c83c": 0,
+  "5d0530c4-ebcd-4d5d-9c2c-572745c788b3": 1,
+  "5d14491e-7b35-42e8-9573-d730dab69adb": 0,
+  "5d380939-a8f2-4829-b515-f39af501ab10": 0,
+  "5d7836f2-90f5-4c60-ae42-c68afe5f03e1": 0,
+  "5d97a89c-6731-4946-be35-2aebe672c705": 1,
+  "5df98530-9fa6-4c23-9215-b1d0f14f4320": 0,
+  "5f4bc803-5fcd-4f70-94a0-27dae694b8f7": 1,
+  "5f51fe6f-a215-4f6f-9810-8e17a377a72c": 1,
+  "5f8341b7-0776-4e32-827d-e9d9884658db": 1,
+  "5f8bbe0f-345a-4a8f-8803-1975b671f574": 1,
+  "5fcd63ef-9165-442e-b325-a78046e5b304": 1,
+  "5fe99a07-d303-429f-b908-a71e1ed2d35b": 1,
+  "60007ea6-1a50-47dd-b62c-8b4943ccd42a": 1,
+  "6003839c-1506-41bb-a23f-e95848b1bc8d": 0,
+  "60b44127-083d-4030-863b-3f142fb88408": 0,
+  "60d0cd09-c562-40fe-a772-fcf0fd961bfe": 1,
+  "61105b0c-8f86-423b-80bc-944e76f7cb2f": 0,
+  "6117b8c6-4725-4c01-8dce-968e63a01d8f": 0,
+  "6172c76c-1e5b-468c-b774-3f10cb22254b": 0,
+  "61e9baae-c0fd-47c2-8c5b-aca3789622ce": 1,
+  "61ff3f0b-3545-4f85-892b-a5ebbc76e43a": 0,
+  "624012f1-07f8-4688-a996-a0274e216953": 0,
+  "6285dd46-fd32-4be2-90a7-8db777d3eb4f": 0,
+  "630a9c72-e9e2-475f-b954-5567c8dea152": 0,
+  "637072ba-61ac-4b26-ba50-92597a08df3b": 0,
+  "63935099-3a93-4f0a-9bdf-c36d816242a8": 1,
+  "64000473-8fc4-4020-a60e-863705fac407": 1,
+  "6409f9b9-5058-4d11-a400-4812e71788ab": 0,
+  "641eac64-0553-4c83-9477-58aada2be716": 1,
+  "64406590-ae5f-4725-9e6d-5ddddc2312dd": 0,
+  "64639ca2-67db-4b66-8d24-466a789e76ca": 1,
+  "649e5283-1bbc-432d-9348-af6cb3c453f4": 0,
+  "64a7c7b7-1f30-4e25-8107-f19d0a18d300": 0,
+  "64bbb886-cfd2-4f7f-a347-aa0140b3e502": 0,
+  "64c781a5-0860-460e-ab71-a8ce68d8c0b8": 1,
+  "654ff1e1-0495-47d2-b3b7-ca0ded09c205": 0,
+  "65c5ae48-0ed5-454e-bfd3-2ce17ff2dda8": 1,
+  "66112f43-61c9-4b8e-ac8c-50b9790aa971": 1,
+  "6615ae92-6faf-4f85-962e-0360159426e2": 1,
+  "66290cc7-60ad-4775-9df2-f998ec08033e": 0,
+  "66511f9e-c76e-4c39-ac09-4a0d5aa6a40b": 0,
+  "66a20690-6618-4583-ac4f-ac7ad51c53fc": 0,
+  "6712eae6-4dac-4b20-8420-c71922b1999b": 0,
+  "67138062-3950-49bb-b4ca-697304ded069": 0,
+  "671499ad-e6b7-4836-a2a6-e43c9df219b1": 0,
+  "679b786f-082c-43dc-bc2c-5972f2184238": 0,
+  "67d5d2ef-f392-40e5-90f4-aee238f91599": 0,
+  "68bcc2cb-e059-4210-a596-dbf425bbcaee": 0,
+  "68f7fb7f-6958-4e90-9ad3-c623f4dec31e": 0,
+  "6928d2bc-ba59-4686-b8ec-4d6dcbd01eb6": 1,
+  "696186b6-eb13-43df-a6b6-541eb0b498c3": 1,
+  "69c42e6e-6548-457a-b693-1f0b8873df50": 0,
+  "69e7189f-8963-493d-ab2c-9acc52b62f6c": 1,
+  "69f659b6-c16d-40fb-80af-144bb1ce4db2": 0,
+  "6a257f1a-ef50-46a4-b3a9-bfefc5f91f35": 1,
+  "6a71318b-7598-456d-88c9-6152223dae0c": 1,
+  "6ab0f11a-b0bc-442d-8fc1-68d512c70fc5": 0,
+  "6afd2703-e6ea-4746-8714-ba3c6ae6c007": 0,
+  "6b1b8f62-5eeb-4271-8661-011ab0de8bb7": 0,
+  "6b9986b1-f95e-4111-bc18-30cf7cf8e7a9": 0,
+  "6bc8dc14-f087-4cff-9f36-e7b7548fcd22": 1,
+  "6bf6353e-c890-41f6-8f6d-0e8aad926a8d": 1,
+  "6c9ac0d5-6358-4ac9-b6af-87651f58eed4": 0,
+  "6d2b5829-dbee-43cc-bc6f-a2858c84cd41": 1,
+  "6e14794a-2590-4931-a698-62f4632060c3": 0,
+  "6e4ce35a-ed2d-4c7f-9d61-210b29513d38": 1,
+  "6e57c91e-b52b-427b-90d2-6ab30bbb8316": 1,
+  "6e7bbf5c-504b-403b-ad3a-a03927b45a44": 0,
+  "6ffde366-99f1-4aed-9460-fbbb126e7063": 1,
+  "70b4eb9a-db14-447c-bc8b-b4930135c798": 0,
+  "70c59219-8162-42bb-92e9-a2debd610fcb": 1,
+  "70c5d65a-772f-4f2f-bce7-4cd06038eaf5": 1,
+  "7122c0bc-8049-46ed-bde5-3a770fb1d106": 0,
+  "716c08fa-641f-4af8-9299-2f5ca820968a": 1,
+  "71f0a22c-a835-4f50-8d6a-954d378b462d": 0,
+  "72f91175-8ff1-4db2-8f5f-73c81936c59c": 0,
+  "74324d9a-f276-46f9-af4c-f4505cfb413d": 0,
+  "74337351-2635-4428-a41a-497c62f21c61": 1,
+  "752e950c-c4ff-48af-8e2b-0c1691f90595": 1,
+  "75d9161d-631d-4287-acc3-032aca11fe5c": 0,
+  "7618f872-b520-47e6-b446-7049e552bc35": 1,
+  "76345367-429e-4b1e-bb6f-ac48483a7710": 0,
+  "765ae7a6-769b-45f1-8a07-c0b08b45023e": 1,
+  "76d83d30-5905-4451-92b5-73b4ba4a114f": 0,
+  "77a7a174-2083-4f85-8fc5-711a918ccdf1": 0,
+  "77e87e17-e48a-4540-bf7b-89d985c1a7ef": 1,
+  "7840c7ee-86c3-48d6-a1d8-e08c38f85d38": 0,
+  "788bbb8d-9ebb-4965-b474-f300c088cd33": 1,
+  "78c6969a-8029-43c7-91a3-265731cd9613": 0,
+  "78fcecb7-39d4-4f0f-a564-be74498c2034": 0,
+  "795f6a28-e861-4914-a486-015ef6192002": 0,
+  "7a6bcda4-6b91-43c8-9a5c-95b69e37bb67": 0,
+  "7af2630b-9135-42c5-a795-5dd8df5518d7": 1,
+  "7b6ec2a6-54ac-44b3-99ae-f2a4e501fdbb": 0,
+  "7bf673ef-8846-48d4-9f80-cfd4f41a7d5c": 1,
+  "7c2382d0-7a2c-40cf-aec2-0c0a8e7e6b51": 0,
+  "7c65b7ee-8386-4fc1-bc40-2cb7d87aa38c": 1,
+  "7ca42066-0a35-4cec-8a26-0910064e8b0c": 0,
+  "7ca48858-d54f-4813-8e36-40374fb072f6": 0,
+  "7cd54ac7-cdff-4658-aafd-6c6e22f6eeff": 0,
+  "7d7a03dd-1c53-4a7b-9ffb-05ca21190a58": 0,
+  "7e09cd79-8be7-458d-90c7-ca38e6a3b177": 0,
+  "7e5a3be1-681e-4d46-9d6b-c375098bdbbc": 1,
+  "7e8b59d9-7a23-48eb-8d32-c82a6b8383dc": 1,
+  "7e956ebc-8635-41d4-8181-113a6f7db955": 0,
+  "7ed13336-9b3f-4b84-8a1b-b74cd1b17475": 1,
+  "7f949fcf-4b2c-4e14-b004-bb8815c2327b": 1,
+  "8145c4fb-4df5-44c8-ad89-97b46a229d09": 0,
+  "81b1f66b-9c7a-4056-b519-6ce7ab5c6d60": 1,
+  "82076ddf-154a-4261-b781-1d7fd8e904da": 0,
+  "820cb8ce-8506-41ce-9612-5249b914fbbe": 1,
+  "8255e4d4-fd47-47cd-a86c-1fd120a491e1": 1,
+  "83031cd8-cd58-45e4-b592-077768189825": 0,
+  "8327d8a0-535d-49ca-8272-40d9afa27c7d": 0,
+  "843ba659-c5b4-4fd9-9166-63f5c9901d33": 1,
+  "84a86678-e13a-47a7-b9cd-3d7bba196ea8": 1,
+  "8531173a-3f29-463b-a167-4e136058a8d8": 0,
+  "85a6d160-5c7d-44e5-81f3-9f455854a2df": 1,
+  "862cbeda-8855-445f-a6f8-143b1a455e3f": 0,
+  "868bf05b-7ae3-4ad5-ac88-10fc0fa3f2b9": 0,
+  "86918646-16f3-43a0-beb4-0bb18e77c094": 1,
+  "86ae554d-3b93-4efe-835d-c7d055ad79dc": 0,
+  "8763653e-c658-4ffe-b233-180b0224c573": 1,
+  "87eb067e-9335-411b-9311-ca56cdf06971": 0,
+  "883a73dd-1f6f-4ed6-adc4-5415525c42f4": 0,
+  "88e1c9b6-d58d-4c33-b165-2abef7a9ce14": 0,
+  "89438071-d8df-437e-ad28-85973dfd093b": 0,
+  "89e4f8e0-fbc8-4d4d-ba09-d2389a8caaa7": 0,
+  "8a458a2b-a226-43cb-8f27-68cffe17be5c": 1,
+  "8a45a2f1-fd8b-49cc-8428-278cb1b02b31": 0,
+  "8a9b2059-cf37-4fe5-b64e-b125fbfada90": 0,
+  "8aa0f976-6169-42a1-8372-cde5e51b41cf": 1,
+  "8ac7fbba-b002-4af4-9026-5707a9db8e0a": 1,
+  "8af1110b-8900-4f5a-9a4a-23fa7a75e73e": 0,
+  "8b015c36-25b4-432b-815e-78fa9ba919ce": 1,
+  "8b70c3b6-d4c7-4903-a0bb-061e81bf1bdd": 0,
+  "8b8596ad-a26d-44f8-b700-ddc5771a38da": 0,
+  "8ba9a137-4038-479b-8fda-5ff4600b5af4": 1,
+  "8bec05d8-3b76-45f4-b195-31f5e80bf049": 1,
+  "8c0c14a1-2675-44a5-ad16-fe9c507ffd45": 1,
+  "8c5cff30-028c-4512-a3eb-70e7cad66f9e": 0,
+  "8c8a0bf6-86b8-4653-a557-241afd95b3c4": 0,
+  "8d3fcc53-7039-409f-b6fe-ef186dea1523": 0,
+  "8e54b173-4ebc-473e-9df9-d09a1e839884": 1,
+  "8ea24178-7693-446b-9531-f1865fbf6eeb": 1,
+  "8ec0a515-4593-4564-9558-4b572c6c1997": 0,
+  "8efb4c5b-587c-41f2-ae06-e111b68a45f8": 0,
+  "8f1a4a80-9bd9-4b47-bfe1-9393ccb8a3fb": 0,
+  "8f853f5f-8683-4ca8-95a5-f936e4dd9da2": 0,
+  "8f87f96b-6fc0-4155-8bb1-871b201a7751": 1,
+  "8f8b536f-664b-4f82-949c-e5c9085ac1a2": 0,
+  "8fb0441e-f8d2-4553-84b0-1c0fa85aaa8f": 1,
+  "8ff42699-4f2a-4a74-95c6-28a9a257da10": 0,
+  "9050b0f2-52f6-4f8a-89a8-e140cd8c5d0a": 0,
+  "90f74730-b244-485c-b48a-078e10ff6ca1": 1,
+  "92ac5d15-b8ef-400b-a083-f9f1a6e670ea": 0,
+  "92d2e09a-819b-4c5a-ac45-b9d1e0aec04d": 1,
+  "93b96ddc-a155-4a33-818e-57df24dabf1d": 1,
+  "94cfeac4-4d06-4e22-9e7d-76ea56317eaf": 0,
+  "95b22999-a39c-450b-a143-c4e966c1fa5d": 0,
+  "96690a8f-9bd9-440a-bb7e-24e7b9b95c1b": 0,
+  "96af7555-67f5-4084-9995-1fb9431e1f6b": 0,
+  "9740d403-7c9e-4389-a84f-371f1af4f255": 1,
+  "97674f39-ac13-488d-92a8-35088a1a6e63": 0,
+  "97d3b119-ed80-42d1-a5b2-0ef4175ef911": 0,
+  "97edfa81-e140-42ef-b5b2-3f4277c6e301": 0,
+  "98923886-d00a-430b-8748-b12e509b0cb4": 1,
+  "990fe062-dd05-4162-865b-4042cfacb1e2": 1,
+  "992e6c38-0ff9-45cf-9aea-525fc4620f63": 1,
+  "9930ceec-617d-414e-b400-3332efb6f8ec": 0,
+  "99ffb810-7e7c-4522-9729-0a0fc00e3402": 0,
+  "9a2cc407-85b3-40dd-82a9-97f8b1220a08": 1,
+  "9a7919e6-a216-4664-8e1c-06d43f020a38": 0,
+  "9af608fb-1846-4e15-9fc4-5729b75046f9": 1,
+  "9b5e8225-c45b-41c3-bbd6-a9c52b2fb9df": 0,
+  "9c40afb9-1cd4-4d48-b2a8-0769c88a3ee3": 0,
+  "9c817da2-ea51-4a3b-a197-a4d04472de5b": 1,
+  "9ca2af51-d3ec-4156-a3c5-ea91915e375a": 1,
+  "9cb4c486-75b3-4562-b472-0856325cb099": 1,
+  "9d45d942-cc15-48b6-963f-899f44435974": 0,
+  "9d85b4d3-b657-46fb-b277-a5385ec8e19d": 0,
+  "9dbb39ed-bcbb-4b74-b749-324c067681bd": 1,
+  "9dda3ead-523b-4b29-81d8-85ad01c3eb00": 0,
+  "9ddcd8b2-9c69-4884-993b-70489965b142": 0,
+  "9ea3a349-fe3a-42fb-8e4d-8f5cd1b6dddd": 0,
+  "9efdbecc-21b9-4977-88a5-ad209354b6db": 1,
+  "9f45323d-31a2-45dc-a40e-069a3752ba64": 0,
+  "9f63bdf5-c977-4226-ae91-dee3306cd36f": 0,
+  "9f8e583c-d494-4d61-9f77-aa24235460a9": 1,
+  "a0b7a67f-c1d1-4e5d-bf46-3a00b9bd5821": 0,
+  "a12eaa76-76ae-45f8-b4b1-b6d403f82764": 1,
+  "a163f737-4a91-4155-af1b-861a7a1c97b3": 0,
+  "a16b452f-6950-4ff0-867f-0d2618e3d2a1": 0,
+  "a17cc2aa-49ec-4b78-8faf-be92812e47f5": 1,
+  "a189f386-b4b5-44b9-b315-8d327313fe49": 0,
+  "a1cdd98b-5876-4880-a3ed-69aef20e95bc": 1,
+  "a1e7ce8b-1e70-4f6a-9af2-1fccc1ed6667": 1,
+  "a1fc1139-c3f0-4f81-916c-4d8ab86a40d4": 1,
+  "a2380dc0-2dd7-4426-928d-2ed23fa2acfb": 0,
+  "a284df73-71f8-473c-ad26-26b807bfb861": 0,
+  "a2a7ab50-8b18-418d-8e9c-0a32defb8962": 0,
+  "a2b7c76f-c5ed-4d8e-8693-22e1fc441747": 0,
+  "a3013e34-9d21-44fa-bc55-c6dd0a668c76": 0,
+  "a30aa7d8-5198-4ac5-b360-54334717df8e": 0,
+  "a32745f3-abae-4cca-8988-b7adb6d19a62": 0,
+  "a35af61c-b402-4ca4-9169-9420e0fb4718": 0,
+  "a3b3edd3-1ca5-44d0-a684-5906d4754c23": 1,
+  "a3ba8ca6-95aa-467c-8dfb-d6549845d08e": 1,
+  "a3d1e7e9-47b2-43d0-9a79-25da23736352": 1,
+  "a4493bc7-2779-4b32-bd84-3152b0a5a074": 1,
+  "a49ea96d-43ff-4a7b-9cee-89ad8a656301": 1,
+  "a4b594cd-9fab-4a5b-8dc3-9d00f3f68f80": 0,
+  "a4b9c6d7-9d50-4c15-9dba-9382f37b8ab0": 0,
+  "a4cc6a78-71c7-4d11-9526-6ea69c3b1b20": 0,
+  "a542f87b-80f7-432f-9318-8724d7a06c1e": 1,
+  "a549c67e-df48-4998-b3f4-3ecc27a84d1e": 0,
+  "a56b5733-acac-4c89-b32b-8a8e542417ef": 1,
+  "a60e99bc-1e72-4d94-9ef3-8e2181e71f3f": 0,
+  "a69272dd-e18c-4b64-a739-2f00483ea4f0": 1,
+  "a6cd6f02-2fd8-47aa-ae7d-572588738953": 1,
+  "a7c7db2a-adcb-4f7f-9715-ab080d47a5c0": 1,
+  "a7c81b2e-9220-43bc-9773-892a172c569d": 0,
+  "a7ee15cb-8477-467e-8088-7005e8cf9765": 0,
+  "a80157f3-1cbb-4383-a164-72f9604f9ad2": 0,
+  "a813da7d-38fc-4cd1-8e39-9214c92e012a": 0,
+  "a891041b-4746-4e74-a749-2efec2da76aa": 0,
+  "a8bde2e6-e56e-4800-8fd1-75eb6562c848": 1,
+  "a92bde95-eab2-4c92-9454-3ff396763efa": 0,
+  "a9522c6a-f950-4ae2-b7e2-f8b1c74aa650": 0,
+  "a9866c40-0ba6-41be-8159-53f7501ac24d": 1,
+  "a9e94919-035c-4790-8930-70ea08b80a9e": 1,
+  "a9f7c72d-16d1-4836-aef0-db16d4a4ceab": 1,
+  "aa223353-6bb1-4d2d-b83d-a40d5b0efe89": 0,
+  "aa27b296-ff22-437a-8a1f-d43a810a3e63": 1,
+  "abdbcfa4-f7f7-4db2-9ef1-13b1926a5aae": 0,
+  "abfe50d5-d74e-42f1-bd3a-23ac4fbd0250": 1,
+  "ac34db13-a0e4-4b6f-9c67-71104688f83a": 1,
+  "acce1b08-3562-464b-a2f4-6ba5d23765cc": 1,
+  "ad5f346e-1a76-483d-a36d-eb362f123636": 0,
+  "ad8eb02f-de50-4f47-95b0-b5565503ebe1": 0,
+  "adbadf04-01c2-434a-9060-78d6f32139e1": 0,
+  "adc31748-2d34-4413-83b9-ab4b701c6e42": 0,
+  "adc9e908-9564-4b9b-b96e-e0ff8908043f": 0,
+  "add5d7cc-a5ea-4856-bf97-8d83f1176c40": 0,
+  "ade2e989-1e42-4eee-a4f6-e447546e7b4c": 1,
+  "ae1021a1-d7b6-48fa-b8e3-e8f582c3983e": 0,
+  "ae1b86af-c11c-4665-8fd0-0034f6d7436d": 1,
+  "ae1d0e83-5435-44e3-a864-0e070d707844": 0,
+  "ae385705-7d68-48b2-b3eb-4d3f407011ef": 0,
+  "ae47be6a-4158-4068-8f78-bf065732343e": 0,
+  "ae66a0b5-5454-4d77-a5ad-ad0818f16f44": 1,
+  "af779549-12ef-4257-8802-15a10ee3a2b2": 0,
+  "af9941d0-a70d-44b9-81a8-b36ac3561635": 0,
+  "b07d1c0a-dffc-4b03-b20c-bba88fb97786": 0,
+  "b08d95d1-6cdb-4c49-a5fe-9c65ad614380": 1,
+  "b0e90143-24e8-4809-b98f-e6a0f68128e3": 1,
+  "b24e5fd7-9028-4c8f-824f-ac15e64fdfa2": 0,
+  "b26cc4c4-6406-4b6f-aa6e-70d7a40efdca": 0,
+  "b3d2c1fd-64e7-48da-bff0-fd903e9e958e": 1,
+  "b3dbdef4-56f8-4de9-b8de-689bbf386913": 1,
+  "b40e7c45-be6e-4bcf-8909-008a2c0f5cfd": 0,
+  "b40f0ce3-12b1-4f43-b944-72659d614a68": 1,
+  "b45ffa5e-06c2-4076-a411-a50b6ace45d7": 1,
+  "b4add3ad-b984-42cf-8232-37c6c88fd1a8": 0,
+  "b4b471fe-8881-4b81-be1a-97cd542af54e": 1,
+  "b53a6666-fc10-4c20-a528-ca3410301ee6": 1,
+  "b58c6d5c-dfb7-42eb-bf60-99261fcb2529": 1,
+  "b592e0a4-3723-4ecd-8917-d21688f01174": 1,
+  "b600d33a-fb21-4324-a1ca-c1d7a0477385": 1,
+  "b61434e6-50aa-44b2-b71a-28f92f3b9a0c": 0,
+  "b65ae5a7-98db-4d7e-a61d-f817c3ab1128": 0,
+  "b663ce6d-54bd-4d27-92ab-f9933303912c": 1,
+  "b68dcd4e-fe32-43fe-8623-c23180d2a7ff": 0,
+  "b6a2c0ed-0e9a-42d2-954e-45a04684475b": 0,
+  "b6a7b765-eca1-4e3a-b4cd-9b034cd58967": 0,
+  "b72e8227-739f-4cb9-a05b-fc805dad42c8": 0,
+  "b799a4f6-262d-40ab-9062-57f20b80e5d2": 0,
+  "b7c0bfc2-67b1-4d75-9282-809fcdbf7359": 1,
+  "b87d5297-c950-4065-83a7-bdd9e4b1d57f": 0,
+  "b9f1dccb-c0c2-404c-9816-0e4f063c9fea": 1,
+  "bac19a6a-78b6-41b7-8ff6-e76bef28ca57": 1,
+  "bad0a7e1-343c-429f-b5a3-2ef19f738309": 1,
+  "bb1d9900-9dca-46b1-8b5a-1ca8f71b217c": 1,
+  "bbca9b7f-f597-463f-ae97-c07ba446d2f5": 0,
+  "bc344ab0-a68d-4e9b-8e54-7b15b66e51b7": 0,
+  "bc51d30c-ec89-47d4-af6a-6b7457a3b668": 1,
+  "bc8084bc-6766-4cbe-9c2d-3bc773a79745": 0,
+  "bcdef367-7cbf-42f7-9e0d-03c538830f4b": 1,
+  "bd46d4c3-19d2-4bae-90d8-59b59791fb51": 1,
+  "bd8dd08c-7a3f-46c1-ad91-bfcff5291efa": 1,
+  "be19ad6d-957a-4296-aefc-82568ba143a6": 0,
+  "be6517e1-4cce-4b25-90ec-cec4c2004caa": 0,
+  "bedca51f-6219-44c3-b645-01315de4948d": 0,
+  "bf79d987-69e6-4056-b159-a47144d60b20": 0,
+  "bfb354ec-5e60-4f8a-a2bc-153c292c4da4": 0,
+  "c009a147-0b73-4574-8af9-3fb4c44dc121": 0,
+  "c02cfa0f-d509-4969-aa44-2c9f0aad0cbf": 1,
+  "c0956cce-8cfe-4fc5-a533-ab1cf5492388": 0,
+  "c13f6d9a-caff-41fc-b4f5-4e182fb0c2de": 0,
+  "c2576e78-492b-431b-b5b7-ad706495dade": 0,
+  "c267e19f-bfe9-466e-bc34-194e76e24419": 1,
+  "c3e72849-2718-40fc-9d41-357c4e3e0640": 0,
+  "c45a5580-ae56-42f3-8c88-a2a5ff6d3ae0": 0,
+  "c4849fc8-5be4-4a59-b263-a1a25e1f577b": 1,
+  "c4c524ed-d4a6-4873-9aa4-7979d4202e26": 1,
+  "c506f3e3-8f40-4bf7-81ea-281cc877d970": 0,
+  "c50710ed-a0cf-4b27-9ca3-db918927146f": 1,
+  "c52c44d4-c45c-46ac-9469-d0b72041804f": 0,
+  "c65818bb-330f-4ea8-9c0e-7be9c97ebbf2": 0,
+  "c753683e-18c6-4a92-ba47-5f3d7ed658e0": 1,
+  "c781b730-2cda-4072-8c45-ab602d5ff5c3": 0,
+  "c7a85004-a252-4b8a-96ba-321921e52fde": 1,
+  "c807ff5d-1b7b-48aa-bcda-493bfa190cce": 0,
+  "c8243fc0-d96f-4e9b-a225-33de6dffbd05": 1,
+  "c884b1f2-44f1-400f-85e0-9456eb260eed": 0,
+  "c8bf312b-b9aa-4777-a452-ac4142c5b03a": 0,
+  "c933ac6c-42b1-4747-90f1-f0c04af50e0b": 0,
+  "c982a75b-d9b4-4517-bf2f-a81fc84899fb": 0,
+  "c9bccf6b-7468-483a-9362-24d5aca77c14": 0,
+  "c9ca5fde-1959-4aa0-9c4a-1972e1d33698": 1,
+  "caa6de88-ba1e-4757-a497-55d1eb6301f3": 1,
+  "caa8839d-9e62-4ba7-b3b6-9ba95d2c6b02": 0,
+  "cae4198b-c482-4348-a935-c6de2f239572": 0,
+  "cbf79f34-3ce4-4aef-b261-fa63e4664539": 0,
+  "cc41b9fe-c0c8-455a-922a-2983aa11fa9e": 1,
+  "cc7bb3cc-a13d-48fd-918a-b8359089cf67": 1,
+  "cd0ce4aa-62b7-4684-8f0b-06e9eb5e327b": 1,
+  "cd45b0eb-1b13-4f31-9bac-5f55f7083fbc": 1,
+  "cd4b575f-b046-442a-b56d-12466c11a848": 0,
+  "cd6b36d3-b92b-4030-9df4-9a1a67396770": 0,
+  "cd7222d1-e61f-4110-ad98-bee36a89313e": 0,
+  "cda4512d-22d2-44a1-87f5-4d26df894603": 0,
+  "ce097ff6-0179-4466-b4ca-12b64cc2297c": 0,
+  "cefc4cf4-310b-45e7-b8e8-2c5509087e1c": 0,
+  "cf57f1e4-b234-4579-b9f4-fa59ad1f4e5c": 0,
+  "cffc5c92-d9d8-4f7f-9a5f-36d4ced7d9f9": 0,
+  "d088d1ab-d50a-420c-b4e1-093f22dde740": 1,
+  "d0a04395-bfa2-4813-b7da-a51dcb66fc54": 1,
+  "d0e6701d-2c36-4ec4-9204-cee46d42899c": 0,
+  "d0f583e2-e507-444d-888c-cbad058da885": 0,
+  "d2132f97-e38f-4c2c-ba14-ce567bb9b395": 1,
+  "d2c65e58-e053-47a9-bc29-ca61f55f3e42": 0,
+  "d37d61f4-d6ce-41ed-beae-52c51c54501b": 0,
+  "d3d24980-13b7-4154-9db8-0a06cbb4da1e": 0,
+  "d4155dd5-aea7-4761-9776-6687dd0113dd": 0,
+  "d4cbdc3d-ee36-44c5-8427-904bc3556713": 1,
+  "d540fe5a-b907-47aa-b255-4bbdcf397c0f": 1,
+  "d567ac0a-a96a-4dd0-bd06-88fd7df9552b": 1,
+  "d5c318b8-7aa5-4075-b9a6-b85617f408e9": 1,
+  "d5c3fa50-9510-4a1e-bbb3-4fc6fb174920": 1,
+  "d60a0836-3257-48ea-9f1a-d80b53dc0180": 0,
+  "d61337ce-b406-4474-9081-bc07a7d4fe3f": 1,
+  "d6d69b7a-f76d-4d2c-a4f6-57c9fb8298f0": 1,
+  "d6e3beda-b01c-41f7-8a15-fb10f75d3a70": 1,
+  "d7017def-a27b-4314-881b-47b678da66cf": 1,
+  "d7c77b39-85dc-4187-93ac-f5b71937781d": 0,
+  "d81410fb-c647-4cad-afd8-2413627af49b": 0,
+  "d89a7f0a-2ff0-40f6-ba3a-67e7bd7e73b9": 0,
+  "d8eb4b63-c2d7-4cb6-ab6b-ed06793f3d4c": 0,
+  "d8f42052-25c4-4653-8f3c-e73b16bc5962": 0,
+  "d8fa8f3f-965e-4e73-8a69-013c957d7e22": 0,
+  "d9380bcb-9ada-4af7-a7c6-03b43b276a3b": 0,
+  "d9418079-4828-4834-817c-e03011c82808": 1,
+  "d94939cb-7e99-4d4e-9d32-920bd78d532b": 1,
+  "da5ff323-e7fc-4a74-b3c7-ff26d3e84cc8": 1,
+  "da907cc1-5eae-410b-acbb-65134ea5f3b7": 1,
+  "dae83f21-7bd8-4f40-9948-3cd61b11c150": 1,
+  "db271346-2469-410d-acae-fdea603e64b8": 1,
+  "db56cad6-a4ce-440c-9579-d23b95691cb1": 1,
+  "db5fb1a7-d821-4b1a-9f75-ff6d03c1ad2f": 0,
+  "db65289a-d465-4508-b282-482116207d66": 0,
+  "db893e65-abd5-4700-8dc4-ebc73af9c379": 0,
+  "db950014-53ca-491d-81d7-98c80d747e98": 1,
+  "dbb0b217-f526-45ec-8fa3-641bd917657d": 1,
+  "dbe84c42-50b3-4d77-acb8-14de3e981646": 1,
+  "dc13c21a-c8c5-484b-8215-e1d79a4922e8": 1,
+  "dc691d17-85ef-4c4c-8577-31cdfb24b91d": 1,
+  "dc7bb39e-b38e-4df8-99f9-c0bd9bb5f776": 0,
+  "dcb80e2e-8c2d-4805-b59a-7551c5f1806a": 0,
+  "dd319cd5-5288-4325-b28d-845a0d4ade08": 1,
+  "dd6fbf35-4ae7-4eda-9122-fe46d9d84883": 0,
+  "ddacb097-78cc-42f7-822a-4dbf928fdc92": 1,
+  "ddca8c45-4c14-4de4-b5d2-2cd3e30bb72d": 1,
+  "de31412a-9b87-4653-bf2c-a29d17ecaf94": 1,
+  "de631aea-8208-4542-b4e1-efdca6f47de3": 0,
+  "de91de48-32c8-4433-b072-2fdc1364fe0d": 1,
+  "dea0adda-bd6b-42dd-82c1-01904dfcc9e4": 0,
+  "ded92605-3a45-4a21-b784-da7f891c8fa0": 1,
+  "def88752-3b27-4ae4-a629-ab8f58c00021": 1,
+  "df19703d-a67b-4df5-ae26-21bca506229e": 1,
+  "df7887eb-15fd-44e5-9ff5-44dce8292fc7": 1,
+  "e049381b-4b1f-44ad-a375-29b0689002b4": 0,
+  "e063940e-46e5-4226-896c-15abbd958c58": 0,
+  "e1377370-3938-483e-b4bf-c993c3d20724": 0,
+  "e1ac7900-8c1a-40ab-bb5e-6a513906b1d6": 0,
+  "e1bfa54b-3487-45ac-8c7c-9c462b469229": 0,
+  "e2306c89-9f21-4c3c-954f-3245051720b6": 1,
+  "e252d4f1-1108-4953-8b11-2c73d51604c8": 1,
+  "e2691d91-2a87-4f6f-9e52-3af9fc297244": 1,
+  "e2c99e75-3e14-4fe2-918c-8a80cff22758": 0,
+  "e2e031a8-5631-4da9-a7fb-489ff31bcf3e": 0,
+  "e370ff4e-be9b-4341-8e52-af8a9b15a068": 0,
+  "e4678016-ea6e-46e4-8e41-e6c2cb3debbc": 1,
+  "e4e865a8-f877-4a26-9955-31fb086bad6f": 1,
+  "e58d6b06-8179-415f-90f0-34cb158fd5e5": 0,
+  "e6e3774f-b72d-483b-9695-1373e568d99d": 1,
+  "e6f5b4c3-bc7c-4cd2-b48f-5557ac43199e": 1,
+  "e73cd43f-4db7-4e8b-827f-cfe5bf4d391f": 1,
+  "e746cc5f-1786-4cba-947d-9d6d35d49f7b": 1,
+  "e76e5b31-1fa7-4960-a60d-1b532e4c7076": 1,
+  "e792c81c-c010-4d7a-819d-6a00e8f6e5b9": 1,
+  "e7931834-80d0-4d8a-8776-79fd4f27f540": 0,
+  "e7af5ce0-ee85-488d-8b46-0d25ebcb71e3": 1,
+  "e854a91c-132d-4334-9bcd-31e101aa4483": 0,
+  "e8801545-d8ae-429c-83b2-7da844b6ca0d": 0,
+  "e8fec5af-8bb0-4422-b39b-0a9b3db1db05": 0,
+  "e9c415cd-a77c-4746-8c76-5ef4bb0485da": 1,
+  "ea5ac52a-f946-43fc-9825-53392a4914e7": 1,
+  "eafad727-08e5-4ed6-8b9a-cde5c4924acc": 0,
+  "eb035128-ed24-49c4-a200-3ac681626aad": 1,
+  "eb2720ae-bf89-4af1-b7d5-aead4a96d9eb": 0,
+  "eb35c360-fe98-424b-8b8b-1d97b8cddc07": 1,
+  "ebaa1bf6-4766-4e77-9cee-2b5e43c868bc": 1,
+  "ebf33942-fead-4e84-a06f-d1822f46343c": 0,
+  "ec4a27cf-90aa-4235-9894-0bbff5e41adf": 1,
+  "ec50a87e-04f2-429b-a63f-d01f2fbc838e": 1,
+  "ec7b06f9-3b98-454b-9358-258f5c54c798": 1,
+  "ec975d38-d302-40e6-aa16-cfc0969334fb": 1,
+  "ecbde634-cf81-48fc-ac59-e1862bdceaed": 1,
+  "ee11f928-d67a-4214-9870-ece8de8e4ee0": 1,
+  "ee12c648-016b-4957-b944-35de0cd56ea1": 1,
+  "eeab593a-82f3-4b69-a330-25c9d9b08818": 1,
+  "f00fc982-a0e9-49a7-baa5-b928d82e81bb": 0,
+  "f01ed706-5571-4c25-ab42-39ffa2158d34": 1,
+  "f055b768-9989-4b39-92bc-418b58f42c55": 0,
+  "f0579f63-4677-41dd-a18f-ea37c87cb1e1": 1,
+  "f0d54441-96c0-4b43-9f91-4c603076eabe": 0,
+  "f199eaff-cab0-4a9b-bae9-07841ed16cc6": 0,
+  "f1a80d29-b90f-4c8d-bf67-ba3363726ee1": 0,
+  "f1e1ed40-a9e2-4c28-9319-1733a5e4822d": 0,
+  "f1e8413b-104d-499e-9307-37925a32781d": 1,
+  "f1f45954-9f39-47db-867d-538b1e3f977c": 1,
+  "f1f87b69-3243-4947-8aa9-8d1128362b19": 1,
+  "f210755a-4428-41a4-a0b5-84239018af9b": 1,
+  "f2355d71-b66a-4e50-b44a-adabcf2ccaa2": 0,
+  "f24cd186-1a76-4233-b9d0-592409d84e45": 0,
+  "f25765ee-3b6a-40cf-bd75-f8b36c2be68c": 0,
+  "f291c849-3b61-4307-92fa-882dae7ef35b": 1,
+  "f2b8025c-bce4-4de3-82e0-5d4bc2c518a1": 1,
+  "f2d0a392-6cbe-4af6-8f5b-2f86a6847d54": 1,
+  "f3216407-4c65-476e-883a-4e2709bb5ce3": 1,
+  "f36cde3d-8a35-4690-9956-66293b62dd7d": 1,
+  "f37f8b9b-8e52-4b8c-b3ba-a05e9d016dba": 1,
+  "f3cd0a59-6950-42fb-b01c-4b3f8e70c34e": 0,
+  "f3e68141-5b99-42be-93da-a2d8ffbca268": 0,
+  "f41c9aa8-3332-48f5-ac99-09b621583113": 0,
+  "f528f9eb-c553-44d6-be09-418d84e091c7": 1,
+  "f53aa94f-fd1d-4823-a58a-324660c686f7": 1,
+  "f5437594-9feb-4f99-85be-4a47ee5c9308": 0,
+  "f636be39-d55e-43f2-a98a-2feb099060b1": 1,
+  "f6418452-267d-4853-b29b-1d5b16b26d29": 0,
+  "f67e7794-9dd0-4cd9-8d2e-900cf501e22b": 0,
+  "f6843189-c57b-4bda-9a33-91dafa1d773c": 0,
+  "f735ac18-1363-46e9-bd31-4860e7b42687": 0,
+  "f79841a2-5b88-4c89-a63d-a94f1035c8fd": 0,
+  "f7e72506-7108-4d3c-8298-3cb5503da109": 0,
+  "f8428e38-3eeb-4fd1-8aff-30a8259a1294": 0,
+  "f85cc3af-a6b7-4db3-8b36-f76c3b17eac3": 1,
+  "f86aa3f9-0d1a-4e17-b986-b52478dd0fad": 1,
+  "f871a1ed-17d6-4b54-8166-834df57c8999": 0,
+  "f8911297-88e0-4b7e-a18b-c5852bbaeccf": 0,
+  "f91361a5-2908-4420-ab35-136ea64fb492": 0,
+  "f914f3a0-0178-4eaa-b513-7978bde8c44a": 0,
+  "f95159ee-a9ee-47bc-b877-e51dd31051fb": 1,
+  "f9610702-2ed4-45e1-9758-cebc9e76a360": 0,
+  "f9c05e16-1453-445e-a6fe-4dda729d9810": 1,
+  "f9cc398e-3e1b-42f7-ba6d-28c86762fa0d": 0,
+  "f9ccca9a-3d87-4b94-b376-6ecd66a95631": 1,
+  "fa5e237c-676f-4712-afbf-d9c14ca640c8": 1,
+  "fa8af858-1163-405f-a882-07d2aab64860": 0,
+  "faea9c06-a31e-419d-a935-c09d39c7fc5b": 1,
+  "fb5827ed-c53d-4c66-986b-76fe85d5854b": 1,
+  "fbd3dc82-ec17-4996-9ed3-25cee01bf4cd": 1,
+  "fd0baeba-5f70-46d0-8964-06f2619bf8dc": 1,
+  "fd75dc77-9913-46ae-9972-ff74e34e401a": 0,
+  "fd8338d0-0331-4087-9047-0bfc3e43b386": 1,
+  "fd9d9a92-7ca6-4c7f-95d8-a47ead2ae726": 1,
+  "fe37bd1d-b3ad-42b1-a59a-bb81ebda24db": 1,
+  "ff80d03c-d1a7-4ede-a99d-3a93bdc5c722": 1,
+  "ff8f590c-0834-4446-b1f9-b52f214734ac": 1
+ }
+}

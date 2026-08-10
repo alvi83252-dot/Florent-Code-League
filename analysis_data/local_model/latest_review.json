@@ -1,0 +1,12 @@
+{
+  "base_url": "http://127.0.0.1:8080/v1",
+  "available_models": [
+    "/home/pengen/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf"
+  ],
+  "selected_model": "/home/pengen/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+  "generated_at": "2026-08-07T14:16:20.893607+00:00",
+  "evidence": [
+    "analysis_data/ranker_profile_latest.json"
+  ],
+  "review": "1. **Hypothesis: Early Harvester Saturation Limits Late-Game Scaling**\n   (1) **Claim:** The high variance in harvester milestones (median 35 vs mean 94 for 5 units) indicates builders are inefficiently routing or waiting for resources, causing a bottleneck that delays gunner production.\n   (2) **Experiment:** Implement a \"greedy nearest resource\" builder policy that prioritizes building harvesters on the closest visible ore node, ignoring conveyor construction until 3 harvesters are active.\n   (3) **Rejection Metrics:** Track `time_to_5_harvesters` and `conveyor_build_rate`. If the mean time to 5 harvesters does not decrease significantly (<10 turns) and conveyor count remains low, the hypothesis is rejected.\n   (4) **Trade-off:** Faster early economy may leave the core vulnerable to early aggression if gunners are delayed beyond turn 25."
+}

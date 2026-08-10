@@ -1,0 +1,227 @@
+{
+ "overall": {
+  "games": 175,
+  "our_home": {
+   "n": 1202,
+   "median_life": 96.0,
+   "mean_life": 179.2,
+   "ever_fired": 0.889,
+   "median_shots": 7.0,
+   "mean_shots": 14.47,
+   "survived_to_end": 0.45,
+   "per_game": 6.87,
+   "per_100_turns": 1.84
+  },
+  "their_home": {
+   "n": 513,
+   "median_life": 49,
+   "mean_life": 120.2,
+   "ever_fired": 0.91,
+   "median_shots": 5,
+   "mean_shots": 9.79,
+   "survived_to_end": 0.409,
+   "per_game": 2.93,
+   "per_100_turns": 0.79
+  },
+  "our_siege": {
+   "n": 203,
+   "median_life": 102,
+   "mean_life": 208.0,
+   "ever_fired": 0.961,
+   "median_shots": 11,
+   "mean_shots": 34.94,
+   "survived_to_end": 0.576,
+   "per_game": 1.16,
+   "per_100_turns": 0.31
+  },
+  "their_siege": {
+   "n": 1987,
+   "median_life": 28,
+   "mean_life": 77.3,
+   "ever_fired": 0.907,
+   "median_shots": 6,
+   "mean_shots": 15.44,
+   "survived_to_end": 0.418,
+   "per_game": 11.35,
+   "per_100_turns": 3.04
+  },
+  "our_field": {
+   "n": 46,
+   "median_life": 274.0,
+   "mean_life": 354.4,
+   "ever_fired": 0.891,
+   "median_shots": 7.5,
+   "mean_shots": 33,
+   "survived_to_end": 0.652,
+   "per_game": 0.26,
+   "per_100_turns": 0.07
+  },
+  "their_field": {
+   "n": 173,
+   "median_life": 96,
+   "mean_life": 208.2,
+   "ever_fired": 0.838,
+   "median_shots": 6,
+   "mean_shots": 9.18,
+   "survived_to_end": 0.561,
+   "per_game": 0.99,
+   "per_100_turns": 0.26
+  },
+  "besiegers_per_game": 11.35,
+  "answered_share": 0.323,
+  "our_core_destroyed_rate": 0.811,
+  "win_rate": 0.143,
+  "median_turns": 297,
+  "mean_turns": 373.3
+ },
+ "won": {
+  "games": 25,
+  "our_home": {
+   "n": 248,
+   "median_life": 286.0,
+   "mean_life": 371.9,
+   "ever_fired": 0.786,
+   "median_shots": 6.0,
+   "mean_shots": 21.21,
+   "survived_to_end": 0.77,
+   "per_game": 9.92,
+   "per_100_turns": 1.47
+  },
+  "their_home": {
+   "n": 117,
+   "median_life": 50,
+   "mean_life": 144.2,
+   "ever_fired": 0.821,
+   "median_shots": 5,
+   "mean_shots": 8.83,
+   "survived_to_end": 0.197,
+   "per_game": 4.68,
+   "per_100_turns": 0.69
+  },
+  "our_siege": {
+   "n": 102,
+   "median_life": 130.5,
+   "mean_life": 205.3,
+   "ever_fired": 0.951,
+   "median_shots": 10.5,
+   "mean_shots": 39.35,
+   "survived_to_end": 0.765,
+   "per_game": 4.08,
+   "per_100_turns": 0.61
+  },
+  "their_siege": {
+   "n": 199,
+   "median_life": 6,
+   "mean_life": 27.0,
+   "ever_fired": 0.824,
+   "median_shots": 2,
+   "mean_shots": 8.72,
+   "survived_to_end": 0.04,
+   "per_game": 7.96,
+   "per_100_turns": 1.18
+  },
+  "our_field": {
+   "n": 20,
+   "median_life": 592.0,
+   "mean_life": 485.4,
+   "ever_fired": 1.0,
+   "median_shots": 10.0,
+   "mean_shots": 43.1,
+   "survived_to_end": 0.75,
+   "per_game": 0.8,
+   "per_100_turns": 0.12
+  },
+  "their_field": {
+   "n": 55,
+   "median_life": 73,
+   "mean_life": 186.6,
+   "ever_fired": 0.691,
+   "median_shots": 5,
+   "mean_shots": 8,
+   "survived_to_end": 0.364,
+   "per_game": 2.2,
+   "per_100_turns": 0.33
+  },
+  "besiegers_per_game": 7.96,
+  "answered_share": 0.442,
+  "our_core_destroyed_rate": 0.0,
+  "win_rate": 1.0,
+  "median_turns": 717,
+  "mean_turns": 673.6
+ },
+ "lost": {
+  "games": 150,
+  "our_home": {
+   "n": 954,
+   "median_life": 75.0,
+   "mean_life": 129.1,
+   "ever_fired": 0.915,
+   "median_shots": 7.0,
+   "mean_shots": 12.72,
+   "survived_to_end": 0.367,
+   "per_game": 6.36,
+   "per_100_turns": 1.97
+  },
+  "their_home": {
+   "n": 396,
+   "median_life": 47.5,
+   "mean_life": 113.1,
+   "ever_fired": 0.937,
+   "median_shots": 5.0,
+   "mean_shots": 10.07,
+   "survived_to_end": 0.472,
+   "per_game": 2.64,
+   "per_100_turns": 0.82
+  },
+  "our_siege": {
+   "n": 101,
+   "median_life": 77,
+   "mean_life": 210.7,
+   "ever_fired": 0.97,
+   "median_shots": 13,
+   "mean_shots": 30.49,
+   "survived_to_end": 0.386,
+   "per_game": 0.67,
+   "per_100_turns": 0.21
+  },
+  "their_siege": {
+   "n": 1788,
+   "median_life": 32.0,
+   "mean_life": 82.9,
+   "ever_fired": 0.916,
+   "median_shots": 7.0,
+   "mean_shots": 16.18,
+   "survived_to_end": 0.46,
+   "per_game": 11.92,
+   "per_100_turns": 3.69
+  },
+  "our_field": {
+   "n": 26,
+   "median_life": 194.0,
+   "mean_life": 253.7,
+   "ever_fired": 0.808,
+   "median_shots": 7.5,
+   "mean_shots": 25.23,
+   "survived_to_end": 0.577,
+   "per_game": 0.17,
+   "per_100_turns": 0.05
+  },
+  "their_field": {
+   "n": 118,
+   "median_life": 97.0,
+   "mean_life": 218.2,
+   "ever_fired": 0.907,
+   "median_shots": 6.0,
+   "mean_shots": 9.73,
+   "survived_to_end": 0.653,
+   "per_game": 0.79,
+   "per_100_turns": 0.24
+  },
+  "besiegers_per_game": 11.92,
+  "answered_share": 0.309,
+  "our_core_destroyed_rate": 0.947,
+  "win_rate": 0.0,
+  "median_turns": 257.0,
+  "mean_turns": 323.3
+ }
+}

@@ -1,0 +1,108 @@
+{
+  "candidate_replay_team": 0,
+  "candidate_side": "A",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T13:35:04+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_railguard_v2/7fef8a0a-a255-403c-aac8-02aa8cbe48ce/game_2.replay26",
+  "final_counts": [
+    {
+      "builder": 8,
+      "conveyor": 7,
+      "harvester": 2
+    },
+    {
+      "builder": 8,
+      "conveyor": 47,
+      "harvester": 4,
+      "sentinel": 2
+    }
+  ],
+  "fires": [
+    0,
+    23
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 104,
+      "harvester": 100,
+      "sentinel": 7
+    },
+    {
+      "builder": 0,
+      "conveyor": 12,
+      "harvester": 10,
+      "sentinel": 91
+    }
+  ],
+  "game_number": 2,
+  "gate_job": "group-2-A",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          7,
+          9
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          19,
+          9
+        ],
+        "team": 1
+      }
+    ],
+    "height": 20,
+    "width": 28
+  },
+  "map_name": "heart",
+  "match_id": "7fef8a0a-a255-403c-aac8-02aa8cbe48ce",
+  "placements": [
+    {
+      "builder": 8,
+      "conveyor": 7,
+      "harvester": 2,
+      "sentinel": 1
+    },
+    {
+      "builder": 8,
+      "conveyor": 50,
+      "harvester": 7,
+      "sentinel": 2
+    }
+  ],
+  "players": [
+    {
+      "ammo": 6,
+      "resources_collected": 70,
+      "titanium": 18,
+      "titanium_collected": 70
+    },
+    {
+      "ammo": 26,
+      "resources_collected": 990,
+      "titanium": 47,
+      "titanium_collected": 990
+    }
+  ],
+  "removals": [
+    {
+      "sentinel": 1
+    },
+    {
+      "conveyor": 3,
+      "harvester": 3
+    }
+  ],
+  "turns": 141,
+  "win_condition": "core_destroyed",
+  "winner": 1
+}

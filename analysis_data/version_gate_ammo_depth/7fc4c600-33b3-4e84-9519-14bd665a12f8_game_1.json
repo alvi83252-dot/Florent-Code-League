@@ -1,0 +1,118 @@
+{
+  "candidate_replay_team": 1,
+  "candidate_side": "B",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T21:33:10+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_ammo_depth/7fc4c600-33b3-4e84-9519-14bd665a12f8/game_1.replay26",
+  "final_counts": [
+    {
+      "barrier": 1,
+      "builder": 3,
+      "conveyor": 4,
+      "gunner": 7,
+      "harvester": 1
+    },
+    {
+      "builder": 4,
+      "conveyor": 2,
+      "gunner": 7,
+      "harvester": 1
+    }
+  ],
+  "fires": [
+    441,
+    116
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "barrier": 33,
+      "builder": 0,
+      "conveyor": 6,
+      "gunner": 4,
+      "harvester": 4
+    },
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 6,
+      "harvester": 4
+    }
+  ],
+  "game_number": 1,
+  "gate_job": "group-2-B",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          2
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          6,
+          6
+        ],
+        "team": 1
+      }
+    ],
+    "height": 10,
+    "width": 10
+  },
+  "map_name": "fjordgate",
+  "match_id": "7fc4c600-33b3-4e84-9519-14bd665a12f8",
+  "placements": [
+    {
+      "barrier": 3,
+      "builder": 5,
+      "conveyor": 9,
+      "gunner": 16,
+      "harvester": 2
+    },
+    {
+      "builder": 5,
+      "conveyor": 15,
+      "gunner": 13,
+      "harvester": 4
+    }
+  ],
+  "players": [
+    {
+      "ammo": 3,
+      "resources_collected": 2440,
+      "titanium": 103,
+      "titanium_collected": 2440
+    },
+    {
+      "ammo": 0,
+      "resources_collected": 1080,
+      "titanium": 101,
+      "titanium_collected": 1080
+    }
+  ],
+  "removals": [
+    {
+      "barrier": 2,
+      "builder": 2,
+      "conveyor": 5,
+      "gunner": 9,
+      "harvester": 1
+    },
+    {
+      "builder": 1,
+      "conveyor": 13,
+      "gunner": 6,
+      "harvester": 3
+    }
+  ],
+  "turns": 1000,
+  "win_condition": "titanium_collected",
+  "winner": 0
+}

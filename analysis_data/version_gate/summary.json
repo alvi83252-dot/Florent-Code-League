@@ -1,0 +1,19 @@
+{
+  "baseline": "/home/pengen/Desktop/DCIM/stocholm_hackathon/automation/baselines/v23_authoritative.zip",
+  "baseline_sha256": "c39c07e80eafc8802e32e7f93e61b5c174215585af3b422ba358027d4df52c9b",
+  "candidate": "/home/pengen/Desktop/DCIM/stocholm_hackathon/florent_relay_siege_bot.zip",
+  "candidate_resignations": 0,
+  "candidate_sha256": "98dfa33afd6987a7140f0b1e8d8465a858274902870074d9ea5fea95337d9616",
+  "completed_games": 25,
+  "expected_games": 30,
+  "generated_at": "2026-08-07T04:20:52+00:00",
+  "losses": 13,
+  "maps_lost_both_seats": [
+    "heart"
+  ],
+  "one_sided_binomial_pvalue": 1.0,
+  "promotion_eligible": false,
+  "schema": 1,
+  "ties": 0,
+  "wins": 12
+}

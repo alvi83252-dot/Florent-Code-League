@@ -1,0 +1,90 @@
+{
+  "replays": 35,
+  "team_samples": 70,
+  "mean_turns": 328.71,
+  "milestones": {
+    "harvester": {
+      "1": {
+        "samples": 69,
+        "median_turn": 4.0,
+        "mean_turn": 5.36
+      },
+      "2": {
+        "samples": 62,
+        "median_turn": 7.5,
+        "mean_turn": 13.11
+      },
+      "3": {
+        "samples": 54,
+        "median_turn": 12.0,
+        "mean_turn": 20.3
+      },
+      "5": {
+        "samples": 39,
+        "median_turn": 35.0,
+        "mean_turn": 94.28
+      },
+      "8": {
+        "samples": 20,
+        "median_turn": 82.5,
+        "mean_turn": 181.55
+      }
+    },
+    "conveyor": {
+      "5": {
+        "samples": 65,
+        "median_turn": 11.0,
+        "mean_turn": 21.42
+      },
+      "10": {
+        "samples": 58,
+        "median_turn": 19.5,
+        "mean_turn": 57.53
+      },
+      "20": {
+        "samples": 41,
+        "median_turn": 40.0,
+        "mean_turn": 78.07
+      },
+      "30": {
+        "samples": 27,
+        "median_turn": 64.0,
+        "mean_turn": 99.04
+      },
+      "40": {
+        "samples": 19,
+        "median_turn": 74.0,
+        "mean_turn": 140.89
+      }
+    },
+    "gunner": {
+      "1": {
+        "samples": 70,
+        "median_turn": 22.0,
+        "mean_turn": 26.36
+      },
+      "3": {
+        "samples": 51,
+        "median_turn": 48.0,
+        "mean_turn": 78.24
+      },
+      "5": {
+        "samples": 16,
+        "median_turn": 130.0,
+        "mean_turn": 209.81
+      },
+      "10": {
+        "samples": 6,
+        "median_turn": 197.0,
+        "mean_turn": 194.67
+      }
+    }
+  },
+  "mean_final_assets": {
+    "builder": 4.34,
+    "harvester": 4.36,
+    "conveyor": 26.86,
+    "gunner": 3.51,
+    "sentinel": 0.73
+  }
+}

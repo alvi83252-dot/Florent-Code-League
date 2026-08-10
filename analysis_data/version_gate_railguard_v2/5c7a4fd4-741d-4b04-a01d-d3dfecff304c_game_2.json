@@ -1,0 +1,110 @@
+{
+  "candidate_replay_team": 0,
+  "candidate_side": "A",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T13:35:11+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_railguard_v2/5c7a4fd4-741d-4b04-a01d-d3dfecff304c/game_2.replay26",
+  "final_counts": [
+    {
+      "builder": 8,
+      "conveyor": 11,
+      "harvester": 2
+    },
+    {
+      "builder": 9,
+      "conveyor": 26,
+      "harvester": 6,
+      "sentinel": 1
+    }
+  ],
+  "fires": [
+    3,
+    5
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 8,
+      "harvester": 5,
+      "sentinel": 5
+    },
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 5,
+      "harvester": 3,
+      "sentinel": 111
+    }
+  ],
+  "game_number": 2,
+  "gate_job": "group-3-A",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          5,
+          3
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          14,
+          3
+        ],
+        "team": 1
+      }
+    ],
+    "height": 8,
+    "width": 21
+  },
+  "map_name": "moonrise",
+  "match_id": "5c7a4fd4-741d-4b04-a01d-d3dfecff304c",
+  "placements": [
+    {
+      "builder": 8,
+      "conveyor": 12,
+      "harvester": 2,
+      "sentinel": 1
+    },
+    {
+      "builder": 9,
+      "conveyor": 26,
+      "gunner": 1,
+      "harvester": 6,
+      "sentinel": 1
+    }
+  ],
+  "players": [
+    {
+      "ammo": 32,
+      "resources_collected": 470,
+      "titanium": 517,
+      "titanium_collected": 470
+    },
+    {
+      "ammo": 26,
+      "resources_collected": 1420,
+      "titanium": 505,
+      "titanium_collected": 1420
+    }
+  ],
+  "removals": [
+    {
+      "conveyor": 1,
+      "sentinel": 1
+    },
+    {
+      "gunner": 1
+    }
+  ],
+  "turns": 115,
+  "win_condition": "core_destroyed",
+  "winner": 1
+}

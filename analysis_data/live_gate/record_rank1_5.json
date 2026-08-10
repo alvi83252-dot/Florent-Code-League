@@ -1,0 +1,44 @@
+{
+ "authoritative": {
+  "at": "2026-08-09T17:51:20+00:00",
+  "game_win_rate": 0.08,
+  "games": 25,
+  "games_lost": 23,
+  "games_won": 2,
+  "kind": "baseline",
+  "matches": 5,
+  "per_opponent": [
+   {
+    "match_id": "66a20690-6618-4583-ac4f-ac7ad51c53fc",
+    "opponent": "Clankers",
+    "our_games": 0,
+    "their_games": 5
+   },
+   {
+    "match_id": "45d50f63-5bef-42e4-aa0a-cd961c8b2997",
+    "opponent": "Pantheon",
+    "our_games": 0,
+    "their_games": 5
+   },
+   {
+    "match_id": "43a76915-14b9-4335-b8b0-36559424136a",
+    "opponent": "Pivot",
+    "our_games": 2,
+    "their_games": 3
+   },
+   {
+    "match_id": "ae66a0b5-5454-4d77-a5ad-ad0818f16f44",
+    "opponent": "not adgato",
+    "our_games": 0,
+    "their_games": 5
+   },
+   {
+    "match_id": "7ca42066-0a35-4cec-8a26-0910064e8b0c",
+    "opponent": "sporks",
+    "our_games": 0,
+    "their_games": 5
+   }
+  ],
+  "version": 49
+ }
+}

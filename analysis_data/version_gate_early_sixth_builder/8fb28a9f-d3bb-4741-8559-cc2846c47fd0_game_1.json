@@ -1,0 +1,113 @@
+{
+  "candidate_replay_team": 1,
+  "candidate_side": "B",
+  "candidate_won": true,
+  "collected_at": "2026-08-07T12:30:27+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_sixth_builder/8fb28a9f-d3bb-4741-8559-cc2846c47fd0/game_1.replay26",
+  "final_counts": [
+    {
+      "builder": 5,
+      "gunner": 1
+    },
+    {
+      "builder": 5,
+      "conveyor": 3,
+      "gunner": 9,
+      "harvester": 1
+    }
+  ],
+  "fires": [
+    9,
+    38
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 7,
+      "harvester": 3,
+      "sentinel": 24
+    },
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 6,
+      "harvester": 3
+    }
+  ],
+  "game_number": 1,
+  "gate_job": "group-1-B",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          6,
+          4
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          6,
+          12
+        ],
+        "team": 1
+      }
+    ],
+    "height": 18,
+    "width": 14
+  },
+  "map_name": "antler",
+  "match_id": "8fb28a9f-d3bb-4741-8559-cc2846c47fd0",
+  "placements": [
+    {
+      "builder": 5,
+      "conveyor": 5,
+      "gunner": 6,
+      "harvester": 2,
+      "sentinel": 1
+    },
+    {
+      "builder": 5,
+      "conveyor": 21,
+      "gunner": 15,
+      "harvester": 5
+    }
+  ],
+  "players": [
+    {
+      "ammo": 0,
+      "resources_collected": 290,
+      "titanium": 20,
+      "titanium_collected": 290
+    },
+    {
+      "ammo": 2,
+      "resources_collected": 3720,
+      "titanium": 54,
+      "titanium_collected": 3720
+    }
+  ],
+  "removals": [
+    {
+      "conveyor": 5,
+      "gunner": 5,
+      "harvester": 2,
+      "sentinel": 1
+    },
+    {
+      "conveyor": 18,
+      "gunner": 6,
+      "harvester": 4
+    }
+  ],
+  "turns": 1000,
+  "win_condition": "titanium_collected",
+  "winner": 1
+}

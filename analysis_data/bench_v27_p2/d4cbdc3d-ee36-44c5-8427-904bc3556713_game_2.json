@@ -1,0 +1,121 @@
+{
+  "collected_at": "2026-08-07T23:09:12+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v27_p2/d4cbdc3d-ee36-44c5-8427-904bc3556713/game_2.replay26",
+  "final_counts": [
+    {
+      "builder": 5,
+      "conveyor": 22,
+      "core": 1,
+      "gunner": 3,
+      "harvester": 7
+    },
+    {
+      "builder": 4,
+      "conveyor": 27,
+      "gunner": 5,
+      "harvester": 7,
+      "sentinel": 3
+    }
+  ],
+  "fires": [
+    136,
+    0
+  ],
+  "first_core_damage": [
+    null,
+    25
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 8,
+      "gunner": 24,
+      "harvester": 6
+    },
+    {
+      "barrier": 51,
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 32,
+      "harvester": 3,
+      "sentinel": 25
+    }
+  ],
+  "game_number": 2,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          5,
+          5
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          19,
+          19
+        ],
+        "team": 1
+      }
+    ],
+    "height": 26,
+    "width": 26
+  },
+  "map_name": "archipelago",
+  "match_id": "d4cbdc3d-ee36-44c5-8427-904bc3556713",
+  "opponent_rank": 6,
+  "opponent_team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+  "opponent_team_name": "team lazy",
+  "own_replay_team": 1,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 5,
+      "conveyor": 22,
+      "gunner": 3,
+      "harvester": 8
+    },
+    {
+      "barrier": 1,
+      "builder": 5,
+      "conveyor": 27,
+      "gunner": 6,
+      "harvester": 7,
+      "sentinel": 4
+    }
+  ],
+  "players": [
+    {
+      "ammo": 24,
+      "resources_collected": 830,
+      "titanium": 57,
+      "titanium_collected": 830
+    },
+    {
+      "ammo": 0,
+      "resources_collected": 990,
+      "titanium": 36,
+      "titanium_collected": 990
+    }
+  ],
+  "removals": [
+    {
+      "harvester": 1
+    },
+    {
+      "barrier": 1,
+      "builder": 1,
+      "core": 1,
+      "gunner": 1,
+      "sentinel": 1
+    }
+  ],
+  "replay_sha256": "8530c3ea4fca587901e0c0b6d29194e116200591fc481360e2c5397798d40124",
+  "turns": 82,
+  "winner": 0,
+  "winner_team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+  "won": false
+}

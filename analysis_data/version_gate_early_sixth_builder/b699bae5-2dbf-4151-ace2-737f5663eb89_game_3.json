@@ -1,0 +1,114 @@
+{
+  "candidate_replay_team": 0,
+  "candidate_side": "A",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T12:30:33+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_sixth_builder/b699bae5-2dbf-4151-ace2-737f5663eb89/game_3.replay26",
+  "final_counts": [
+    {
+      "builder": 7,
+      "conveyor": 33,
+      "gunner": 12,
+      "harvester": 4
+    },
+    {
+      "builder": 2,
+      "conveyor": 23,
+      "gunner": 6,
+      "harvester": 1
+    }
+  ],
+  "fires": [
+    153,
+    88
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 47,
+      "harvester": 5
+    },
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 75,
+      "harvester": 5
+    }
+  ],
+  "game_number": 3,
+  "gate_job": "group-2-A",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          20
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          21,
+          3
+        ],
+        "team": 1
+      }
+    ],
+    "height": 25,
+    "width": 25
+  },
+  "map_name": "hive",
+  "match_id": "b699bae5-2dbf-4151-ace2-737f5663eb89",
+  "placements": [
+    {
+      "builder": 8,
+      "conveyor": 91,
+      "gunner": 17,
+      "harvester": 11
+    },
+    {
+      "builder": 7,
+      "conveyor": 48,
+      "gunner": 31,
+      "harvester": 9
+    }
+  ],
+  "players": [
+    {
+      "ammo": 36,
+      "resources_collected": 2830,
+      "titanium": 252,
+      "titanium_collected": 2830
+    },
+    {
+      "ammo": 3,
+      "resources_collected": 3450,
+      "titanium": 96,
+      "titanium_collected": 3450
+    }
+  ],
+  "removals": [
+    {
+      "builder": 1,
+      "conveyor": 58,
+      "gunner": 5,
+      "harvester": 7
+    },
+    {
+      "builder": 5,
+      "conveyor": 25,
+      "gunner": 25,
+      "harvester": 8
+    }
+  ],
+  "turns": 1000,
+  "win_condition": "titanium_collected",
+  "winner": 1
+}

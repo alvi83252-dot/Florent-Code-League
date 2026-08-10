@@ -1,0 +1,109 @@
+{
+  "candidate_replay_team": 0,
+  "candidate_side": "A",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T13:35:03+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_railguard_v2/7fef8a0a-a255-403c-aac8-02aa8cbe48ce/game_1.replay26",
+  "final_counts": [
+    {
+      "builder": 4,
+      "conveyor": 1,
+      "harvester": 2
+    },
+    {
+      "builder": 5,
+      "conveyor": 9,
+      "gunner": 8,
+      "harvester": 2
+    }
+  ],
+  "fires": [
+    3,
+    30
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 8,
+      "harvester": 6,
+      "sentinel": 4
+    },
+    {
+      "builder": 0,
+      "conveyor": 6,
+      "gunner": 4,
+      "harvester": 4
+    }
+  ],
+  "game_number": 1,
+  "gate_job": "group-2-A",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          2
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          6,
+          6
+        ],
+        "team": 1
+      }
+    ],
+    "height": 10,
+    "width": 10
+  },
+  "map_name": "fjordgate",
+  "match_id": "7fef8a0a-a255-403c-aac8-02aa8cbe48ce",
+  "placements": [
+    {
+      "builder": 6,
+      "conveyor": 1,
+      "harvester": 2,
+      "sentinel": 3
+    },
+    {
+      "builder": 5,
+      "conveyor": 9,
+      "gunner": 9,
+      "harvester": 3
+    }
+  ],
+  "players": [
+    {
+      "ammo": 2,
+      "resources_collected": 0,
+      "titanium": 1,
+      "titanium_collected": 0
+    },
+    {
+      "ammo": 0,
+      "resources_collected": 870,
+      "titanium": 71,
+      "titanium_collected": 870
+    }
+  ],
+  "removals": [
+    {
+      "builder": 2,
+      "sentinel": 3
+    },
+    {
+      "gunner": 1,
+      "harvester": 1
+    }
+  ],
+  "turns": 297,
+  "win_condition": "core_destroyed",
+  "winner": 1
+}

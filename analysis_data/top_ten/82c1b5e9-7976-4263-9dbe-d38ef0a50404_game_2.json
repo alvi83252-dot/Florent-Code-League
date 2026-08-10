@@ -1,0 +1,117 @@
+{
+  "collected_at": "2026-08-07T04:10:19+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/official_top10/82c1b5e9-7976-4263-9dbe-d38ef0a50404/game_2.replay26",
+  "final_counts": [
+    {
+      "builder": 3,
+      "conveyor": 14,
+      "gunner": 2,
+      "harvester": 4
+    },
+    {
+      "builder": 5,
+      "conveyor": 7,
+      "gunner": 6,
+      "harvester": 2
+    }
+  ],
+  "fires": [
+    132,
+    11
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 8,
+      "gunner": 18,
+      "harvester": 6,
+      "launcher": 1,
+      "sentinel": 4
+    },
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 6,
+      "harvester": 5
+    }
+  ],
+  "game_number": 2,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          9,
+          6
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          9,
+          18
+        ],
+        "team": 1
+      }
+    ],
+    "height": 26,
+    "width": 20
+  },
+  "map_name": "nordkap",
+  "match_id": "82c1b5e9-7976-4263-9dbe-d38ef0a50404",
+  "opponent_rank": 10,
+  "opponent_team_id": "0774b1b2-df40-4cf2-915e-5d5a6133a13a",
+  "opponent_team_name": "Banminary",
+  "own_replay_team": 1,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 3,
+      "conveyor": 16,
+      "gunner": 3,
+      "harvester": 6,
+      "launcher": 1,
+      "sentinel": 2
+    },
+    {
+      "builder": 5,
+      "conveyor": 7,
+      "gunner": 6,
+      "harvester": 2
+    }
+  ],
+  "players": [
+    {
+      "ammo": 265,
+      "resources_collected": 790,
+      "titanium": 70,
+      "titanium_collected": 790
+    },
+    {
+      "ammo": 0,
+      "resources_collected": 290,
+      "titanium": 43,
+      "titanium_collected": 290
+    }
+  ],
+  "removals": [
+    {
+      "conveyor": 2,
+      "gunner": 1,
+      "harvester": 2,
+      "launcher": 1,
+      "sentinel": 2
+    },
+    {}
+  ],
+  "replay_sha256": "eec65d46e3907970260ceec5c10ad471c48fc685fbcd681d6fca764ee86b0693",
+  "turns": 136,
+  "winner": 0,
+  "winner_team_id": "0774b1b2-df40-4cf2-915e-5d5a6133a13a",
+  "won": false
+}

@@ -1,0 +1,99 @@
+{
+  "opponents": [
+    {
+      "games": {},
+      "last_error": "fcode match unrated 57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd --json failed: Error: Rate limit exceeded: max 5 test/unrated matches per 10 minutes",
+      "queued_match_id": null,
+      "rank": 1,
+      "rating": 2069.4747924225267,
+      "status": "queue_error",
+      "team_id": "57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd",
+      "team_name": "sporks"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 2,
+      "rating": 2002.3659303149088,
+      "status": "selected",
+      "team_id": "3a7b78b8-5d79-4e55-94a3-7732fcaa4105",
+      "team_name": "Pantheon"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 3,
+      "rating": 1946.285343750836,
+      "status": "selected",
+      "team_id": "fb0e7053-f8f3-4cc8-a38f-1856a518c7d2",
+      "team_name": "not adgato"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 4,
+      "rating": 1934.6817474475433,
+      "status": "selected",
+      "team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+      "team_name": "Jython"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 5,
+      "rating": 1923.7830082583473,
+      "status": "selected",
+      "team_id": "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9",
+      "team_name": "Pivot"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 6,
+      "rating": 1874.8565505282918,
+      "status": "selected",
+      "team_id": "9810ba35-66a9-4af3-9a2f-06651aef4109",
+      "team_name": "Erebus"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 7,
+      "rating": 1873.5218711520185,
+      "status": "selected",
+      "team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+      "team_name": "team lazy"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 8,
+      "rating": 1804.8746455226665,
+      "status": "selected",
+      "team_id": "78b72cb2-22c7-4e17-bd36-2883eb5a8524",
+      "team_name": "The Flotte Experience"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 9,
+      "rating": 1802.526789706795,
+      "status": "selected",
+      "team_id": "12fdece5-48c9-4913-9533-6d95b73e22ab",
+      "team_name": "HTTP 418"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 10,
+      "rating": 1800.0075155986674,
+      "status": "selected",
+      "team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+      "team_name": "Besvikomat"
+    }
+  ],
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "schema": 1,
+  "selected_at": "2026-08-07T23:59:45+00:00",
+  "updated_at": "2026-08-07T23:59:45+00:00"
+}

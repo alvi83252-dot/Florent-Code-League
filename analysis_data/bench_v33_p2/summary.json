@@ -1,0 +1,208 @@
+{
+  "by_map": [
+    {
+      "games": 3,
+      "losses": 3,
+      "map": "antler",
+      "mean_collected_margin": -590.0,
+      "wins": 0
+    },
+    {
+      "games": 2,
+      "losses": 2,
+      "map": "archipelago",
+      "mean_collected_margin": -10340.0,
+      "wins": 0
+    },
+    {
+      "games": 2,
+      "losses": 2,
+      "map": "atoll",
+      "mean_collected_margin": -1765.0,
+      "wins": 0
+    },
+    {
+      "games": 2,
+      "losses": 2,
+      "map": "fjordgate",
+      "mean_collected_margin": -660.0,
+      "wins": 0
+    },
+    {
+      "games": 1,
+      "losses": 1,
+      "map": "heart",
+      "mean_collected_margin": -860.0,
+      "wins": 0
+    },
+    {
+      "games": 1,
+      "losses": 1,
+      "map": "hive",
+      "mean_collected_margin": -370.0,
+      "wins": 0
+    },
+    {
+      "games": 2,
+      "losses": 2,
+      "map": "jackpot",
+      "mean_collected_margin": -660.0,
+      "wins": 0
+    },
+    {
+      "games": 3,
+      "losses": 3,
+      "map": "lighthouse",
+      "mean_collected_margin": -2500.0,
+      "wins": 0
+    },
+    {
+      "games": 3,
+      "losses": 3,
+      "map": "meander",
+      "mean_collected_margin": -1533.33,
+      "wins": 0
+    },
+    {
+      "games": 1,
+      "losses": 1,
+      "map": "moonrise",
+      "mean_collected_margin": -570.0,
+      "wins": 0
+    },
+    {
+      "games": 4,
+      "losses": 4,
+      "map": "nordkap",
+      "mean_collected_margin": -2095.0,
+      "wins": 0
+    },
+    {
+      "games": 1,
+      "losses": 1,
+      "map": "saga",
+      "mean_collected_margin": -3960.0,
+      "wins": 0
+    }
+  ],
+  "completed_games": 25,
+  "diagnostics": {
+    "mean_collected_margin": -2194.4,
+    "mean_final_assets": {
+      "conveyors": {
+        "opponent": 37.72,
+        "own": 10.08
+      },
+      "gunners": {
+        "opponent": 6.2,
+        "own": 1.0
+      },
+      "harvesters": {
+        "opponent": 7.16,
+        "own": 2.24
+      }
+    },
+    "mean_first_conveyor": {
+      "opponent": 6.28,
+      "own": 6.68
+    },
+    "mean_first_gunner": {
+      "opponent": 30.08,
+      "own": 35.0
+    },
+    "mean_first_harvester": {
+      "opponent": 4.88,
+      "own": 4.6
+    },
+    "mean_placements": {
+      "builders": {
+        "opponent": 6.92,
+        "own": 6.04
+      },
+      "conveyors": {
+        "opponent": 43.16,
+        "own": 22.96
+      },
+      "gunners": {
+        "opponent": 9.4,
+        "own": 8.2
+      },
+      "harvesters": {
+        "opponent": 8.36,
+        "own": 5.36
+      },
+      "sentinels": {
+        "opponent": 2.12,
+        "own": 0.64
+      }
+    },
+    "mean_turret_fire_margin": -149.72,
+    "own_core_hit_games": 25,
+    "premature_gunner_games": 1
+  },
+  "generated_at": "2026-08-08T00:41:15+00:00",
+  "losses": 25,
+  "opponents": [
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 5,
+      "match_id": "f7e72506-7108-4d3c-8298-3cb5503da109",
+      "mean_collected_margin": -2574.0,
+      "rank": 1,
+      "status": "complete",
+      "team": "sporks",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 5,
+      "match_id": "417021e1-cfb6-4f91-b47c-dd2cd0aa5b88",
+      "mean_collected_margin": -2560.0,
+      "rank": 2,
+      "status": "complete",
+      "team": "Pantheon",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 5,
+      "match_id": "6bf6353e-c890-41f6-8f6d-0e8aad926a8d",
+      "mean_collected_margin": -1116.0,
+      "rank": 3,
+      "status": "complete",
+      "team": "not adgato",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 5,
+      "match_id": "10fa4fd5-1ef0-4f9f-b33c-8763439c1497",
+      "mean_collected_margin": -4230.0,
+      "rank": 4,
+      "status": "complete",
+      "team": "Pivot",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 5,
+      "match_id": "8c5cff30-028c-4512-a3eb-70e7cad66f9e",
+      "mean_collected_margin": -492.0,
+      "rank": 5,
+      "status": "complete",
+      "team": "Jython",
+      "wins": 0
+    }
+  ],
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "scheduled_opponents": 5,
+  "schema": 1,
+  "selection_at": "2026-08-07T23:23:55+00:00",
+  "unresolved": 0,
+  "wins": 0
+}

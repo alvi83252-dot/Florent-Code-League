@@ -1,0 +1,111 @@
+{
+  "candidate_replay_team": 0,
+  "candidate_side": "A",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T13:35:10+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_railguard_v2/5c7a4fd4-741d-4b04-a01d-d3dfecff304c/game_1.replay26",
+  "final_counts": [
+    {
+      "builder": 7,
+      "conveyor": 18,
+      "gunner": 1,
+      "harvester": 5
+    },
+    {
+      "builder": 7,
+      "conveyor": 47,
+      "gunner": 3,
+      "harvester": 9,
+      "sentinel": 2
+    }
+  ],
+  "fires": [
+    0,
+    90
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 8,
+      "gunner": 64,
+      "harvester": 6
+    },
+    {
+      "builder": 0,
+      "conveyor": 8,
+      "gunner": 7,
+      "harvester": 6,
+      "sentinel": 92
+    }
+  ],
+  "game_number": 1,
+  "gate_job": "group-3-A",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          11,
+          3
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          11,
+          10
+        ],
+        "team": 1
+      }
+    ],
+    "height": 15,
+    "width": 25
+  },
+  "map_name": "meander",
+  "match_id": "5c7a4fd4-741d-4b04-a01d-d3dfecff304c",
+  "placements": [
+    {
+      "builder": 8,
+      "conveyor": 24,
+      "gunner": 3,
+      "harvester": 5
+    },
+    {
+      "builder": 7,
+      "conveyor": 47,
+      "gunner": 3,
+      "harvester": 9,
+      "sentinel": 2
+    }
+  ],
+  "players": [
+    {
+      "ammo": 0,
+      "resources_collected": 380,
+      "titanium": 31,
+      "titanium_collected": 380
+    },
+    {
+      "ammo": 11,
+      "resources_collected": 1650,
+      "titanium": 147,
+      "titanium_collected": 1650
+    }
+  ],
+  "removals": [
+    {
+      "builder": 1,
+      "conveyor": 6,
+      "gunner": 2
+    },
+    {}
+  ],
+  "turns": 111,
+  "win_condition": "core_destroyed",
+  "winner": 1
+}

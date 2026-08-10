@@ -1,0 +1,54 @@
+{
+  "opponents": [
+    {
+      "games": {},
+      "last_error": "fcode match unrated 57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd --json failed: Error: Rate limit exceeded: max 5 test/unrated matches per 10 minutes",
+      "queued_match_id": null,
+      "rank": 1,
+      "rating": 2069.4747924225267,
+      "status": "queue_error",
+      "team_id": "57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd",
+      "team_name": "sporks"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 2,
+      "rating": 2002.3659303149088,
+      "status": "selected",
+      "team_id": "3a7b78b8-5d79-4e55-94a3-7732fcaa4105",
+      "team_name": "Pantheon"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 3,
+      "rating": 1946.285343750836,
+      "status": "selected",
+      "team_id": "fb0e7053-f8f3-4cc8-a38f-1856a518c7d2",
+      "team_name": "not adgato"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 4,
+      "rating": 1934.6817474475433,
+      "status": "selected",
+      "team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+      "team_name": "Jython"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 5,
+      "rating": 1923.7830082583473,
+      "status": "selected",
+      "team_id": "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9",
+      "team_name": "Pivot"
+    }
+  ],
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "schema": 1,
+  "selected_at": "2026-08-07T23:55:41+00:00",
+  "updated_at": "2026-08-07T23:55:42+00:00"
+}

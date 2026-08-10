@@ -1,0 +1,442 @@
+{
+  "opponents": [
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:04:11+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:04:12+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:04:12+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:04:13+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:04:14+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/28a7baa9-8f5a-4ba4-974d-869ec72c3ec0_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:01:38+00:00",
+      "queued_match_id": "28a7baa9-8f5a-4ba4-974d-869ec72c3ec0",
+      "rank": 1,
+      "rating": 2083.0873207566274,
+      "status": "complete",
+      "team_id": "57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd",
+      "team_name": "sporks"
+    },
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:04:15+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:04:15+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:04:16+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:04:16+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:04:17+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a9866c40-0ba6-41be-8159-53f7501ac24d_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:01:39+00:00",
+      "queued_match_id": "a9866c40-0ba6-41be-8159-53f7501ac24d",
+      "rank": 2,
+      "rating": 2017.9960047721866,
+      "status": "complete",
+      "team_id": "3a7b78b8-5d79-4e55-94a3-7732fcaa4105",
+      "team_name": "Pantheon"
+    },
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:04:18+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:04:19+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:04:19+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:04:20+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:04:20+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/08f586b0-bed1-428c-bd42-1c13d3a32d29_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:01:39+00:00",
+      "queued_match_id": "08f586b0-bed1-428c-bd42-1c13d3a32d29",
+      "rank": 3,
+      "rating": 1946.4703065490737,
+      "status": "complete",
+      "team_id": "fb0e7053-f8f3-4cc8-a38f-1856a518c7d2",
+      "team_name": "not adgato"
+    },
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:04:21+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:04:22+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:04:23+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:04:23+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:04:24+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/a16b452f-6950-4ff0-867f-0d2618e3d2a1_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:01:40+00:00",
+      "queued_match_id": "a16b452f-6950-4ff0-867f-0d2618e3d2a1",
+      "rank": 4,
+      "rating": 1928.220468648354,
+      "status": "complete",
+      "team_id": "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9",
+      "team_name": "Pivot"
+    },
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:04:25+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:04:25+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:04:26+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:04:27+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:04:27+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ae47be6a-4158-4068-8f78-bf065732343e_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:01:40+00:00",
+      "queued_match_id": "ae47be6a-4158-4068-8f78-bf065732343e",
+      "rank": 5,
+      "rating": 1920.2863647929357,
+      "status": "complete",
+      "team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+      "team_name": "Jython"
+    },
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:14:39+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:14:40+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:14:41+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:14:41+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:14:42+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:12:14+00:00",
+      "queued_match_id": "f53aa94f-fd1d-4823-a58a-324660c686f7",
+      "rank": 6,
+      "rating": 1879.1525400266178,
+      "status": "complete",
+      "team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+      "team_name": "team lazy"
+    },
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:14:43+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:14:43+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:14:44+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:14:45+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:14:46+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/ad5f346e-1a76-483d-a36d-eb362f123636_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:12:15+00:00",
+      "queued_match_id": "ad5f346e-1a76-483d-a36d-eb362f123636",
+      "rank": 7,
+      "rating": 1825.2368796838277,
+      "status": "complete",
+      "team_id": "9810ba35-66a9-4af3-9a2f-06651aef4109",
+      "team_name": "Erebus"
+    },
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:17:24+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:17:24+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:17:25+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:17:26+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:17:27+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:12:15+00:00",
+      "queued_match_id": "350fb3d9-f23f-415b-ac52-b26aefbf0861",
+      "rank": 8,
+      "rating": 1815.7982814032282,
+      "status": "complete",
+      "team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+      "team_name": "Besvikomat"
+    },
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:14:47+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:14:47+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:14:48+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:14:49+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:14:49+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/2a780de5-bb42-4183-8ba3-c459dd6a7765_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:12:16+00:00",
+      "queued_match_id": "2a780de5-bb42-4183-8ba3-c459dd6a7765",
+      "rank": 9,
+      "rating": 1809.6021354674574,
+      "status": "complete",
+      "team_id": "12fdece5-48c9-4913-9533-6d95b73e22ab",
+      "team_name": "HTTP 418"
+    },
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T23:17:28+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T23:17:28+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T23:17:29+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T23:17:30+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T23:17:31+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v32_p1/96690a8f-9bd9-440a-bb7e-24e7b9b95c1b_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T23:12:16+00:00",
+      "queued_match_id": "96690a8f-9bd9-440a-bb7e-24e7b9b95c1b",
+      "rank": 10,
+      "rating": 1799.2370825213677,
+      "status": "complete",
+      "team_id": "7fd91e77-812c-44da-bce7-457be94d2548",
+      "team_name": "Powered by SmartFridge"
+    },
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:22:51+00:00",
+      "queued_match_id": "5ad74d8d-bcaa-4957-bdae-57dc642a94b3",
+      "rank": 11,
+      "rating": 1795.4831331230534,
+      "status": "queued",
+      "team_id": "78b72cb2-22c7-4e17-bd36-2883eb5a8524",
+      "team_name": "The Flotte Experience"
+    },
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:22:52+00:00",
+      "queued_match_id": "f1f45954-9f39-47db-867d-538b1e3f977c",
+      "rank": 12,
+      "rating": 1785.3639900463922,
+      "status": "queued",
+      "team_id": "7419695b-3b8f-4a50-8cce-e545b086c670",
+      "team_name": "O(1)"
+    },
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:22:52+00:00",
+      "queued_match_id": "d567ac0a-a96a-4dd0-bd06-88fd7df9552b",
+      "rank": 13,
+      "rating": 1772.4586427393783,
+      "status": "queued",
+      "team_id": "ea0d33c8-ca2b-497a-9be0-1837379eab1e",
+      "team_name": "Coreflood"
+    },
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:22:53+00:00",
+      "queued_match_id": "c8243fc0-d96f-4e9b-a225-33de6dffbd05",
+      "rank": 14,
+      "rating": 1751.420290485139,
+      "status": "queued",
+      "team_id": "03ab46df-7058-49ec-a9f5-592f86e9a95a",
+      "team_name": "Clankers"
+    },
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:22:53+00:00",
+      "queued_match_id": "05b47745-4feb-463b-8d94-b310eb0cc26d",
+      "rank": 15,
+      "rating": 1741.8840240091317,
+      "status": "queued",
+      "team_id": "b538e523-2250-4c1d-b718-e73b77ebad55",
+      "team_name": "Landers"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 16,
+      "rating": 1724.3356854492217,
+      "status": "selected",
+      "team_id": "c7571c87-f960-4c88-a13d-14340bb3200f",
+      "team_name": "kladde chatte tville (och oss)"
+    }
+  ],
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "schema": 1,
+  "selected_at": "2026-08-07T23:01:38+00:00",
+  "updated_at": "2026-08-07T23:22:56+00:00"
+}

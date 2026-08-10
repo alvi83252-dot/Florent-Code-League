@@ -1,0 +1,350 @@
+{
+  "by_map": [
+    {
+      "games": 4,
+      "losses": 4,
+      "map": "antler",
+      "mean_collected_margin": -947.5,
+      "wins": 0
+    },
+    {
+      "games": 2,
+      "losses": 2,
+      "map": "archipelago",
+      "mean_collected_margin": -4450.0,
+      "wins": 0
+    },
+    {
+      "games": 5,
+      "losses": 5,
+      "map": "atoll",
+      "mean_collected_margin": -1850.0,
+      "wins": 0
+    },
+    {
+      "games": 5,
+      "losses": 5,
+      "map": "drumlin",
+      "mean_collected_margin": -1468.0,
+      "wins": 0
+    },
+    {
+      "games": 9,
+      "losses": 9,
+      "map": "eider",
+      "mean_collected_margin": -2347.78,
+      "wins": 0
+    },
+    {
+      "games": 3,
+      "losses": 3,
+      "map": "fjordgate",
+      "mean_collected_margin": -436.67,
+      "wins": 0
+    },
+    {
+      "games": 3,
+      "losses": 3,
+      "map": "heart",
+      "mean_collected_margin": -9953.33,
+      "wins": 0
+    },
+    {
+      "games": 5,
+      "losses": 4,
+      "map": "hive",
+      "mean_collected_margin": -466.0,
+      "wins": 1
+    },
+    {
+      "games": 6,
+      "losses": 4,
+      "map": "jackpot",
+      "mean_collected_margin": -683.33,
+      "wins": 2
+    },
+    {
+      "games": 5,
+      "losses": 5,
+      "map": "lighthouse",
+      "mean_collected_margin": -1676.0,
+      "wins": 0
+    },
+    {
+      "games": 4,
+      "losses": 3,
+      "map": "meander",
+      "mean_collected_margin": -335.0,
+      "wins": 1
+    },
+    {
+      "games": 7,
+      "losses": 4,
+      "map": "moonrise",
+      "mean_collected_margin": -472.86,
+      "wins": 3
+    },
+    {
+      "games": 8,
+      "losses": 6,
+      "map": "nordkap",
+      "mean_collected_margin": -596.25,
+      "wins": 2
+    },
+    {
+      "games": 7,
+      "losses": 4,
+      "map": "saga",
+      "mean_collected_margin": 1215.71,
+      "wins": 3
+    },
+    {
+      "games": 7,
+      "losses": 7,
+      "map": "snowflake",
+      "mean_collected_margin": -871.43,
+      "wins": 0
+    }
+  ],
+  "completed_games": 80,
+  "diagnostics": {
+    "mean_collected_margin": -1292.5,
+    "mean_final_assets": {
+      "conveyors": {
+        "opponent": 34.16,
+        "own": 20.3
+      },
+      "gunners": {
+        "opponent": 4.58,
+        "own": 4.29
+      },
+      "harvesters": {
+        "opponent": 5.91,
+        "own": 4.1
+      }
+    },
+    "mean_first_conveyor": {
+      "opponent": 6.8,
+      "own": 6.53
+    },
+    "mean_first_gunner": {
+      "opponent": 28.41,
+      "own": 30.37
+    },
+    "mean_first_harvester": {
+      "opponent": 8.3,
+      "own": 4.38
+    },
+    "mean_placements": {
+      "builders": {
+        "opponent": 9.41,
+        "own": 7.06
+      },
+      "conveyors": {
+        "opponent": 46.86,
+        "own": 32.17
+      },
+      "gunners": {
+        "opponent": 11.8,
+        "own": 10.5
+      },
+      "harvesters": {
+        "opponent": 8.15,
+        "own": 7.85
+      },
+      "sentinels": {
+        "opponent": 2.24,
+        "own": 0.9
+      }
+    },
+    "mean_turret_fire_margin": -96.05,
+    "own_core_hit_games": 32,
+    "premature_gunner_games": 3
+  },
+  "generated_at": "2026-08-07T23:19:59+00:00",
+  "losses": 68,
+  "opponents": [
+    {
+      "core_hit_games": 0,
+      "games": 5,
+      "losses": 5,
+      "match_id": "64a7c7b7-1f30-4e25-8107-f19d0a18d300",
+      "mean_collected_margin": -7500.0,
+      "rank": 1,
+      "status": "complete",
+      "team": "sporks",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 5,
+      "losses": 5,
+      "match_id": "f5437594-9feb-4f99-85be-4a47ee5c9308",
+      "mean_collected_margin": -1692.0,
+      "rank": 2,
+      "status": "complete",
+      "team": "Pantheon",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 5,
+      "losses": 5,
+      "match_id": "52aa27b7-14c1-450e-aa24-73aa12c64641",
+      "mean_collected_margin": -1496.0,
+      "rank": 3,
+      "status": "complete",
+      "team": "not adgato",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 5,
+      "losses": 5,
+      "match_id": "d2c65e58-e053-47a9-bc29-ca61f55f3e42",
+      "mean_collected_margin": -1680.0,
+      "rank": 4,
+      "status": "complete",
+      "team": "Jython",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 5,
+      "losses": 5,
+      "match_id": "de91de48-32c8-4433-b072-2fdc1364fe0d",
+      "mean_collected_margin": -1530.0,
+      "rank": 5,
+      "status": "complete",
+      "team": "Pivot",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 5,
+      "losses": 5,
+      "match_id": "ac34db13-a0e4-4b6f-9c67-71104688f83a",
+      "mean_collected_margin": -86.0,
+      "rank": 6,
+      "status": "complete",
+      "team": "team lazy",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 5,
+      "losses": 5,
+      "match_id": "dd319cd5-5288-4325-b28d-845a0d4ade08",
+      "mean_collected_margin": -1380.0,
+      "rank": 7,
+      "status": "complete",
+      "team": "Erebus",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 5,
+      "losses": 2,
+      "match_id": "bb1d9900-9dca-46b1-8b5a-1ca8f71b217c",
+      "mean_collected_margin": 590.0,
+      "rank": 8,
+      "status": "complete",
+      "team": "HTTP 418",
+      "wins": 3
+    },
+    {
+      "core_hit_games": 0,
+      "games": 5,
+      "losses": 5,
+      "match_id": "04f2e5f5-4689-4179-b965-22a6253e188e",
+      "mean_collected_margin": 862.0,
+      "rank": 9,
+      "status": "complete",
+      "team": "The Flotte Experience",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 4,
+      "match_id": "8255e4d4-fd47-47cd-a86c-1fd120a491e1",
+      "mean_collected_margin": -732.0,
+      "rank": 10,
+      "status": "complete",
+      "team": "Powered by SmartFridge",
+      "wins": 1
+    },
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 4,
+      "match_id": "dea0adda-bd6b-42dd-82c1-01904dfcc9e4",
+      "mean_collected_margin": 74.0,
+      "rank": 11,
+      "status": "complete",
+      "team": "Coreflood",
+      "wins": 1
+    },
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 3,
+      "match_id": "2e64d44f-60c6-42ad-a2d0-9a2dcb82e080",
+      "mean_collected_margin": 904.0,
+      "rank": 12,
+      "status": "complete",
+      "team": "O(1)",
+      "wins": 2
+    },
+    {
+      "core_hit_games": 4,
+      "games": 5,
+      "losses": 4,
+      "match_id": "8d3fcc53-7039-409f-b6fe-ef186dea1523",
+      "mean_collected_margin": -1476.0,
+      "rank": 13,
+      "status": "complete",
+      "team": "Besvikomat",
+      "wins": 1
+    },
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 4,
+      "match_id": "a60e99bc-1e72-4d94-9ef3-8e2181e71f3f",
+      "mean_collected_margin": -256.0,
+      "rank": 14,
+      "status": "complete",
+      "team": "kladde chatte tville (och oss)",
+      "wins": 1
+    },
+    {
+      "core_hit_games": 3,
+      "games": 5,
+      "losses": 4,
+      "match_id": "637072ba-61ac-4b26-ba50-92597a08df3b",
+      "mean_collected_margin": -1968.0,
+      "rank": 15,
+      "status": "complete",
+      "team": "Landers",
+      "wins": 1
+    },
+    {
+      "core_hit_games": 5,
+      "games": 5,
+      "losses": 3,
+      "match_id": "5d7836f2-90f5-4c60-ae42-c68afe5f03e1",
+      "mean_collected_margin": -3314.0,
+      "rank": 16,
+      "status": "complete",
+      "team": "Banminary",
+      "wins": 2
+    }
+  ],
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "scheduled_opponents": 16,
+  "schema": 1,
+  "selection_at": "2026-08-07T22:04:37+00:00",
+  "unresolved": 0,
+  "wins": 12
+}

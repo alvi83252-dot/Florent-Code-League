@@ -1,0 +1,31 @@
+# The benchmark cohort, one team per line: <team id> <name> <rating when frozen>
+#
+# Refreshed 2026-08-08 from `fcode ladder --limit 20`. Frozen deliberately
+# rather than re-read each run, so a result stays comparable across versions;
+# refresh explicitly when the ladder has moved, and say so in INSTRUCTIONS.md.
+#
+# Excluded on purpose:
+#   Jython (#4, 1933) -- runs a different bot in unrated matches than on the
+#   ladder, so an unrated result against them measures something we never face.
+#   Kings College Munich -- rated results already exist (v35 0-5, v38 0-5,
+#   v40 2-3); re-running spends the rate limit on a settled question.
+#
+# Changes this refresh: Clankers (#6, 1903) and O(1) (#12, 1772) enter;
+# Besvikomat (now #17, 1704) and HTTP 418 (#11) are retained despite drifting
+# down because they carry benchmark history across six versions and dropping
+# them would break the comparison. That makes twelve teams, so a full run is
+# three rate-limit windows rather than two.
+#
+# Used by: automation/bench_cohort.sh, automation/cohort_report.py
+57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd sporks 2107
+3a7b78b8-5d79-4e55-94a3-7732fcaa4105 Pantheon 2014
+017419af-711a-40b0-9826-60cc754bd840 Lorem_Ipsum 1960
+fb0e7053-f8f3-4cc8-a38f-1856a518c7d2 not_adgato 1912
+03ab46df-7058-49ec-a9f5-592f86e9a95a Clankers 1903
+78b72cb2-22c7-4e17-bd36-2883eb5a8524 The_Flotte_Experience 1891
+20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9 Pivot 1884
+9810ba35-66a9-4af3-9a2f-06651aef4109 Erebus 1868
+648d1d5b-5443-4257-a0aa-7048661b612d team_lazy 1840
+12fdece5-48c9-4913-9533-6d95b73e22ab HTTP_418 1781
+7419695b-3b8f-4a50-8cce-e545b086c670 O(1) 1772
+e9be6a8c-fb2a-4fd2-970e-5f19352b6d48 Besvikomat 1704

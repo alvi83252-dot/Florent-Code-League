@@ -1,0 +1,113 @@
+{
+  "collected_at": "2026-08-07T06:18:40+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/official_top10_v24/93f18bb2-c9ab-47b3-888c-0335b304129f/game_3.replay26",
+  "final_counts": [
+    {
+      "builder": 5,
+      "conveyor": 9,
+      "gunner": 3,
+      "harvester": 3
+    },
+    {
+      "builder": 4,
+      "conveyor": 9,
+      "gunner": 4,
+      "harvester": 3
+    }
+  ],
+  "fires": [
+    119,
+    10
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 6,
+      "gunner": 6,
+      "harvester": 4
+    },
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 5,
+      "harvester": 3
+    }
+  ],
+  "game_number": 3,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          5,
+          3
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          14,
+          3
+        ],
+        "team": 1
+      }
+    ],
+    "height": 8,
+    "width": 21
+  },
+  "map_name": "moonrise",
+  "match_id": "93f18bb2-c9ab-47b3-888c-0335b304129f",
+  "opponent_rank": 5,
+  "opponent_team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+  "opponent_team_name": "team lazy",
+  "own_replay_team": 1,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 5,
+      "conveyor": 12,
+      "gunner": 4,
+      "harvester": 3
+    },
+    {
+      "builder": 5,
+      "conveyor": 9,
+      "gunner": 6,
+      "harvester": 3
+    }
+  ],
+  "players": [
+    {
+      "ammo": 10,
+      "resources_collected": 450,
+      "titanium": 10,
+      "titanium_collected": 450
+    },
+    {
+      "ammo": 0,
+      "resources_collected": 490,
+      "titanium": 97,
+      "titanium_collected": 490
+    }
+  ],
+  "removals": [
+    {
+      "conveyor": 3,
+      "gunner": 1
+    },
+    {
+      "builder": 1,
+      "gunner": 2
+    }
+  ],
+  "replay_sha256": "bd448c298657b1de073c1fec0d85a3a270ec20ea42183c0260844a8b797975a5",
+  "turns": 79,
+  "winner": 0,
+  "winner_team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+  "won": false
+}

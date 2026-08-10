@@ -1,0 +1,227 @@
+{
+  "baseline": "/home/pengen/Desktop/DCIM/stocholm_hackathon/florent_relay_siege_bot.zip",
+  "baseline_sha256": "d7bf9d787444bfaabb6f39c9611a6716d30232bc53ca8c7d153da459866bcd03",
+  "candidate": "/home/pengen/Desktop/DCIM/stocholm_hackathon/candidate_early_pressure.zip",
+  "candidate_sha256": "f1c3c3346a0ea5f3660b64ac0401966445192a25fc6cc041401ec3955bd351c0",
+  "created_at": "2026-08-07T11:55:41+00:00",
+  "jobs": [
+    {
+      "candidate_side": "A",
+      "games": {
+        "1": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf_game_1.json"
+        },
+        "2": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf_game_2.json"
+        },
+        "3": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf_game_3.json"
+        },
+        "4": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf_game_4.json"
+        },
+        "5": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/e1845c6c-8b34-4f12-a8ed-abaed25b15cf_game_5.json"
+        }
+      },
+      "id": "group-1-A",
+      "last_error": null,
+      "maps": [
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/antler.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/archipelago.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/atoll.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/drumlin.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/eider.map26"
+      ],
+      "match_id": "e1845c6c-8b34-4f12-a8ed-abaed25b15cf",
+      "queued_at": "2026-08-07T11:56:21+00:00",
+      "status": "complete"
+    },
+    {
+      "candidate_side": "B",
+      "games": {
+        "1": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7_game_1.json"
+        },
+        "2": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7_game_2.json"
+        },
+        "3": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7_game_3.json"
+        },
+        "4": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7_game_4.json"
+        },
+        "5": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/58a394e8-1fe0-4b58-b117-277bee785bd7_game_5.json"
+        }
+      },
+      "id": "group-1-B",
+      "last_error": null,
+      "maps": [
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/antler.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/archipelago.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/atoll.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/drumlin.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/eider.map26"
+      ],
+      "match_id": "58a394e8-1fe0-4b58-b117-277bee785bd7",
+      "queued_at": "2026-08-07T11:56:23+00:00",
+      "status": "complete"
+    },
+    {
+      "candidate_side": "A",
+      "games": {
+        "1": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c_game_1.json"
+        },
+        "2": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c_game_2.json"
+        },
+        "3": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c_game_3.json"
+        },
+        "4": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c_game_4.json"
+        },
+        "5": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/9ec6b620-f61f-4eb6-85d7-1617e600d72c_game_5.json"
+        }
+      },
+      "id": "group-2-A",
+      "last_error": null,
+      "maps": [
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/fjordgate.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/heart.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/hive.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/jackpot.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/lighthouse.map26"
+      ],
+      "match_id": "9ec6b620-f61f-4eb6-85d7-1617e600d72c",
+      "queued_at": "2026-08-07T11:56:24+00:00",
+      "status": "complete"
+    },
+    {
+      "candidate_side": "B",
+      "games": {
+        "1": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d_game_1.json"
+        },
+        "2": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d_game_2.json"
+        },
+        "3": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d_game_3.json"
+        },
+        "4": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d_game_4.json"
+        },
+        "5": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/0ea89b2b-d7b3-4259-9782-2913203c311d_game_5.json"
+        }
+      },
+      "id": "group-2-B",
+      "last_error": null,
+      "maps": [
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/fjordgate.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/heart.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/hive.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/jackpot.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/lighthouse.map26"
+      ],
+      "match_id": "0ea89b2b-d7b3-4259-9782-2913203c311d",
+      "queued_at": "2026-08-07T11:56:25+00:00",
+      "status": "complete"
+    },
+    {
+      "candidate_side": "A",
+      "games": {
+        "1": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421_game_1.json"
+        },
+        "2": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421_game_2.json"
+        },
+        "3": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421_game_3.json"
+        },
+        "4": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421_game_4.json"
+        },
+        "5": {
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/version_gate_early_pressure/d9a0f566-2963-4693-9c9b-446c309d3421_game_5.json"
+        }
+      },
+      "id": "group-3-A",
+      "last_error": null,
+      "maps": [
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/meander.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/moonrise.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/nordkap.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/saga.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/snowflake.map26"
+      ],
+      "match_id": "d9a0f566-2963-4693-9c9b-446c309d3421",
+      "queued_at": "2026-08-07T11:56:27+00:00",
+      "status": "complete"
+    },
+    {
+      "candidate_side": "B",
+      "games": {},
+      "id": "group-3-B",
+      "maps": [
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/meander.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/moonrise.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/nordkap.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/saga.map26",
+        "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/snowflake.map26"
+      ],
+      "match_id": null,
+      "status": "planned"
+    }
+  ],
+  "maps": [
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/antler.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/archipelago.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/atoll.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/drumlin.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/eider.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/fjordgate.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/heart.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/hive.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/jackpot.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/lighthouse.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/meander.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/moonrise.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/nordkap.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/saga.map26",
+    "/home/pengen/Desktop/DCIM/stocholm_hackathon/maps/snowflake.map26"
+  ],
+  "schema": 1,
+  "updated_at": "2026-08-07T11:59:26+00:00"
+}

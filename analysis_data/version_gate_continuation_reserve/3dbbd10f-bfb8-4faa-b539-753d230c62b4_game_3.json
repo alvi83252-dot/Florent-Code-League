@@ -1,0 +1,119 @@
+{
+  "candidate_replay_team": 0,
+  "candidate_side": "A",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T04:52:07+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_continuation_reserve/3dbbd10f-bfb8-4faa-b539-753d230c62b4/game_3.replay26",
+  "final_counts": [
+    {
+      "builder": 3,
+      "conveyor": 9,
+      "gunner": 3,
+      "harvester": 3
+    },
+    {
+      "builder": 4,
+      "conveyor": 16,
+      "gunner": 8,
+      "harvester": 4,
+      "sentinel": 1
+    }
+  ],
+  "fires": [
+    55,
+    143
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 4,
+      "gunner": 25,
+      "harvester": 2,
+      "sentinel": 92
+    },
+    {
+      "builder": 0,
+      "conveyor": 4,
+      "gunner": 81,
+      "harvester": 2,
+      "sentinel": 79
+    }
+  ],
+  "game_number": 3,
+  "gate_job": "group-1-A",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          14
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          14,
+          2
+        ],
+        "team": 1
+      }
+    ],
+    "height": 18,
+    "width": 18
+  },
+  "map_name": "atoll",
+  "match_id": "3dbbd10f-bfb8-4faa-b539-753d230c62b4",
+  "placements": [
+    {
+      "builder": 8,
+      "conveyor": 16,
+      "gunner": 6,
+      "harvester": 4,
+      "sentinel": 3
+    },
+    {
+      "builder": 7,
+      "conveyor": 16,
+      "gunner": 11,
+      "harvester": 4,
+      "sentinel": 4
+    }
+  ],
+  "players": [
+    {
+      "ammo": 12,
+      "resources_collected": 880,
+      "titanium": 76,
+      "titanium_collected": 880
+    },
+    {
+      "ammo": 12,
+      "resources_collected": 1760,
+      "titanium": 108,
+      "titanium_collected": 1760
+    }
+  ],
+  "removals": [
+    {
+      "builder": 5,
+      "conveyor": 7,
+      "gunner": 3,
+      "harvester": 1,
+      "sentinel": 3
+    },
+    {
+      "builder": 3,
+      "gunner": 3,
+      "sentinel": 3
+    }
+  ],
+  "turns": 206,
+  "win_condition": "core_destroyed",
+  "winner": 1
+}

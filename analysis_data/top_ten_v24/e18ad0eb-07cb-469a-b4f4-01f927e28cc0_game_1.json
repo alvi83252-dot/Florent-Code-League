@@ -1,0 +1,118 @@
+{
+  "collected_at": "2026-08-07T06:30:12+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/official_top10_v24/e18ad0eb-07cb-469a-b4f4-01f927e28cc0/game_1.replay26",
+  "final_counts": [
+    {
+      "builder": 2
+    },
+    {
+      "barrier": 2,
+      "builder": 8,
+      "conveyor": 42,
+      "gunner": 11,
+      "harvester": 7,
+      "sentinel": 1
+    }
+  ],
+  "fires": [
+    42,
+    165
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 7,
+      "harvester": 3
+    },
+    {
+      "barrier": 154,
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 10,
+      "harvester": 7,
+      "sentinel": 153
+    }
+  ],
+  "game_number": 1,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          6,
+          4
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          6,
+          12
+        ],
+        "team": 1
+      }
+    ],
+    "height": 18,
+    "width": 14
+  },
+  "map_name": "antler",
+  "match_id": "e18ad0eb-07cb-469a-b4f4-01f927e28cc0",
+  "opponent_rank": 9,
+  "opponent_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "opponent_team_name": "Besvikomat",
+  "own_replay_team": 0,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 5,
+      "conveyor": 6,
+      "gunner": 8,
+      "harvester": 3
+    },
+    {
+      "barrier": 2,
+      "builder": 9,
+      "conveyor": 50,
+      "gunner": 11,
+      "harvester": 7,
+      "sentinel": 1
+    }
+  ],
+  "players": [
+    {
+      "ammo": 0,
+      "resources_collected": 830,
+      "titanium": 26,
+      "titanium_collected": 830
+    },
+    {
+      "ammo": 16,
+      "resources_collected": 2710,
+      "titanium": 268,
+      "titanium_collected": 2710
+    }
+  ],
+  "removals": [
+    {
+      "builder": 3,
+      "conveyor": 6,
+      "gunner": 8,
+      "harvester": 3
+    },
+    {
+      "builder": 1,
+      "conveyor": 8
+    }
+  ],
+  "replay_sha256": "328822095b36447d5b9666cb97edd6b4abfdd5d188bde401d727f7da93a6b89c",
+  "turns": 236,
+  "winner": 1,
+  "winner_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "won": false
+}

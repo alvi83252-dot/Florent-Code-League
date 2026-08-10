@@ -1,0 +1,116 @@
+{
+  "collected_at": "2026-08-07T23:17:26+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/350fb3d9-f23f-415b-ac52-b26aefbf0861/game_4.replay26",
+  "final_counts": [
+    {
+      "barrier": 1,
+      "builder": 8,
+      "conveyor": 68,
+      "core": 1,
+      "gunner": 19,
+      "harvester": 13
+    },
+    {}
+  ],
+  "fires": [
+    269,
+    58
+  ],
+  "first_core_damage": [
+    null,
+    283
+  ],
+  "first_placement": [
+    {
+      "barrier": 159,
+      "builder": 0,
+      "conveyor": 3,
+      "gunner": 14,
+      "harvester": 9
+    },
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 12,
+      "harvester": 3
+    }
+  ],
+  "game_number": 4,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          7,
+          9
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          19,
+          9
+        ],
+        "team": 1
+      }
+    ],
+    "height": 20,
+    "width": 28
+  },
+  "map_name": "eider",
+  "match_id": "350fb3d9-f23f-415b-ac52-b26aefbf0861",
+  "opponent_rank": 8,
+  "opponent_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "opponent_team_name": "Besvikomat",
+  "own_replay_team": 1,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "barrier": 3,
+      "builder": 8,
+      "conveyor": 69,
+      "gunner": 24,
+      "harvester": 13
+    },
+    {
+      "builder": 9,
+      "conveyor": 26,
+      "gunner": 13,
+      "harvester": 8
+    }
+  ],
+  "players": [
+    {
+      "ammo": 36,
+      "resources_collected": 5760,
+      "titanium": 352,
+      "titanium_collected": 5760
+    },
+    {
+      "ammo": 136,
+      "resources_collected": 1340,
+      "titanium": 46,
+      "titanium_collected": 1340
+    }
+  ],
+  "removals": [
+    {
+      "barrier": 2,
+      "conveyor": 1,
+      "gunner": 5
+    },
+    {
+      "builder": 9,
+      "conveyor": 26,
+      "core": 1,
+      "gunner": 13,
+      "harvester": 8
+    }
+  ],
+  "replay_sha256": "e4fbde8028826919e5251d9e0bf63338764352c33169f3415b895eb2ca16de7d",
+  "turns": 309,
+  "winner": 0,
+  "winner_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "won": false
+}

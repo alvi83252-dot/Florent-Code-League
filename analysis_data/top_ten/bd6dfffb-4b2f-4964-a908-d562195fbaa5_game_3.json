@@ -1,0 +1,116 @@
+{
+  "collected_at": "2026-08-07T04:08:58+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/official_top10/bd6dfffb-4b2f-4964-a908-d562195fbaa5/game_3.replay26",
+  "final_counts": [
+    {
+      "barrier": 1,
+      "builder": 5,
+      "conveyor": 2,
+      "gunner": 2
+    },
+    {
+      "builder": 4,
+      "gunner": 7
+    }
+  ],
+  "fires": [
+    595,
+    17
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "barrier": 550,
+      "builder": 0,
+      "conveyor": 10,
+      "gunner": 2,
+      "harvester": 8
+    },
+    {
+      "builder": 0,
+      "conveyor": 6,
+      "gunner": 4,
+      "harvester": 4
+    }
+  ],
+  "game_number": 3,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          2
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          6,
+          6
+        ],
+        "team": 1
+      }
+    ],
+    "height": 10,
+    "width": 10
+  },
+  "map_name": "fjordgate",
+  "match_id": "bd6dfffb-4b2f-4964-a908-d562195fbaa5",
+  "opponent_rank": 7,
+  "opponent_team_id": "12fdece5-48c9-4913-9533-6d95b73e22ab",
+  "opponent_team_name": "HTTP 418",
+  "own_replay_team": 1,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "barrier": 2,
+      "builder": 5,
+      "conveyor": 2,
+      "gunner": 7,
+      "harvester": 1
+    },
+    {
+      "builder": 5,
+      "conveyor": 2,
+      "gunner": 18,
+      "harvester": 1
+    }
+  ],
+  "players": [
+    {
+      "ammo": 0,
+      "resources_collected": 170,
+      "titanium": 32,
+      "titanium_collected": 170
+    },
+    {
+      "ammo": 3,
+      "resources_collected": 160,
+      "titanium": 55,
+      "titanium_collected": 160
+    }
+  ],
+  "removals": [
+    {
+      "barrier": 1,
+      "gunner": 5,
+      "harvester": 1
+    },
+    {
+      "builder": 1,
+      "conveyor": 2,
+      "gunner": 11,
+      "harvester": 1
+    }
+  ],
+  "replay_sha256": "46c980c55cdc135ce72425122613fcae299d5c7ce5dbd4e3bbb356aa9c2911ee",
+  "turns": 1000,
+  "winner": 0,
+  "winner_team_id": "12fdece5-48c9-4913-9533-6d95b73e22ab",
+  "won": false
+}

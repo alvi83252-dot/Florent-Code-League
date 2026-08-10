@@ -1,0 +1,124 @@
+{
+  "collected_at": "2026-08-07T16:47:14+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v26_p1/2dc309ff-2ef8-4815-a7cb-f3e39371c3e6/game_4.replay26",
+  "final_counts": [
+    {
+      "builder": 3,
+      "conveyor": 8,
+      "gunner": 3,
+      "harvester": 3,
+      "launcher": 2
+    },
+    {
+      "builder": 3,
+      "conveyor": 26,
+      "gunner": 6,
+      "harvester": 5,
+      "sentinel": 1
+    }
+  ],
+  "fires": [
+    288,
+    49
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 6,
+      "gunner": 16,
+      "harvester": 4,
+      "launcher": 5,
+      "sentinel": 151
+    },
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 29,
+      "harvester": 3,
+      "sentinel": 158
+    }
+  ],
+  "game_number": 4,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          7,
+          9
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          19,
+          9
+        ],
+        "team": 1
+      }
+    ],
+    "height": 20,
+    "width": 28
+  },
+  "map_name": "eider",
+  "match_id": "2dc309ff-2ef8-4815-a7cb-f3e39371c3e6",
+  "opponent_rank": 8,
+  "opponent_team_id": "78b72cb2-22c7-4e17-bd36-2883eb5a8524",
+  "opponent_team_name": "The Flotte Experience",
+  "own_replay_team": 1,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 4,
+      "conveyor": 8,
+      "gunner": 9,
+      "harvester": 3,
+      "launcher": 2,
+      "sentinel": 1
+    },
+    {
+      "builder": 6,
+      "conveyor": 34,
+      "gunner": 17,
+      "harvester": 13,
+      "sentinel": 1
+    }
+  ],
+  "players": [
+    {
+      "ammo": 160,
+      "resources_collected": 1560,
+      "titanium": 49,
+      "titanium_collected": 1560
+    },
+    {
+      "ammo": 29,
+      "resources_collected": 1930,
+      "titanium": 102,
+      "titanium_collected": 1930
+    }
+  ],
+  "removals": [
+    {
+      "builder": 1,
+      "gunner": 6,
+      "sentinel": 1
+    },
+    {
+      "builder": 3,
+      "conveyor": 8,
+      "gunner": 11,
+      "harvester": 8
+    }
+  ],
+  "replay_sha256": "e5487ffe8687a1f9f2f8103b5347e053ed9ed52c37e55710c3f88db1d5701b0b",
+  "turns": 217,
+  "winner": 0,
+  "winner_team_id": "78b72cb2-22c7-4e17-bd36-2883eb5a8524",
+  "won": false
+}

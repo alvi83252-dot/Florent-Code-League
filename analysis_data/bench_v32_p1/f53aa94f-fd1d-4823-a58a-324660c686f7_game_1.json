@@ -1,0 +1,118 @@
+{
+  "collected_at": "2026-08-07T23:14:39+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v32_p1/f53aa94f-fd1d-4823-a58a-324660c686f7/game_1.replay26",
+  "final_counts": [
+    {
+      "builder": 4,
+      "conveyor": 12,
+      "core": 1,
+      "gunner": 3,
+      "harvester": 2
+    },
+    {
+      "builder": 6,
+      "conveyor": 23,
+      "gunner": 2,
+      "harvester": 3,
+      "sentinel": 2
+    }
+  ],
+  "fires": [
+    243,
+    10
+  ],
+  "first_core_damage": [
+    null,
+    34
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 10,
+      "gunner": 33,
+      "harvester": 8
+    },
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 35,
+      "harvester": 5,
+      "sentinel": 73
+    }
+  ],
+  "game_number": 1,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          4,
+          4
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          18,
+          18
+        ],
+        "team": 1
+      }
+    ],
+    "height": 24,
+    "width": 24
+  },
+  "map_name": "saga",
+  "match_id": "f53aa94f-fd1d-4823-a58a-324660c686f7",
+  "opponent_rank": 6,
+  "opponent_team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+  "opponent_team_name": "team lazy",
+  "own_replay_team": 1,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 5,
+      "conveyor": 12,
+      "gunner": 5,
+      "harvester": 2
+    },
+    {
+      "builder": 7,
+      "conveyor": 23,
+      "gunner": 3,
+      "harvester": 3,
+      "sentinel": 2
+    }
+  ],
+  "players": [
+    {
+      "ammo": 28,
+      "resources_collected": 830,
+      "titanium": 27,
+      "titanium_collected": 830
+    },
+    {
+      "ammo": 44,
+      "resources_collected": 1260,
+      "titanium": 7,
+      "titanium_collected": 1260
+    }
+  ],
+  "removals": [
+    {
+      "builder": 1,
+      "gunner": 2
+    },
+    {
+      "builder": 1,
+      "core": 1,
+      "gunner": 1
+    }
+  ],
+  "replay_sha256": "55a041a826b84c8e2eb8498b466615929236b11393013dade14879a24407af7c",
+  "turns": 193,
+  "winner": 0,
+  "winner_team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+  "won": false
+}

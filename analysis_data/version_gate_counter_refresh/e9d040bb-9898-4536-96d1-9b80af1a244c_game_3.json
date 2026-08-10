@@ -1,0 +1,120 @@
+{
+  "candidate_replay_team": 1,
+  "candidate_side": "B",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T12:18:59+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_counter_refresh/e9d040bb-9898-4536-96d1-9b80af1a244c/game_3.replay26",
+  "final_counts": [
+    {
+      "builder": 4,
+      "conveyor": 22,
+      "gunner": 19,
+      "harvester": 1
+    },
+    {
+      "builder": 4,
+      "conveyor": 17,
+      "gunner": 10,
+      "harvester": 2,
+      "sentinel": 1
+    }
+  ],
+  "fires": [
+    156,
+    160
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 52,
+      "harvester": 5,
+      "sentinel": 192
+    },
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 73,
+      "harvester": 5,
+      "sentinel": 149
+    }
+  ],
+  "game_number": 3,
+  "gate_job": "group-2-B",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          20
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          21,
+          3
+        ],
+        "team": 1
+      }
+    ],
+    "height": 25,
+    "width": 25
+  },
+  "map_name": "hive",
+  "match_id": "e9d040bb-9898-4536-96d1-9b80af1a244c",
+  "placements": [
+    {
+      "builder": 9,
+      "conveyor": 69,
+      "gunner": 42,
+      "harvester": 11,
+      "sentinel": 1
+    },
+    {
+      "builder": 9,
+      "conveyor": 57,
+      "gunner": 32,
+      "harvester": 12,
+      "sentinel": 1
+    }
+  ],
+  "players": [
+    {
+      "ammo": 32,
+      "resources_collected": 5950,
+      "titanium": 261,
+      "titanium_collected": 5950
+    },
+    {
+      "ammo": 36,
+      "resources_collected": 4850,
+      "titanium": 161,
+      "titanium_collected": 4850
+    }
+  ],
+  "removals": [
+    {
+      "builder": 5,
+      "conveyor": 47,
+      "gunner": 23,
+      "harvester": 10,
+      "sentinel": 1
+    },
+    {
+      "builder": 5,
+      "conveyor": 40,
+      "gunner": 22,
+      "harvester": 10
+    }
+  ],
+  "turns": 1000,
+  "win_condition": "titanium_collected",
+  "winner": 0
+}

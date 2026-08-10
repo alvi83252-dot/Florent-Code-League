@@ -1,0 +1,114 @@
+{
+  "candidate_replay_team": 0,
+  "candidate_side": "A",
+  "candidate_won": true,
+  "collected_at": "2026-08-07T13:34:57+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_railguard_v2/63e6d8fd-d5cf-4abd-867c-d644b519650b/game_3.replay26",
+  "final_counts": [
+    {
+      "builder": 7,
+      "conveyor": 23,
+      "gunner": 4,
+      "harvester": 6
+    },
+    {
+      "builder": 7,
+      "conveyor": 2,
+      "gunner": 2,
+      "harvester": 1
+    }
+  ],
+  "fires": [
+    120,
+    22
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 53,
+      "harvester": 4
+    },
+    {
+      "barrier": 240,
+      "builder": 0,
+      "conveyor": 4,
+      "gunner": 45,
+      "harvester": 2
+    }
+  ],
+  "game_number": 3,
+  "gate_job": "group-1-A",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          14
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          14,
+          2
+        ],
+        "team": 1
+      }
+    ],
+    "height": 18,
+    "width": 18
+  },
+  "map_name": "atoll",
+  "match_id": "63e6d8fd-d5cf-4abd-867c-d644b519650b",
+  "placements": [
+    {
+      "builder": 10,
+      "conveyor": 23,
+      "gunner": 7,
+      "harvester": 6
+    },
+    {
+      "barrier": 4,
+      "builder": 7,
+      "conveyor": 6,
+      "gunner": 20,
+      "harvester": 3
+    }
+  ],
+  "players": [
+    {
+      "ammo": 52,
+      "resources_collected": 3790,
+      "titanium": 775,
+      "titanium_collected": 3790
+    },
+    {
+      "ammo": 1,
+      "resources_collected": 1020,
+      "titanium": 56,
+      "titanium_collected": 1020
+    }
+  ],
+  "removals": [
+    {
+      "builder": 3,
+      "gunner": 3
+    },
+    {
+      "barrier": 4,
+      "conveyor": 4,
+      "gunner": 18,
+      "harvester": 2
+    }
+  ],
+  "turns": 411,
+  "win_condition": "core_destroyed",
+  "winner": 0
+}

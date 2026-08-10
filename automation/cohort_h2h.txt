@@ -1,0 +1,35 @@
+# v40-vs-v46 head-to-head cohort: five opponents, each listed twice.
+#
+# Chosen so the new games pool with data we already have rather than starting
+# a fresh sample: every one of these five has a prior result on *both*
+# versions, so 100 new games join 75 existing ones on the same opponents.
+#
+#   Erebus                1900   v40 1/5    v46 1/5
+#   The Flotte Experience 1868   v40 2/5    v46 1/5
+#   team lazy             1810   v40 3/5    v46 2/5
+#   HTTP 418              1799   v40 1/5    v46 0/5
+#   Besvikomat            1681   v40 4/10   v46 2/10
+#
+# The span, 1681-1900, straddles our own 1598 and covers exactly the band
+# where the rated record collapses: 63% against 1400-1600 and 37% against
+# 1600-1800.  All five are long-established teams with 1097-1113 ladder
+# matches, so they are stable opponents rather than bots still being rewritten
+# between our runs.
+#
+# Powered by SmartFridge (1670) also has results on both versions and was
+# dropped: v40 0/5 and v46 0/5 is a tie at the floor and separates nothing.
+#
+# Listed one pass of five, then a second pass, so a failure part-way through
+# still leaves one complete sweep rather than two runs against half the teams.
+#
+# Used by: automation/bench_cohort.sh (pass this file as the first argument)
+9810ba35-66a9-4af3-9a2f-06651aef4109 Erebus 1900
+78b72cb2-22c7-4e17-bd36-2883eb5a8524 The_Flotte_Experience 1868
+648d1d5b-5443-4257-a0aa-7048661b612d team_lazy 1810
+12fdece5-48c9-4913-9533-6d95b73e22ab HTTP_418 1799
+e9be6a8c-fb2a-4fd2-970e-5f19352b6d48 Besvikomat 1681
+9810ba35-66a9-4af3-9a2f-06651aef4109 Erebus 1900
+78b72cb2-22c7-4e17-bd36-2883eb5a8524 The_Flotte_Experience 1868
+648d1d5b-5443-4257-a0aa-7048661b612d team_lazy 1810
+12fdece5-48c9-4913-9533-6d95b73e22ab HTTP_418 1799
+e9be6a8c-fb2a-4fd2-970e-5f19352b6d48 Besvikomat 1681

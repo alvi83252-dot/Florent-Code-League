@@ -1,0 +1,27 @@
+# The two-window benchmark cohort: ten teams, one per line.
+#
+# Same frozen list as cohort.txt with two teams removed so a full run fits in
+# two rate-limit windows (five unrated matches per ten minutes) instead of
+# three.  Both removals were chosen to cost no comparability:
+#
+#   Clankers (#6, 1903) -- has never been benchmarked at all.  The v47 run
+#   failed to queue it when a `match test` consumed the fifth slot, so there is
+#   no baseline on any version to compare a result against.
+#   O(1) (#12, 1772) -- one data point ever, v46 0/5.  HTTP 418 sits in the
+#   same rating band at 1781 and carries six versions of history, so the band
+#   stays covered by the better-attested team.
+#
+# Every remaining team has a v46 result, which is what a v48 run is measured
+# against.  Ratings span 1704-2107.
+#
+# Used by: automation/bench_cohort.sh (pass this file as the first argument)
+57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd sporks 2107
+3a7b78b8-5d79-4e55-94a3-7732fcaa4105 Pantheon 2014
+017419af-711a-40b0-9826-60cc754bd840 Lorem_Ipsum 1960
+fb0e7053-f8f3-4cc8-a38f-1856a518c7d2 not_adgato 1912
+78b72cb2-22c7-4e17-bd36-2883eb5a8524 The_Flotte_Experience 1891
+20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9 Pivot 1884
+9810ba35-66a9-4af3-9a2f-06651aef4109 Erebus 1868
+648d1d5b-5443-4257-a0aa-7048661b612d team_lazy 1840
+12fdece5-48c9-4913-9533-6d95b73e22ab HTTP_418 1781
+e9be6a8c-fb2a-4fd2-970e-5f19352b6d48 Besvikomat 1704

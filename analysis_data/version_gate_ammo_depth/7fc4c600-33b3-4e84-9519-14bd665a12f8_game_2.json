@@ -1,0 +1,113 @@
+{
+  "candidate_replay_team": 1,
+  "candidate_side": "B",
+  "candidate_won": true,
+  "collected_at": "2026-08-07T21:33:11+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_ammo_depth/7fc4c600-33b3-4e84-9519-14bd665a12f8/game_2.replay26",
+  "final_counts": [
+    {
+      "builder": 3,
+      "conveyor": 2,
+      "gunner": 2,
+      "harvester": 1
+    },
+    {
+      "builder": 4,
+      "conveyor": 14,
+      "gunner": 5,
+      "harvester": 2
+    }
+  ],
+  "fires": [
+    319,
+    207
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 12,
+      "gunner": 133,
+      "harvester": 10
+    },
+    {
+      "builder": 0,
+      "conveyor": 12,
+      "gunner": 17,
+      "harvester": 10
+    }
+  ],
+  "game_number": 2,
+  "gate_job": "group-2-B",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          7,
+          9
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          19,
+          9
+        ],
+        "team": 1
+      }
+    ],
+    "height": 20,
+    "width": 28
+  },
+  "map_name": "heart",
+  "match_id": "7fc4c600-33b3-4e84-9519-14bd665a12f8",
+  "placements": [
+    {
+      "builder": 7,
+      "conveyor": 20,
+      "gunner": 6,
+      "harvester": 2
+    },
+    {
+      "builder": 5,
+      "conveyor": 27,
+      "gunner": 14,
+      "harvester": 2
+    }
+  ],
+  "players": [
+    {
+      "ammo": 3,
+      "resources_collected": 240,
+      "titanium": 69,
+      "titanium_collected": 240
+    },
+    {
+      "ammo": 3,
+      "resources_collected": 460,
+      "titanium": 98,
+      "titanium_collected": 460
+    }
+  ],
+  "removals": [
+    {
+      "builder": 4,
+      "conveyor": 18,
+      "gunner": 4,
+      "harvester": 1
+    },
+    {
+      "builder": 1,
+      "conveyor": 13,
+      "gunner": 9
+    }
+  ],
+  "turns": 1000,
+  "win_condition": "titanium_collected",
+  "winner": 1
+}

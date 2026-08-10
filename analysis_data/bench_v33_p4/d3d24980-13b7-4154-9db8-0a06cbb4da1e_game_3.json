@@ -1,0 +1,118 @@
+{
+  "collected_at": "2026-08-08T00:39:35+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v33_p4/d3d24980-13b7-4154-9db8-0a06cbb4da1e/game_3.replay26",
+  "final_counts": [
+    {
+      "builder": 3,
+      "gunner": 2
+    },
+    {
+      "barrier": 3,
+      "builder": 5,
+      "conveyor": 17,
+      "core": 1,
+      "gunner": 1,
+      "harvester": 1
+    }
+  ],
+  "fires": [
+    28,
+    136
+  ],
+  "first_core_damage": [
+    51,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 6,
+      "gunner": 4,
+      "harvester": 4
+    },
+    {
+      "barrier": 37,
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 5,
+      "harvester": 4
+    }
+  ],
+  "game_number": 3,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          2
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          6,
+          6
+        ],
+        "team": 1
+      }
+    ],
+    "height": 10,
+    "width": 10
+  },
+  "map_name": "fjordgate",
+  "match_id": "d3d24980-13b7-4154-9db8-0a06cbb4da1e",
+  "opponent_rank": 5,
+  "opponent_team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+  "opponent_team_name": "Jython",
+  "own_replay_team": 0,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 5,
+      "conveyor": 3,
+      "gunner": 2,
+      "harvester": 1
+    },
+    {
+      "barrier": 4,
+      "builder": 5,
+      "conveyor": 17,
+      "gunner": 5,
+      "harvester": 2
+    }
+  ],
+  "players": [
+    {
+      "ammo": 14,
+      "resources_collected": 30,
+      "titanium": 8,
+      "titanium_collected": 30
+    },
+    {
+      "ammo": 1,
+      "resources_collected": 720,
+      "titanium": 17,
+      "titanium_collected": 720
+    }
+  ],
+  "removals": [
+    {
+      "builder": 2,
+      "conveyor": 3,
+      "core": 1,
+      "harvester": 1
+    },
+    {
+      "barrier": 1,
+      "gunner": 4,
+      "harvester": 1
+    }
+  ],
+  "replay_sha256": "aebed1f72a604a0326f64084ef370eee7f0d84bfbbdf1671c30cc92ac653177b",
+  "turns": 265,
+  "winner": 1,
+  "winner_team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+  "won": false
+}

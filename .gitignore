@@ -1,0 +1,4 @@
+.local-git/
+.directory
+__pycache__/
+*.py[cod]

@@ -1,0 +1,63 @@
+{
+  "opponents": [
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:55:37+00:00",
+      "queued_match_id": "2309d830-fc9b-474a-83e0-8b85529b4ff9",
+      "rank": 1,
+      "rating": 2069.4747924225267,
+      "status": "queued",
+      "team_id": "57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd",
+      "team_name": "sporks"
+    },
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:55:38+00:00",
+      "queued_match_id": "5df98530-9fa6-4c23-9215-b1d0f14f4320",
+      "rank": 2,
+      "rating": 2002.3659303149088,
+      "status": "queued",
+      "team_id": "3a7b78b8-5d79-4e55-94a3-7732fcaa4105",
+      "team_name": "Pantheon"
+    },
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:55:38+00:00",
+      "queued_match_id": "f9cc398e-3e1b-42f7-ba6d-28c86762fa0d",
+      "rank": 3,
+      "rating": 1946.285343750836,
+      "status": "queued",
+      "team_id": "fb0e7053-f8f3-4cc8-a38f-1856a518c7d2",
+      "team_name": "not adgato"
+    },
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:55:39+00:00",
+      "queued_match_id": "2767a323-d44c-4878-90d7-90f2df56fe1f",
+      "rank": 4,
+      "rating": 1934.6817474475433,
+      "status": "queued",
+      "team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+      "team_name": "Jython"
+    },
+    {
+      "games": {},
+      "last_error": null,
+      "queued_at": "2026-08-07T23:55:39+00:00",
+      "queued_match_id": "27b12470-f77b-459d-a3f1-8e7a0746e307",
+      "rank": 5,
+      "rating": 1923.7830082583473,
+      "status": "queued",
+      "team_id": "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9",
+      "team_name": "Pivot"
+    }
+  ],
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "schema": 1,
+  "selected_at": "2026-08-07T23:55:37+00:00",
+  "updated_at": "2026-08-07T23:55:40+00:00"
+}

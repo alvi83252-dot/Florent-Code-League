@@ -1,0 +1,115 @@
+{
+  "collected_at": "2026-08-07T22:40:47+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v27_p1/8d3fcc53-7039-409f-b6fe-ef186dea1523/game_3.replay26",
+  "final_counts": [
+    {
+      "builder": 7
+    },
+    {
+      "builder": 7,
+      "conveyor": 19,
+      "core": 1,
+      "gunner": 5,
+      "harvester": 2
+    }
+  ],
+  "fires": [
+    11,
+    176
+  ],
+  "first_core_damage": [
+    47,
+    30
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 4,
+      "gunner": 32,
+      "harvester": 2
+    },
+    {
+      "barrier": 136,
+      "builder": 0,
+      "conveyor": 2,
+      "gunner": 43,
+      "harvester": 6
+    }
+  ],
+  "game_number": 3,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          14
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          14,
+          2
+        ],
+        "team": 1
+      }
+    ],
+    "height": 18,
+    "width": 18
+  },
+  "map_name": "atoll",
+  "match_id": "8d3fcc53-7039-409f-b6fe-ef186dea1523",
+  "opponent_rank": 13,
+  "opponent_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "opponent_team_name": "Besvikomat",
+  "own_replay_team": 0,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 7,
+      "conveyor": 8,
+      "gunner": 3,
+      "harvester": 3
+    },
+    {
+      "barrier": 1,
+      "builder": 7,
+      "conveyor": 19,
+      "gunner": 6,
+      "harvester": 2
+    }
+  ],
+  "players": [
+    {
+      "ammo": 36,
+      "resources_collected": 280,
+      "titanium": 36,
+      "titanium_collected": 280
+    },
+    {
+      "ammo": 48,
+      "resources_collected": 1100,
+      "titanium": 149,
+      "titanium_collected": 1100
+    }
+  ],
+  "removals": [
+    {
+      "conveyor": 8,
+      "core": 1,
+      "gunner": 3,
+      "harvester": 3
+    },
+    {
+      "barrier": 1,
+      "gunner": 1
+    }
+  ],
+  "replay_sha256": "c7a615311627666988a5555b0cb270d72f7c56c14965a77073d53ca510ca77d1",
+  "turns": 226,
+  "winner": 1,
+  "winner_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "won": false
+}

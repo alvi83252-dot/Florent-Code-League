@@ -1,0 +1,181 @@
+{
+  "opponents": [
+    {
+      "games": {
+        "1": {
+          "collected_at": "2026-08-07T16:43:33+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7/game_1.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7_game_1.json"
+        },
+        "2": {
+          "collected_at": "2026-08-07T16:43:34+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7/game_2.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7_game_2.json"
+        },
+        "3": {
+          "collected_at": "2026-08-07T16:43:36+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7/game_3.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7_game_3.json"
+        },
+        "4": {
+          "collected_at": "2026-08-07T16:43:38+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7/game_4.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7_game_4.json"
+        },
+        "5": {
+          "collected_at": "2026-08-07T16:43:40+00:00",
+          "replay": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7/game_5.replay26",
+          "report": "/home/pengen/Desktop/DCIM/stocholm_hackathon/analysis_data/bench_v26_p2/0b35091c-edad-4c98-b446-a22cc7c29da7_game_5.json"
+        }
+      },
+      "last_error": null,
+      "queued_at": "2026-08-07T16:32:23+00:00",
+      "queued_match_id": "0b35091c-edad-4c98-b446-a22cc7c29da7",
+      "rank": 1,
+      "rating": 2044.8924355544295,
+      "status": "complete",
+      "team_id": "57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd",
+      "team_name": "sporks"
+    },
+    {
+      "games": {},
+      "last_error": "fcode match unrated fb0e7053-f8f3-4cc8-a38f-1856a518c7d2 --json failed: Error: Rate limit exceeded: max 5 test/unrated matches per 10 minutes",
+      "queued_match_id": null,
+      "rank": 2,
+      "rating": 1942.0554140781846,
+      "status": "queue_error",
+      "team_id": "fb0e7053-f8f3-4cc8-a38f-1856a518c7d2",
+      "team_name": "not adgato"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 3,
+      "rating": 1941.8719546450156,
+      "status": "selected",
+      "team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+      "team_name": "Jython"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 4,
+      "rating": 1937.5556600075336,
+      "status": "selected",
+      "team_id": "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9",
+      "team_name": "Pivot"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 5,
+      "rating": 1908.9323699720946,
+      "status": "selected",
+      "team_id": "3a7b78b8-5d79-4e55-94a3-7732fcaa4105",
+      "team_name": "Pantheon"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 6,
+      "rating": 1876.3880980420658,
+      "status": "selected",
+      "team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+      "team_name": "team lazy"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 7,
+      "rating": 1874.4312833850306,
+      "status": "selected",
+      "team_id": "12fdece5-48c9-4913-9533-6d95b73e22ab",
+      "team_name": "HTTP 418"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 8,
+      "rating": 1838.2089945809937,
+      "status": "selected",
+      "team_id": "78b72cb2-22c7-4e17-bd36-2883eb5a8524",
+      "team_name": "The Flotte Experience"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 9,
+      "rating": 1805.1893923435564,
+      "status": "selected",
+      "team_id": "9810ba35-66a9-4af3-9a2f-06651aef4109",
+      "team_name": "Erebus"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 10,
+      "rating": 1782.692210259623,
+      "status": "selected",
+      "team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+      "team_name": "Besvikomat"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 11,
+      "rating": 1781.4554380263676,
+      "status": "selected",
+      "team_id": "0774b1b2-df40-4cf2-915e-5d5a6133a13a",
+      "team_name": "Banminary"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 12,
+      "rating": 1780.2085086768786,
+      "status": "selected",
+      "team_id": "ea0d33c8-ca2b-497a-9be0-1837379eab1e",
+      "team_name": "Coreflood"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 13,
+      "rating": 1778.355278346929,
+      "status": "selected",
+      "team_id": "c7571c87-f960-4c88-a13d-14340bb3200f",
+      "team_name": "kladde chatte tville (och oss)"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 14,
+      "rating": 1752.396928046542,
+      "status": "selected",
+      "team_id": "26286680-d861-4f9e-9073-a6201bd48d3b",
+      "team_name": "Leviathan"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 15,
+      "rating": 1751.6755992509975,
+      "status": "selected",
+      "team_id": "7fd91e77-812c-44da-bce7-457be94d2548",
+      "team_name": "Powered by SmartFridge"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 16,
+      "rating": 1733.9880098776332,
+      "status": "selected",
+      "team_id": "7419695b-3b8f-4a50-8cce-e545b086c670",
+      "team_name": "O(1)"
+    }
+  ],
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "schema": 1,
+  "selected_at": "2026-08-07T16:32:22+00:00",
+  "updated_at": "2026-08-07T16:47:22+00:00"
+}

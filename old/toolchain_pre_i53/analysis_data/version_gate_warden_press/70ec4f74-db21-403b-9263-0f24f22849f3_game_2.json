@@ -1,0 +1,116 @@
+{
+  "candidate_replay_team": 0,
+  "candidate_side": "A",
+  "candidate_won": true,
+  "collected_at": "2026-08-09T17:22:41+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_warden_press/70ec4f74-db21-403b-9263-0f24f22849f3/game_2.replay26",
+  "final_counts": [
+    {
+      "builder": 4,
+      "conveyor": 15,
+      "core": 1,
+      "gunner": 8,
+      "harvester": 4
+    },
+    {
+      "builder": 2,
+      "conveyor": 4,
+      "gunner": 1,
+      "harvester": 1
+    }
+  ],
+  "fires": [
+    301,
+    116
+  ],
+  "first_core_damage": [
+    13,
+    218
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 13,
+      "harvester": 3
+    },
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 25,
+      "harvester": 3
+    }
+  ],
+  "game_number": 2,
+  "gate_job": "group-3-A",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          5,
+          3
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          14,
+          3
+        ],
+        "team": 1
+      }
+    ],
+    "height": 8,
+    "width": 21
+  },
+  "map_name": "moonrise",
+  "match_id": "70ec4f74-db21-403b-9263-0f24f22849f3",
+  "placements": [
+    {
+      "builder": 6,
+      "conveyor": 16,
+      "gunner": 13,
+      "harvester": 5
+    },
+    {
+      "builder": 9,
+      "conveyor": 12,
+      "gunner": 13,
+      "harvester": 5
+    }
+  ],
+  "players": [
+    {
+      "ammo": 236,
+      "resources_collected": 2380,
+      "titanium": 181,
+      "titanium_collected": 2380
+    },
+    {
+      "ammo": 98,
+      "resources_collected": 870,
+      "titanium": 51,
+      "titanium_collected": 870
+    }
+  ],
+  "removals": [
+    {
+      "builder": 2,
+      "conveyor": 1,
+      "gunner": 5,
+      "harvester": 1
+    },
+    {
+      "builder": 7,
+      "conveyor": 8,
+      "core": 1,
+      "gunner": 12,
+      "harvester": 4
+    }
+  ],
+  "turns": 294,
+  "win_condition": "core_destroyed",
+  "winner": 0
+}

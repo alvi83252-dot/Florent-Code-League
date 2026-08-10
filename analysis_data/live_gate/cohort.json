@@ -1,0 +1,32 @@
+[
+ {
+  "id": "78b72cb2-22c7-4e17-bd36-2883eb5a8524",
+  "name": "The Flotte Experience",
+  "rank": 9,
+  "rating": 1902
+ },
+ {
+  "id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+  "name": "team lazy",
+  "rank": 10,
+  "rating": 1823
+ },
+ {
+  "id": "f3362833-2d7a-4636-9a3c-e4f10fcebdc1",
+  "name": "Big O",
+  "rank": 11,
+  "rating": 1810
+ },
+ {
+  "id": "7419695b-3b8f-4a50-8cce-e545b086c670",
+  "name": "O(1)",
+  "rank": 12,
+  "rating": 1782
+ },
+ {
+  "id": "74ae65ff-96ae-4da5-a43e-692eb6fee38f",
+  "name": "0033",
+  "rank": 13,
+  "rating": 1761
+ }
+]

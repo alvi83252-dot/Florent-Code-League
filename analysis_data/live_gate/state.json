@@ -1,0 +1,14 @@
+{
+ "activated_at": "2026-08-10T00:49:16+00:00",
+ "authoritative_version": 63,
+ "candidate_version": 64,
+ "match_ids": [
+  "a8059146-d035-4762-a150-f2e5745ba1fd",
+  "d0b0296e-cfa8-4616-8285-cd219013c0ab",
+  "a71e2a62-ff82-452b-84e9-bcc298306647",
+  "32b08514-4a8b-4d99-a01b-5c29c7e06372",
+  "ec63a920-863f-42f4-950e-166a3df52e95"
+ ],
+ "phase": "challenged",
+ "started_at": "2026-08-10T00:37:42+00:00"
+}

@@ -1,0 +1,123 @@
+{
+  "by_map": [],
+  "completed_games": 0,
+  "diagnostics": {
+    "mean_collected_margin": null,
+    "mean_final_assets": {
+      "conveyors": {
+        "opponent": null,
+        "own": null
+      },
+      "gunners": {
+        "opponent": null,
+        "own": null
+      },
+      "harvesters": {
+        "opponent": null,
+        "own": null
+      }
+    },
+    "mean_first_conveyor": {
+      "opponent": null,
+      "own": null
+    },
+    "mean_first_gunner": {
+      "opponent": null,
+      "own": null
+    },
+    "mean_first_harvester": {
+      "opponent": null,
+      "own": null
+    },
+    "mean_placements": {
+      "builders": {
+        "opponent": null,
+        "own": null
+      },
+      "conveyors": {
+        "opponent": null,
+        "own": null
+      },
+      "gunners": {
+        "opponent": null,
+        "own": null
+      },
+      "harvesters": {
+        "opponent": null,
+        "own": null
+      },
+      "sentinels": {
+        "opponent": null,
+        "own": null
+      }
+    },
+    "mean_turret_fire_margin": null,
+    "own_core_hit_games": 0,
+    "premature_gunner_games": 0
+  },
+  "generated_at": "2026-08-07T23:55:40+00:00",
+  "losses": 0,
+  "opponents": [
+    {
+      "core_hit_games": 0,
+      "games": 0,
+      "losses": 0,
+      "match_id": "2309d830-fc9b-474a-83e0-8b85529b4ff9",
+      "mean_collected_margin": null,
+      "rank": 1,
+      "status": "queued",
+      "team": "sporks",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 0,
+      "losses": 0,
+      "match_id": "5df98530-9fa6-4c23-9215-b1d0f14f4320",
+      "mean_collected_margin": null,
+      "rank": 2,
+      "status": "queued",
+      "team": "Pantheon",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 0,
+      "losses": 0,
+      "match_id": "f9cc398e-3e1b-42f7-ba6d-28c86762fa0d",
+      "mean_collected_margin": null,
+      "rank": 3,
+      "status": "queued",
+      "team": "not adgato",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 0,
+      "losses": 0,
+      "match_id": "2767a323-d44c-4878-90d7-90f2df56fe1f",
+      "mean_collected_margin": null,
+      "rank": 4,
+      "status": "queued",
+      "team": "Jython",
+      "wins": 0
+    },
+    {
+      "core_hit_games": 0,
+      "games": 0,
+      "losses": 0,
+      "match_id": "27b12470-f77b-459d-a3f1-8e7a0746e307",
+      "mean_collected_margin": null,
+      "rank": 5,
+      "status": "queued",
+      "team": "Pivot",
+      "wins": 0
+    }
+  ],
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "scheduled_opponents": 5,
+  "schema": 1,
+  "selection_at": "2026-08-07T23:55:37+00:00",
+  "unresolved": 0,
+  "wins": 0
+}

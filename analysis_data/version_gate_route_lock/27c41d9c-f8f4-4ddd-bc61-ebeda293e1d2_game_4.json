@@ -1,0 +1,114 @@
+{
+  "candidate_replay_team": 1,
+  "candidate_side": "B",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T04:40:37+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_route_lock/27c41d9c-f8f4-4ddd-bc61-ebeda293e1d2/game_4.replay26",
+  "final_counts": [
+    {
+      "builder": 8,
+      "conveyor": 74,
+      "gunner": 11,
+      "harvester": 11,
+      "sentinel": 3
+    },
+    {
+      "builder": 4,
+      "conveyor": 86,
+      "gunner": 1,
+      "harvester": 8
+    }
+  ],
+  "fires": [
+    123,
+    5
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 8,
+      "gunner": 92,
+      "harvester": 6,
+      "sentinel": 163
+    },
+    {
+      "builder": 0,
+      "conveyor": 8,
+      "gunner": 83,
+      "harvester": 6
+    }
+  ],
+  "game_number": 4,
+  "gate_job": "group-1-B",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          5,
+          5
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          18,
+          18
+        ],
+        "team": 1
+      }
+    ],
+    "height": 25,
+    "width": 25
+  },
+  "map_name": "drumlin",
+  "match_id": "27c41d9c-f8f4-4ddd-bc61-ebeda293e1d2",
+  "placements": [
+    {
+      "builder": 8,
+      "conveyor": 78,
+      "gunner": 11,
+      "harvester": 13,
+      "sentinel": 3
+    },
+    {
+      "builder": 10,
+      "conveyor": 109,
+      "gunner": 1,
+      "harvester": 15
+    }
+  ],
+  "players": [
+    {
+      "ammo": 16,
+      "resources_collected": 3900,
+      "titanium": 89,
+      "titanium_collected": 3900
+    },
+    {
+      "ammo": 36,
+      "resources_collected": 4530,
+      "titanium": 2802,
+      "titanium_collected": 4530
+    }
+  ],
+  "removals": [
+    {
+      "conveyor": 4,
+      "harvester": 2
+    },
+    {
+      "builder": 6,
+      "conveyor": 23,
+      "harvester": 7
+    }
+  ],
+  "turns": 231,
+  "win_condition": "core_destroyed",
+  "winner": 0
+}

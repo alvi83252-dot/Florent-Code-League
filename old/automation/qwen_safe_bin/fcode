@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Safety shim used only by the autonomous local-model runner.
+# Local games, map sync, status, replay analysis, and ladder reads pass through.
+# Uploading or activating a submission is blocked even if an agent prompt is wrong.
+set -euo pipefail
+
+case "${1:-}" in
+  submit)
+    echo "Blocked: autonomous Qwen runs may not submit bots." >&2
+    exit 64
+    ;;
+  submission)
+    case "${2:-}" in
+      upload|activate)
+        echo "Blocked: autonomous Qwen runs may not upload or activate bots." >&2
+        exit 64
+        ;;
+    esac
+    ;;
+esac
+
+exec /home/pengen/.local/bin/fcode "$@"

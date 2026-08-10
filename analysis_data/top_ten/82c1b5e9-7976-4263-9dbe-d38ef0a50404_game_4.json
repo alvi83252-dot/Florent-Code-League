@@ -1,0 +1,119 @@
+{
+  "collected_at": "2026-08-07T04:10:21+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/official_top10/82c1b5e9-7976-4263-9dbe-d38ef0a50404/game_4.replay26",
+  "final_counts": [
+    {
+      "builder": 5,
+      "conveyor": 15
+    },
+    {
+      "builder": 8,
+      "conveyor": 30,
+      "gunner": 19,
+      "harvester": 5
+    }
+  ],
+  "fires": [
+    83,
+    183
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 2,
+      "gunner": 145,
+      "harvester": 8,
+      "launcher": 1,
+      "sentinel": 25
+    },
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 25,
+      "harvester": 5
+    }
+  ],
+  "game_number": 4,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          20
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          21,
+          3
+        ],
+        "team": 1
+      }
+    ],
+    "height": 25,
+    "width": 25
+  },
+  "map_name": "hive",
+  "match_id": "82c1b5e9-7976-4263-9dbe-d38ef0a50404",
+  "opponent_rank": 10,
+  "opponent_team_id": "0774b1b2-df40-4cf2-915e-5d5a6133a13a",
+  "opponent_team_name": "Banminary",
+  "own_replay_team": 1,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 17,
+      "conveyor": 69,
+      "gunner": 3,
+      "harvester": 13,
+      "launcher": 1,
+      "sentinel": 3
+    },
+    {
+      "builder": 9,
+      "conveyor": 30,
+      "gunner": 31,
+      "harvester": 5
+    }
+  ],
+  "players": [
+    {
+      "ammo": 390,
+      "resources_collected": 5050,
+      "titanium": 20,
+      "titanium_collected": 5050
+    },
+    {
+      "ammo": 2,
+      "resources_collected": 6870,
+      "titanium": 228,
+      "titanium_collected": 6870
+    }
+  ],
+  "removals": [
+    {
+      "builder": 12,
+      "conveyor": 54,
+      "gunner": 3,
+      "harvester": 13,
+      "launcher": 1,
+      "sentinel": 3
+    },
+    {
+      "builder": 1,
+      "gunner": 12
+    }
+  ],
+  "replay_sha256": "13c5216657d5caf5b89a37d484a52b582fce57f6f0624d2469196b74bb29a5cc",
+  "turns": 1000,
+  "winner": 1,
+  "winner_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "won": true
+}

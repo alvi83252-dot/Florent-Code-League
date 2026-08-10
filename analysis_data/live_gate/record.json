@@ -1,0 +1,785 @@
+{
+ "authoritative": {
+  "at": "2026-08-10T00:30:53+00:00",
+  "cohort": "r5_16_s1",
+  "game_win_rate": 0.44,
+  "games": 25,
+  "games_lost": 14,
+  "games_won": 11,
+  "kind": "baseline",
+  "matches": 5,
+  "name": "relay-siege-lane-patrol",
+  "opponent_versions": {
+   "12fdece5-48c9-4913-9533-6d95b73e22ab": 74,
+   "648d1d5b-5443-4257-a0aa-7048661b612d": 94,
+   "7419695b-3b8f-4a50-8cce-e545b086c670": 12,
+   "74ae65ff-96ae-4da5-a43e-692eb6fee38f": 49,
+   "f3362833-2d7a-4636-9a3c-e4f10fcebdc1": 7
+  },
+  "per_opponent": [
+   {
+    "match_id": "d2132f97-e38f-4c2c-ba14-ce567bb9b395",
+    "opponent": "0033",
+    "our_games": 3,
+    "their_games": 2
+   },
+   {
+    "match_id": "8531173a-3f29-463b-a167-4e136058a8d8",
+    "opponent": "Big O",
+    "our_games": 3,
+    "their_games": 2
+   },
+   {
+    "match_id": "b58c6d5c-dfb7-42eb-bf60-99261fcb2529",
+    "opponent": "HTTP 418",
+    "our_games": 1,
+    "their_games": 4
+   },
+   {
+    "match_id": "649e5283-1bbc-432d-9348-af6cb3c453f4",
+    "opponent": "O(1)",
+    "our_games": 2,
+    "their_games": 3
+   },
+   {
+    "match_id": "8b8596ad-a26d-44f8-b700-ddc5771a38da",
+    "opponent": "team lazy",
+    "our_games": 2,
+    "their_games": 3
+   }
+  ],
+  "promoted_note": "lane-patrol promoted at I63 on owner instruction; these are its measured candidate figures, reused as the baseline so the next candidate is compared against what v63 actually scored",
+  "runs": 1,
+  "version": 63
+ },
+ "authoritative_by_cohort": {
+  "r5_16_s0": {
+   "at": "2026-08-10T00:30:53+00:00",
+   "cohort": "r5_16_s0",
+   "game_win_rate": 0.08,
+   "games": 25,
+   "games_lost": 23,
+   "games_won": 2,
+   "kind": "baseline",
+   "matches": 5,
+   "name": "relay-siege-lane-patrol",
+   "opponent_versions": {
+    "017419af-711a-40b0-9826-60cc754bd840": 27,
+    "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9": 88,
+    "78b72cb2-22c7-4e17-bd36-2883eb5a8524": 49,
+    "9810ba35-66a9-4af3-9a2f-06651aef4109": 70,
+    "fb0e7053-f8f3-4cc8-a38f-1856a518c7d2": 21
+   },
+   "per_opponent": [
+    {
+     "match_id": "67d5d2ef-f392-40e5-90f4-aee238f91599",
+     "opponent": "Erebus",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "45e642e0-833d-420f-b637-0492f35cf93c",
+     "opponent": "Lorem Ipsum",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "27d7b0f6-e07d-4c05-a610-badbad00ab4a",
+     "opponent": "Pivot",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "45be0582-7b36-46e0-83b6-6d34b70da99f",
+     "opponent": "The Flotte Experience",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "ebf33942-fead-4e84-a06f-d1822f46343c",
+     "opponent": "not adgato",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "promoted_note": "lane-patrol promoted at I63 on owner instruction; these are its measured candidate figures, reused as the baseline so the next candidate is compared against what v63 actually scored",
+   "runs": 1,
+   "version": 63
+  },
+  "r5_16_s0_v46_interrupted": {
+   "at": "2026-08-09T21:01:16+00:00",
+   "cohort": "r5_16_s0",
+   "game_win_rate": 0.0,
+   "games": 25,
+   "games_lost": 25,
+   "games_won": 0,
+   "kind": "baseline",
+   "matches": 5,
+   "opponent_versions": {
+    "017419af-711a-40b0-9826-60cc754bd840": 27,
+    "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9": 87,
+    "78b72cb2-22c7-4e17-bd36-2883eb5a8524": 49,
+    "9810ba35-66a9-4af3-9a2f-06651aef4109": 70,
+    "fb0e7053-f8f3-4cc8-a38f-1856a518c7d2": 21
+   },
+   "per_opponent": [
+    {
+     "match_id": "c2576e78-492b-431b-b5b7-ad706495dade",
+     "opponent": "Erebus",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "66112f43-61c9-4b8e-ac8c-50b9790aa971",
+     "opponent": "Lorem Ipsum",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "f1e8413b-104d-499e-9307-37925a32781d",
+     "opponent": "Pivot",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "7e5a3be1-681e-4d46-9d6b-c375098bdbbc",
+     "opponent": "The Flotte Experience",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "c4c524ed-d4a6-4873-9aa4-7979d4202e26",
+     "opponent": "not adgato",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "runs": 1,
+   "version": 46
+  },
+  "r5_16_s1": {
+   "at": "2026-08-10T00:30:53+00:00",
+   "cohort": "r5_16_s1",
+   "game_win_rate": 0.44,
+   "games": 25,
+   "games_lost": 14,
+   "games_won": 11,
+   "kind": "baseline",
+   "matches": 5,
+   "name": "relay-siege-lane-patrol",
+   "opponent_versions": {
+    "12fdece5-48c9-4913-9533-6d95b73e22ab": 74,
+    "648d1d5b-5443-4257-a0aa-7048661b612d": 94,
+    "7419695b-3b8f-4a50-8cce-e545b086c670": 12,
+    "74ae65ff-96ae-4da5-a43e-692eb6fee38f": 49,
+    "f3362833-2d7a-4636-9a3c-e4f10fcebdc1": 7
+   },
+   "per_opponent": [
+    {
+     "match_id": "d2132f97-e38f-4c2c-ba14-ce567bb9b395",
+     "opponent": "0033",
+     "our_games": 3,
+     "their_games": 2
+    },
+    {
+     "match_id": "8531173a-3f29-463b-a167-4e136058a8d8",
+     "opponent": "Big O",
+     "our_games": 3,
+     "their_games": 2
+    },
+    {
+     "match_id": "b58c6d5c-dfb7-42eb-bf60-99261fcb2529",
+     "opponent": "HTTP 418",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "649e5283-1bbc-432d-9348-af6cb3c453f4",
+     "opponent": "O(1)",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "8b8596ad-a26d-44f8-b700-ddc5771a38da",
+     "opponent": "team lazy",
+     "our_games": 2,
+     "their_games": 3
+    }
+   ],
+   "promoted_note": "lane-patrol promoted at I63 on owner instruction; these are its measured candidate figures, reused as the baseline so the next candidate is compared against what v63 actually scored",
+   "runs": 1,
+   "version": 63
+  }
+ },
+ "candidates": [
+  {
+   "at": "2026-08-09T18:40:05+00:00",
+   "game_win_rate": 0.28,
+   "games": 25,
+   "games_lost": 18,
+   "games_won": 7,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-warden-press",
+   "per_opponent": [
+    {
+     "match_id": "a17cc2aa-49ec-4b78-8faf-be92812e47f5",
+     "opponent": "0033",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "a0b7a67f-c1d1-4e5d-bf46-3a00b9bd5821",
+     "opponent": "Big O",
+     "our_games": 4,
+     "their_games": 1
+    },
+    {
+     "match_id": "cda4512d-22d2-44a1-87f5-4d26df894603",
+     "opponent": "O(1)",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "01252f3f-0812-44a3-a241-1ef32e901496",
+     "opponent": "The Flotte Experience",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "c807ff5d-1b7b-48aa-bcda-493bfa190cce",
+     "opponent": "team lazy",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "version": 50
+  },
+  {
+   "at": "2026-08-09T18:58:39+00:00",
+   "game_win_rate": 0.28,
+   "games": 25,
+   "games_lost": 18,
+   "games_won": 7,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-offensive-reserve",
+   "per_opponent": [
+    {
+     "match_id": "89e4f8e0-fbc8-4d4d-ba09-d2389a8caaa7",
+     "opponent": "0033",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "3a571ad3-a3c8-4c58-b2f8-a619427fac1e",
+     "opponent": "Big O",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "26c986ce-5983-426a-8fd6-53f2ed775317",
+     "opponent": "O(1)",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "6afd2703-e6ea-4746-8714-ba3c6ae6c007",
+     "opponent": "The Flotte Experience",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "1fde4e66-b442-41cb-ba93-e1ad89ffd4a4",
+     "opponent": "team lazy",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "version": 51
+  },
+  {
+   "at": "2026-08-09T19:09:32+00:00",
+   "game_win_rate": 0.24,
+   "games": 25,
+   "games_lost": 19,
+   "games_won": 6,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-exposed-siege",
+   "per_opponent": [
+    {
+     "match_id": "dc13c21a-c8c5-484b-8215-e1d79a4922e8",
+     "opponent": "0033",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "bc8084bc-6766-4cbe-9c2d-3bc773a79745",
+     "opponent": "Big O",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "f2b8025c-bce4-4de3-82e0-5d4bc2c518a1",
+     "opponent": "O(1)",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "5120f5a1-c8bd-4c40-bf5a-570eb672e234",
+     "opponent": "The Flotte Experience",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "49d5a8b3-515e-470c-95b2-fe0d59c432b1",
+     "opponent": "team lazy",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "version": 52
+  },
+  {
+   "at": "2026-08-09T19:52:57+00:00",
+   "cohort": "r5_16_s0",
+   "game_win_rate": 0.08,
+   "games": 25,
+   "games_lost": 23,
+   "games_won": 2,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-offence-release",
+   "per_opponent": [
+    {
+     "match_id": "3c892081-dafb-458b-99ec-9ae4bb0fc436",
+     "opponent": "Erebus",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "4d30c38f-1bcd-4c2e-9376-12f6b83bc483",
+     "opponent": "Lorem Ipsum",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "352c72b1-5d4b-44a9-8a42-a676507cfed1",
+     "opponent": "Pivot",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "4534b9a5-7596-497e-a59d-629434ec2b99",
+     "opponent": "The Flotte Experience",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "c009a147-0b73-4574-8af9-3fb4c44dc121",
+     "opponent": "not adgato",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "version": 53
+  },
+  {
+   "at": "2026-08-09T20:12:04+00:00",
+   "cohort": "r5_16_s1",
+   "game_win_rate": 0.12,
+   "games": 25,
+   "games_lost": 22,
+   "games_won": 3,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-offence-release",
+   "per_opponent": [
+    {
+     "match_id": "9740d403-7c9e-4389-a84f-371f1af4f255",
+     "opponent": "0033",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "bd8dd08c-7a3f-46c1-ad91-bfcff5291efa",
+     "opponent": "Big O",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "8c0c14a1-2675-44a5-ad16-fe9c507ffd45",
+     "opponent": "HTTP 418",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "5d97a89c-6731-4946-be35-2aebe672c705",
+     "opponent": "O(1)",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "f528f9eb-c553-44d6-be09-418d84e091c7",
+     "opponent": "team lazy",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "version": 54
+  },
+  {
+   "at": "2026-08-09T21:41:28+00:00",
+   "cohort": "r5_16_s0",
+   "game_win_rate": 0.08,
+   "games": 25,
+   "games_lost": 23,
+   "games_won": 2,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-core-lattice",
+   "per_opponent": [
+    {
+     "match_id": "8a45a2f1-fd8b-49cc-8428-278cb1b02b31",
+     "opponent": "Erebus",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "a9f7c72d-16d1-4836-aef0-db16d4a4ceab",
+     "opponent": "Lorem Ipsum",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "33e5e486-695e-4c2c-8901-3f2211b39980",
+     "opponent": "Pivot",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "23c614dc-395c-4194-afe0-6a019ae6eb3f",
+     "opponent": "The Flotte Experience",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "2d90ccf8-40b7-4367-9487-f720dd166a48",
+     "opponent": "not adgato",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "version": 56
+  },
+  {
+   "at": "2026-08-09T22:22:02+00:00",
+   "cohort": "r5_16_s1",
+   "game_win_rate": 0.36,
+   "games": 25,
+   "games_lost": 16,
+   "games_won": 9,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-core-lattice",
+   "per_opponent": [
+    {
+     "match_id": "0bf498d9-cf24-46ed-ba7d-d0442b40c417",
+     "opponent": "0033",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "168bb81a-4b29-4d2c-9088-413f4ca173af",
+     "opponent": "Big O",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "f210755a-4428-41a4-a0b5-84239018af9b",
+     "opponent": "HTTP 418",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "55491439-9171-445f-ae77-6651c2eadc81",
+     "opponent": "O(1)",
+     "our_games": 4,
+     "their_games": 1
+    },
+    {
+     "match_id": "51cbba89-2799-403a-a769-fce4b1e7fec2",
+     "opponent": "team lazy",
+     "our_games": 2,
+     "their_games": 3
+    }
+   ],
+   "version": 57
+  },
+  {
+   "at": "2026-08-09T23:03:38+00:00",
+   "cohort": "r5_16_s0",
+   "game_win_rate": 0.08,
+   "games": 25,
+   "games_lost": 23,
+   "games_won": 2,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-miner-release",
+   "per_opponent": [
+    {
+     "match_id": "7b6ec2a6-54ac-44b3-99ae-f2a4e501fdbb",
+     "opponent": "Erebus",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "eb35c360-fe98-424b-8b8b-1d97b8cddc07",
+     "opponent": "Lorem Ipsum",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "c0956cce-8cfe-4fc5-a533-ab1cf5492388",
+     "opponent": "Pivot",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "74337351-2635-4428-a41a-497c62f21c61",
+     "opponent": "The Flotte Experience",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "0fa1fb9c-3e6e-4e4b-83db-96f5e7382316",
+     "opponent": "not adgato",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "version": 58
+  },
+  {
+   "at": "2026-08-09T23:19:40+00:00",
+   "cohort": "r5_16_s1",
+   "game_win_rate": 0.24,
+   "games": 25,
+   "games_lost": 19,
+   "games_won": 6,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-miner-release",
+   "per_opponent": [
+    {
+     "match_id": "e2c99e75-3e14-4fe2-918c-8a80cff22758",
+     "opponent": "0033",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "41690dcc-5207-41c0-81e3-015a3008f767",
+     "opponent": "Big O",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "155d6f0c-c70c-47cd-a90c-328dba44dac2",
+     "opponent": "HTTP 418",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "22837a74-5aa1-44dc-b9ce-8ef162bbb623",
+     "opponent": "O(1)",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "f91361a5-2908-4420-ab35-136ea64fb492",
+     "opponent": "team lazy",
+     "our_games": 1,
+     "their_games": 4
+    }
+   ],
+   "version": 59
+  },
+  {
+   "at": "2026-08-09T23:29:55+00:00",
+   "cohort": "r5_16_s0",
+   "game_win_rate": 0.04,
+   "games": 25,
+   "games_lost": 24,
+   "games_won": 1,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-starved-release",
+   "per_opponent": [
+    {
+     "match_id": "8f8b536f-664b-4f82-949c-e5c9085ac1a2",
+     "opponent": "Erebus",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "211ee122-8dff-44f3-ad1d-f7b67b46b93c",
+     "opponent": "Lorem Ipsum",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "7840c7ee-86c3-48d6-a1d8-e08c38f85d38",
+     "opponent": "Pivot",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "6409f9b9-5058-4d11-a400-4812e71788ab",
+     "opponent": "The Flotte Experience",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "344977e0-9931-4318-ada5-e7462b06ad16",
+     "opponent": "not adgato",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "version": 60
+  },
+  {
+   "at": "2026-08-09T23:50:07+00:00",
+   "cohort": "r5_16_s1",
+   "game_win_rate": 0.24,
+   "games": 25,
+   "games_lost": 19,
+   "games_won": 6,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-starved-release",
+   "per_opponent": [
+    {
+     "match_id": "bc51d30c-ec89-47d4-af6a-6b7457a3b668",
+     "opponent": "0033",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "3a0f2c3a-9991-4b78-9288-27dd6a3c7546",
+     "opponent": "Big O",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "70b4eb9a-db14-447c-bc8b-b4930135c798",
+     "opponent": "HTTP 418",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "345dede1-e50b-406d-92ae-5dcf44a077d2",
+     "opponent": "O(1)",
+     "our_games": 3,
+     "their_games": 2
+    },
+    {
+     "match_id": "7e956ebc-8635-41d4-8181-113a6f7db955",
+     "opponent": "team lazy",
+     "our_games": 1,
+     "their_games": 4
+    }
+   ],
+   "version": 61
+  },
+  {
+   "at": "2026-08-10T00:10:08+00:00",
+   "cohort": "r5_16_s0",
+   "game_win_rate": 0.08,
+   "games": 25,
+   "games_lost": 23,
+   "games_won": 2,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-lane-patrol",
+   "per_opponent": [
+    {
+     "match_id": "67d5d2ef-f392-40e5-90f4-aee238f91599",
+     "opponent": "Erebus",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "45e642e0-833d-420f-b637-0492f35cf93c",
+     "opponent": "Lorem Ipsum",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "27d7b0f6-e07d-4c05-a610-badbad00ab4a",
+     "opponent": "Pivot",
+     "our_games": 0,
+     "their_games": 5
+    },
+    {
+     "match_id": "45be0582-7b36-46e0-83b6-6d34b70da99f",
+     "opponent": "The Flotte Experience",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "ebf33942-fead-4e84-a06f-d1822f46343c",
+     "opponent": "not adgato",
+     "our_games": 0,
+     "their_games": 5
+    }
+   ],
+   "version": 62
+  },
+  {
+   "at": "2026-08-10T00:25:21+00:00",
+   "cohort": "r5_16_s1",
+   "game_win_rate": 0.44,
+   "games": 25,
+   "games_lost": 14,
+   "games_won": 11,
+   "kind": "candidate",
+   "matches": 5,
+   "name": "relay-siege-lane-patrol",
+   "per_opponent": [
+    {
+     "match_id": "d2132f97-e38f-4c2c-ba14-ce567bb9b395",
+     "opponent": "0033",
+     "our_games": 3,
+     "their_games": 2
+    },
+    {
+     "match_id": "8531173a-3f29-463b-a167-4e136058a8d8",
+     "opponent": "Big O",
+     "our_games": 3,
+     "their_games": 2
+    },
+    {
+     "match_id": "b58c6d5c-dfb7-42eb-bf60-99261fcb2529",
+     "opponent": "HTTP 418",
+     "our_games": 1,
+     "their_games": 4
+    },
+    {
+     "match_id": "649e5283-1bbc-432d-9348-af6cb3c453f4",
+     "opponent": "O(1)",
+     "our_games": 2,
+     "their_games": 3
+    },
+    {
+     "match_id": "8b8596ad-a26d-44f8-b700-ddc5771a38da",
+     "opponent": "team lazy",
+     "our_games": 2,
+     "their_games": 3
+    }
+   ],
+   "version": 63
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+  "opponents": [
+    {
+      "games": {},
+      "last_error": "fcode match unrated 57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd --json failed: Error: Rate limit exceeded: max 5 test/unrated matches per 10 minutes",
+      "queued_match_id": null,
+      "rank": 1,
+      "rating": 2083.0873207566274,
+      "status": "queue_error",
+      "team_id": "57175ea4-e87f-44ed-a8c4-d5ee8ba31ecd",
+      "team_name": "sporks"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 2,
+      "rating": 2017.9960047721866,
+      "status": "selected",
+      "team_id": "3a7b78b8-5d79-4e55-94a3-7732fcaa4105",
+      "team_name": "Pantheon"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 3,
+      "rating": 1946.4703065490737,
+      "status": "selected",
+      "team_id": "fb0e7053-f8f3-4cc8-a38f-1856a518c7d2",
+      "team_name": "not adgato"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 4,
+      "rating": 1928.220468648354,
+      "status": "selected",
+      "team_id": "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9",
+      "team_name": "Pivot"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 5,
+      "rating": 1920.2863647929357,
+      "status": "selected",
+      "team_id": "8cf9b751-00d3-484a-b0ed-e3073ae1d46f",
+      "team_name": "Jython"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 6,
+      "rating": 1879.1525400266178,
+      "status": "selected",
+      "team_id": "648d1d5b-5443-4257-a0aa-7048661b612d",
+      "team_name": "team lazy"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 7,
+      "rating": 1825.2368796838277,
+      "status": "selected",
+      "team_id": "9810ba35-66a9-4af3-9a2f-06651aef4109",
+      "team_name": "Erebus"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 8,
+      "rating": 1815.7982814032282,
+      "status": "selected",
+      "team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+      "team_name": "Besvikomat"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 9,
+      "rating": 1809.6021354674574,
+      "status": "selected",
+      "team_id": "12fdece5-48c9-4913-9533-6d95b73e22ab",
+      "team_name": "HTTP 418"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 10,
+      "rating": 1799.2370825213677,
+      "status": "selected",
+      "team_id": "7fd91e77-812c-44da-bce7-457be94d2548",
+      "team_name": "Powered by SmartFridge"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 11,
+      "rating": 1795.4831331230534,
+      "status": "selected",
+      "team_id": "78b72cb2-22c7-4e17-bd36-2883eb5a8524",
+      "team_name": "The Flotte Experience"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 12,
+      "rating": 1785.3639900463922,
+      "status": "selected",
+      "team_id": "7419695b-3b8f-4a50-8cce-e545b086c670",
+      "team_name": "O(1)"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 13,
+      "rating": 1772.4586427393783,
+      "status": "selected",
+      "team_id": "ea0d33c8-ca2b-497a-9be0-1837379eab1e",
+      "team_name": "Coreflood"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 14,
+      "rating": 1751.420290485139,
+      "status": "selected",
+      "team_id": "03ab46df-7058-49ec-a9f5-592f86e9a95a",
+      "team_name": "Clankers"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 15,
+      "rating": 1741.8840240091317,
+      "status": "selected",
+      "team_id": "b538e523-2250-4c1d-b718-e73b77ebad55",
+      "team_name": "Landers"
+    },
+    {
+      "games": {},
+      "queued_match_id": null,
+      "rank": 16,
+      "rating": 1724.3356854492217,
+      "status": "selected",
+      "team_id": "c7571c87-f960-4c88-a13d-14340bb3200f",
+      "team_name": "kladde chatte tville (och oss)"
+    }
+  ],
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "schema": 1,
+  "selected_at": "2026-08-07T23:01:39+00:00",
+  "updated_at": "2026-08-07T23:22:58+00:00"
+}

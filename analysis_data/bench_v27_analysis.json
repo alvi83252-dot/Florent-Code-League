@@ -1,0 +1,426 @@
+{
+ "overall": {
+  "games": 50,
+  "wins": 4,
+  "losses": 46,
+  "win_rate": 0.08,
+  "median_turns": 230.0,
+  "median_turns_won": 1000.0,
+  "median_turns_lost": 217.0
+ },
+ "titanium": {
+  "ours": 1120.0,
+  "theirs": 2180.0
+ },
+ "collected_curve": {
+  "25": {
+   "ours": 100.0,
+   "theirs": 70.0
+  },
+  "50": {
+   "ours": 265.0,
+   "theirs": 245.0
+  },
+  "75": {
+   "ours": 525.0,
+   "theirs": 470.0
+  },
+  "100": {
+   "ours": 710.0,
+   "theirs": 720.0
+  },
+  "150": {
+   "ours": 1020.0,
+   "theirs": 1250.0
+  },
+  "200": {
+   "ours": 1080.0,
+   "theirs": 1710.0
+  },
+  "300": {
+   "ours": 1430.0,
+   "theirs": 2540.0
+  },
+  "500": {
+   "ours": 2220.0,
+   "theirs": 2430.0
+  }
+ },
+ "entities_curve": {
+  "25": {
+   "ours": 23.0,
+   "theirs": 20.5
+  },
+  "50": {
+   "ours": 32.5,
+   "theirs": 27.5
+  },
+  "75": {
+   "ours": 34.0,
+   "theirs": 35.0
+  },
+  "100": {
+   "ours": 34.0,
+   "theirs": 40.0
+  },
+  "150": {
+   "ours": 30.0,
+   "theirs": 47.0
+  },
+  "200": {
+   "ours": 23.5,
+   "theirs": 51.0
+  },
+  "300": {
+   "ours": 26.0,
+   "theirs": 59.0
+  },
+  "500": {
+   "ours": 42.0,
+   "theirs": 58.0
+  }
+ },
+ "first_placement_median": {
+  "ours": {
+   "barrier": 76.0,
+   "builder": 0.0,
+   "conveyor": 6.0,
+   "gunner": 26.5,
+   "harvester": 4.0,
+   "sentinel": 64.5
+  },
+  "theirs": {
+   "barrier": 37.0,
+   "builder": 0.0,
+   "conveyor": 6.0,
+   "gunner": 19.5,
+   "harvester": 4.0,
+   "launcher": 6.0,
+   "sentinel": 113.0
+  }
+ },
+ "placed_per_game": {
+  "ours": {
+   "barrier": 0.3,
+   "builder": 7.0,
+   "conveyor": 30.68,
+   "gunner": 9.88,
+   "harvester": 7.58,
+   "sentinel": 0.78
+  },
+  "theirs": {
+   "barrier": 8.16,
+   "builder": 8.58,
+   "conveyor": 40.76,
+   "gunner": 13.32,
+   "harvester": 7.94,
+   "launcher": 1.42,
+   "sentinel": 1.1
+  }
+ },
+ "removed_per_game": {
+  "ours": {
+   "barrier": 0.2,
+   "builder": 3.08,
+   "conveyor": 11.92,
+   "core": 0.84,
+   "gunner": 6.36,
+   "harvester": 3.7,
+   "sentinel": 0.44
+  },
+  "theirs": {
+   "barrier": 3.58,
+   "builder": 2.1,
+   "conveyor": 8.92,
+   "core": 0.02,
+   "gunner": 7.88,
+   "harvester": 1.82,
+   "launcher": 0.96,
+   "sentinel": 0.38
+  }
+ },
+ "final_per_game": {
+  "ours": {
+   "barrier": 0.1,
+   "builder": 3.92,
+   "conveyor": 18.76,
+   "core": 0.16,
+   "gunner": 3.52,
+   "harvester": 3.88,
+   "sentinel": 0.34
+  },
+  "theirs": {
+   "barrier": 4.58,
+   "builder": 6.48,
+   "conveyor": 31.84,
+   "core": 0.98,
+   "gunner": 5.44,
+   "harvester": 6.12,
+   "launcher": 0.46,
+   "sentinel": 0.72
+  }
+ },
+ "retention": {
+  "ours": {
+   "builder": 0.56,
+   "harvester": 0.51,
+   "conveyor": 0.61,
+   "barrier": 0.33,
+   "gunner": 0.36,
+   "sentinel": 0.44
+  },
+  "theirs": {
+   "builder": 0.76,
+   "harvester": 0.77,
+   "conveyor": 0.78,
+   "barrier": 0.56,
+   "gunner": 0.41,
+   "sentinel": 0.65,
+   "launcher": 0.32
+  }
+ },
+ "lifetime_median": {
+  "ours": {
+   "barrier": 8.0,
+   "builder": 103.5,
+   "conveyor": 101.0,
+   "gunner": 17.0,
+   "harvester": 57.0,
+   "sentinel": 23.0
+  },
+  "theirs": {
+   "barrier": 22.0,
+   "builder": 87.0,
+   "conveyor": 10.0,
+   "gunner": 11.5,
+   "harvester": 49.0,
+   "launcher": 49.0,
+   "sentinel": 7.0
+  }
+ },
+ "death_turn_median": {
+  "ours": {
+   "barrier": 228.5,
+   "builder": 157.0,
+   "conveyor": 151.0,
+   "gunner": 145.0,
+   "harvester": 108.0,
+   "sentinel": 131.0
+  },
+  "theirs": {
+   "barrier": 156.0,
+   "builder": 265.0,
+   "conveyor": 361.0,
+   "gunner": 188.5,
+   "harvester": 256.0,
+   "launcher": 641.0,
+   "sentinel": 135.0
+  }
+ },
+ "placement_distance_median": {
+  "ours": {
+   "barrier": 2.0,
+   "builder": 2.0,
+   "conveyor": 6.0,
+   "gunner": 5.0,
+   "harvester": 7.0,
+   "sentinel": 7.0
+  },
+  "theirs": {
+   "barrier": 17.0,
+   "builder": 2.0,
+   "conveyor": 7.0,
+   "gunner": 16.0,
+   "harvester": 8.0,
+   "launcher": 15.0,
+   "sentinel": 13.0
+  }
+ },
+ "fires_median": {
+  "ours": 39.0,
+  "theirs": 209.5
+ },
+ "first_core_damage_median": {
+  "ours": 74.5,
+  "theirs": 40.5
+ },
+ "per_opponent": [
+  {
+   "team": "sporks",
+   "rank": 1,
+   "games": 5,
+   "wins": 0,
+   "win_rate": 0.0,
+   "their_military_per_game": 8.6,
+   "their_economy_per_game": 102.6,
+   "their_barriers_per_game": 5.4
+  },
+  {
+   "team": "Pantheon",
+   "rank": 2,
+   "games": 5,
+   "wins": 0,
+   "win_rate": 0.0,
+   "their_military_per_game": 11.8,
+   "their_economy_per_game": 35.6,
+   "their_barriers_per_game": 17.0
+  },
+  {
+   "team": "not adgato",
+   "rank": 3,
+   "games": 5,
+   "wins": 0,
+   "win_rate": 0.0,
+   "their_military_per_game": 14.2,
+   "their_economy_per_game": 90.0,
+   "their_barriers_per_game": 15.2
+  },
+  {
+   "team": "Jython",
+   "rank": 4,
+   "games": 5,
+   "wins": 0,
+   "win_rate": 0.0,
+   "their_military_per_game": 18.2,
+   "their_economy_per_game": 66.0,
+   "their_barriers_per_game": 29.8
+  },
+  {
+   "team": "Pivot",
+   "rank": 5,
+   "games": 5,
+   "wins": 0,
+   "win_rate": 0.0,
+   "their_military_per_game": 13.0,
+   "their_economy_per_game": 33.4,
+   "their_barriers_per_game": 4.0
+  },
+  {
+   "team": "team lazy",
+   "rank": 6,
+   "games": 5,
+   "wins": 0,
+   "win_rate": 0.0,
+   "their_military_per_game": 5.6,
+   "their_economy_per_game": 13.6,
+   "their_barriers_per_game": 0.0
+  },
+  {
+   "team": "Erebus",
+   "rank": 7,
+   "games": 5,
+   "wins": 0,
+   "win_rate": 0.0,
+   "their_military_per_game": 10.2,
+   "their_economy_per_game": 50.6,
+   "their_barriers_per_game": 0.0
+  },
+  {
+   "team": "HTTP 418",
+   "rank": 8,
+   "games": 5,
+   "wins": 3,
+   "win_rate": 0.6,
+   "their_military_per_game": 22.2,
+   "their_economy_per_game": 49.0,
+   "their_barriers_per_game": 3.2
+  },
+  {
+   "team": "The Flotte Experience",
+   "rank": 9,
+   "games": 5,
+   "wins": 0,
+   "win_rate": 0.0,
+   "their_military_per_game": 13.2,
+   "their_economy_per_game": 11.4,
+   "their_barriers_per_game": 0.8
+  },
+  {
+   "team": "Powered by SmartFridge",
+   "rank": 10,
+   "games": 5,
+   "wins": 1,
+   "win_rate": 0.2,
+   "their_military_per_game": 41.4,
+   "their_economy_per_game": 34.8,
+   "their_barriers_per_game": 6.2
+  }
+ ],
+ "per_map": {
+  "antler": {
+   "games": 3,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "archipelago": {
+   "games": 2,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "atoll": {
+   "games": 3,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "drumlin": {
+   "games": 4,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "eider": {
+   "games": 7,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "fjordgate": {
+   "games": 2,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "heart": {
+   "games": 2,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "hive": {
+   "games": 5,
+   "wins": 1,
+   "win_rate": 0.2
+  },
+  "jackpot": {
+   "games": 2,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "lighthouse": {
+   "games": 1,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "meander": {
+   "games": 1,
+   "wins": 0,
+   "win_rate": 0.0
+  },
+  "moonrise": {
+   "games": 4,
+   "wins": 1,
+   "win_rate": 0.25
+  },
+  "nordkap": {
+   "games": 6,
+   "wins": 1,
+   "win_rate": 0.17
+  },
+  "saga": {
+   "games": 4,
+   "wins": 1,
+   "win_rate": 0.25
+  },
+  "snowflake": {
+   "games": 4,
+   "wins": 0,
+   "win_rate": 0.0
+  }
+ }
+}

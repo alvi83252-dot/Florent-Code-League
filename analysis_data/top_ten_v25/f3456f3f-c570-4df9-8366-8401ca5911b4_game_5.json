@@ -1,0 +1,123 @@
+{
+  "collected_at": "2026-08-07T07:10:34+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/official_top10_v25/f3456f3f-c570-4df9-8366-8401ca5911b4/game_5.replay26",
+  "final_counts": [
+    {
+      "conveyor": 27,
+      "gunner": 15,
+      "harvester": 6
+    },
+    {
+      "builder": 1,
+      "conveyor": 21,
+      "gunner": 2,
+      "harvester": 3,
+      "sentinel": 1
+    }
+  ],
+  "fires": [
+    997,
+    303
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 9,
+      "gunner": 68,
+      "harvester": 7,
+      "sentinel": 61
+    },
+    {
+      "builder": 0,
+      "conveyor": 1,
+      "gunner": 11,
+      "harvester": 7,
+      "sentinel": 54
+    }
+  ],
+  "game_number": 5,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          3,
+          3
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          11,
+          11
+        ],
+        "team": 1
+      }
+    ],
+    "height": 16,
+    "width": 16
+  },
+  "map_name": "lighthouse",
+  "match_id": "f3456f3f-c570-4df9-8366-8401ca5911b4",
+  "opponent_rank": 9,
+  "opponent_team_id": "c7571c87-f960-4c88-a13d-14340bb3200f",
+  "opponent_team_name": "kladde chatte tville (och oss)",
+  "own_replay_team": 0,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 12,
+      "conveyor": 38,
+      "gunner": 47,
+      "harvester": 10,
+      "sentinel": 5
+    },
+    {
+      "builder": 47,
+      "conveyor": 176,
+      "gunner": 6,
+      "harvester": 14,
+      "sentinel": 8
+    }
+  ],
+  "players": [
+    {
+      "ammo": 36,
+      "resources_collected": 12460,
+      "titanium": 733,
+      "titanium_collected": 12460
+    },
+    {
+      "ammo": 320,
+      "resources_collected": 6500,
+      "titanium": 28,
+      "titanium_collected": 6500
+    }
+  ],
+  "removals": [
+    {
+      "builder": 12,
+      "conveyor": 11,
+      "gunner": 32,
+      "harvester": 4,
+      "sentinel": 5
+    },
+    {
+      "builder": 46,
+      "conveyor": 155,
+      "gunner": 4,
+      "harvester": 11,
+      "sentinel": 7
+    }
+  ],
+  "replay_sha256": "c265cb6e67962c2e7c1f576194aaa09403de465470f0bbe64eefe7e64581e20a",
+  "turns": 1000,
+  "winner": 0,
+  "winner_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "won": true
+}

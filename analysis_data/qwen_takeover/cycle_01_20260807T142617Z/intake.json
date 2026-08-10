@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-08-07T14:26:17.526736+00:00",
+  "cycle": 1,
+  "model": "local/qwen35b",
+  "loaded_model": "/home/pengen/models/Qwen3.6-35B-A3B-UD-Q3_K_XL.gguf",
+  "source_before_sha256": "8d957ca11b52f87e2b4ba1a518b1694120fa3cbb4159b828a31a4cea21dbbef9",
+  "official_maps": [
+    "antler.map26",
+    "archipelago.map26",
+    "atoll.map26",
+    "drumlin.map26",
+    "eider.map26",
+    "fjordgate.map26",
+    "heart.map26",
+    "hive.map26",
+    "jackpot.map26",
+    "lighthouse.map26",
+    "meander.map26",
+    "moonrise.map26",
+    "nordkap.map26",
+    "saga.map26",
+    "snowflake.map26"
+  ],
+  "ranker_profile": "analysis_data/ranker_profile_latest.json",
+  "status_before": " M automation/README.md\n M submission/main.py\n?? AGENTS.md\n?? automation/local_model_review.py\n?? automation/qwen_improvement_loop.py\n?? automation/qwen_safe_bin/\n?? automation/qwen_takeover.py\n?? test_support/gunner_probe.py\n?? test_support/screen_probe.py\n",
+  "submission_guard": "automation/qwen_safe_bin/fcode"
+}

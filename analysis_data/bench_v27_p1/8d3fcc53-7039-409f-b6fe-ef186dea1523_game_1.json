@@ -1,0 +1,111 @@
+{
+  "collected_at": "2026-08-07T22:40:46+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v27_p1/8d3fcc53-7039-409f-b6fe-ef186dea1523/game_1.replay26",
+  "final_counts": [
+    {
+      "builder": 1
+    },
+    {
+      "builder": 6,
+      "conveyor": 44,
+      "core": 1,
+      "gunner": 4,
+      "harvester": 5
+    }
+  ],
+  "fires": [
+    22,
+    124
+  ],
+  "first_core_damage": [
+    4,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "gunner": 3
+    },
+    {
+      "builder": 0,
+      "conveyor": 3,
+      "gunner": 3,
+      "harvester": 9,
+      "launcher": 1
+    }
+  ],
+  "game_number": 1,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          3,
+          3
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          11,
+          11
+        ],
+        "team": 1
+      }
+    ],
+    "height": 16,
+    "width": 16
+  },
+  "map_name": "lighthouse",
+  "match_id": "8d3fcc53-7039-409f-b6fe-ef186dea1523",
+  "opponent_rank": 13,
+  "opponent_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "opponent_team_name": "Besvikomat",
+  "own_replay_team": 0,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 5,
+      "gunner": 3
+    },
+    {
+      "builder": 6,
+      "conveyor": 44,
+      "gunner": 9,
+      "harvester": 6,
+      "launcher": 1
+    }
+  ],
+  "players": [
+    {
+      "ammo": 60,
+      "resources_collected": 0,
+      "titanium": 22,
+      "titanium_collected": 0
+    },
+    {
+      "ammo": 56,
+      "resources_collected": 1380,
+      "titanium": 151,
+      "titanium_collected": 1380
+    }
+  ],
+  "removals": [
+    {
+      "builder": 4,
+      "core": 1,
+      "gunner": 3
+    },
+    {
+      "gunner": 5,
+      "harvester": 1,
+      "launcher": 1
+    }
+  ],
+  "replay_sha256": "ab86028097e35b56828b05579b6296dc591c67657531f624150f1d92a3c21a0a",
+  "turns": 160,
+  "winner": 1,
+  "winner_team_id": "e9be6a8c-fb2a-4fd2-970e-5f19352b6d48",
+  "won": false
+}

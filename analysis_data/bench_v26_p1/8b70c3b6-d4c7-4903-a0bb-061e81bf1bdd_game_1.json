@@ -1,0 +1,119 @@
+{
+  "collected_at": "2026-08-07T16:47:04+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/bench_v26_p1/8b70c3b6-d4c7-4903-a0bb-061e81bf1bdd/game_1.replay26",
+  "final_counts": [
+    {
+      "builder": 7,
+      "conveyor": 31,
+      "gunner": 3,
+      "harvester": 6,
+      "sentinel": 3
+    },
+    {
+      "barrier": 3,
+      "builder": 5
+    }
+  ],
+  "fires": [
+    87,
+    33
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 12,
+      "gunner": 16,
+      "harvester": 10,
+      "sentinel": 177
+    },
+    {
+      "barrier": 23,
+      "builder": 0,
+      "conveyor": 13,
+      "gunner": 8,
+      "harvester": 10
+    }
+  ],
+  "game_number": 1,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          7,
+          9
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          19,
+          9
+        ],
+        "team": 1
+      }
+    ],
+    "height": 20,
+    "width": 28
+  },
+  "map_name": "heart",
+  "match_id": "8b70c3b6-d4c7-4903-a0bb-061e81bf1bdd",
+  "opponent_rank": 7,
+  "opponent_team_id": "12fdece5-48c9-4913-9533-6d95b73e22ab",
+  "opponent_team_name": "HTTP 418",
+  "own_replay_team": 0,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "builder": 9,
+      "conveyor": 32,
+      "gunner": 4,
+      "harvester": 6,
+      "sentinel": 3
+    },
+    {
+      "barrier": 3,
+      "builder": 6,
+      "conveyor": 8,
+      "gunner": 7,
+      "harvester": 1
+    }
+  ],
+  "players": [
+    {
+      "ammo": 6,
+      "resources_collected": 1420,
+      "titanium": 42,
+      "titanium_collected": 1420
+    },
+    {
+      "ammo": 20,
+      "resources_collected": 10,
+      "titanium": 81,
+      "titanium_collected": 10
+    }
+  ],
+  "removals": [
+    {
+      "builder": 2,
+      "conveyor": 1,
+      "gunner": 1
+    },
+    {
+      "builder": 1,
+      "conveyor": 8,
+      "gunner": 7,
+      "harvester": 1
+    }
+  ],
+  "replay_sha256": "6f845993f3d96a9e3b20b14be49f61b9886c254b4dee288f80b0065006247431",
+  "turns": 226,
+  "winner": 0,
+  "winner_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "won": true
+}

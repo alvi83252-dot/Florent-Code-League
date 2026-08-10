@@ -1,0 +1,114 @@
+{
+  "collected_at": "2026-08-07T03:59:07+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/official_top10/4a1647f6-1bb2-4520-bf61-96ed90a495b5/game_4.replay26",
+  "final_counts": [
+    {
+      "barrier": 2,
+      "builder": 6,
+      "conveyor": 20,
+      "gunner": 7,
+      "harvester": 8
+    },
+    {
+      "builder": 2,
+      "conveyor": 6,
+      "harvester": 3
+    }
+  ],
+  "fires": [
+    120,
+    2
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "barrier": 21,
+      "builder": 0,
+      "conveyor": 6,
+      "gunner": 16,
+      "harvester": 4
+    },
+    {
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 11,
+      "harvester": 5
+    }
+  ],
+  "game_number": 4,
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          9,
+          6
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          9,
+          18
+        ],
+        "team": 1
+      }
+    ],
+    "height": 26,
+    "width": 20
+  },
+  "map_name": "nordkap",
+  "match_id": "4a1647f6-1bb2-4520-bf61-96ed90a495b5",
+  "opponent_rank": 1,
+  "opponent_team_id": "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9",
+  "opponent_team_name": "Pivot",
+  "own_replay_team": 1,
+  "own_team_id": "0c1fea85-495c-41e3-bb30-f6665ddd2cd4",
+  "placements": [
+    {
+      "barrier": 2,
+      "builder": 6,
+      "conveyor": 20,
+      "gunner": 7,
+      "harvester": 8
+    },
+    {
+      "builder": 5,
+      "conveyor": 10,
+      "gunner": 5,
+      "harvester": 4
+    }
+  ],
+  "players": [
+    {
+      "ammo": 20,
+      "resources_collected": 1260,
+      "titanium": 44,
+      "titanium_collected": 1260
+    },
+    {
+      "ammo": 12,
+      "resources_collected": 220,
+      "titanium": 49,
+      "titanium_collected": 220
+    }
+  ],
+  "removals": [
+    {},
+    {
+      "builder": 3,
+      "conveyor": 4,
+      "gunner": 5,
+      "harvester": 1
+    }
+  ],
+  "replay_sha256": "3a84a9cb7719c2d1a84b025427bb954ca02bede1ecb3aaa5697c059ab4f34c87",
+  "turns": 121,
+  "winner": 0,
+  "winner_team_id": "20064efa-c6a9-4c46-acb7-3f7ea9f9b1c9",
+  "won": false
+}

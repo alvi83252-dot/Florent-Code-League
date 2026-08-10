@@ -1,0 +1,117 @@
+{
+  "candidate_replay_team": 1,
+  "candidate_side": "B",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T13:35:06+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_railguard_v2/45a4f592-d432-4ecd-b8f3-f067c6553252/game_1.replay26",
+  "final_counts": [
+    {
+      "barrier": 1,
+      "builder": 5,
+      "conveyor": 4,
+      "gunner": 10,
+      "harvester": 2
+    },
+    {
+      "builder": 4,
+      "gunner": 3,
+      "harvester": 1
+    }
+  ],
+  "fires": [
+    15,
+    6
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "barrier": 75,
+      "builder": 0,
+      "conveyor": 7,
+      "gunner": 4,
+      "harvester": 5
+    },
+    {
+      "builder": 0,
+      "conveyor": 16,
+      "gunner": 3,
+      "harvester": 12,
+      "sentinel": 2
+    }
+  ],
+  "game_number": 1,
+  "gate_job": "group-2-B",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          2,
+          2
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          6,
+          6
+        ],
+        "team": 1
+      }
+    ],
+    "height": 10,
+    "width": 10
+  },
+  "map_name": "fjordgate",
+  "match_id": "45a4f592-d432-4ecd-b8f3-f067c6553252",
+  "placements": [
+    {
+      "barrier": 2,
+      "builder": 5,
+      "conveyor": 9,
+      "gunner": 12,
+      "harvester": 2
+    },
+    {
+      "builder": 4,
+      "conveyor": 14,
+      "gunner": 4,
+      "harvester": 3,
+      "sentinel": 2
+    }
+  ],
+  "players": [
+    {
+      "ammo": 0,
+      "resources_collected": 2600,
+      "titanium": 17,
+      "titanium_collected": 2600
+    },
+    {
+      "ammo": 0,
+      "resources_collected": 180,
+      "titanium": 10,
+      "titanium_collected": 180
+    }
+  ],
+  "removals": [
+    {
+      "barrier": 1,
+      "conveyor": 5,
+      "gunner": 2
+    },
+    {
+      "conveyor": 14,
+      "gunner": 1,
+      "harvester": 2,
+      "sentinel": 2
+    }
+  ],
+  "turns": 1000,
+  "win_condition": "titanium_collected",
+  "winner": 0
+}

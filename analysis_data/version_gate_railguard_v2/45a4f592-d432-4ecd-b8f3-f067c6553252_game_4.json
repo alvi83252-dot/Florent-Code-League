@@ -1,0 +1,117 @@
+{
+  "candidate_replay_team": 1,
+  "candidate_side": "B",
+  "candidate_won": false,
+  "collected_at": "2026-08-07T13:35:09+00:00",
+  "file": "/home/pengen/Desktop/DCIM/stocholm_hackathon/real_matches/version_gate_railguard_v2/45a4f592-d432-4ecd-b8f3-f067c6553252/game_4.replay26",
+  "final_counts": [
+    {
+      "builder": 11,
+      "conveyor": 53,
+      "gunner": 7,
+      "harvester": 12,
+      "sentinel": 2
+    },
+    {
+      "builder": 2,
+      "conveyor": 21,
+      "gunner": 3,
+      "harvester": 1
+    }
+  ],
+  "fires": [
+    69,
+    40
+  ],
+  "first_core_damage": [
+    null,
+    null
+  ],
+  "first_placement": [
+    {
+      "builder": 0,
+      "conveyor": 5,
+      "gunner": 110,
+      "harvester": 3,
+      "sentinel": 487
+    },
+    {
+      "builder": 0,
+      "conveyor": 3,
+      "gunner": 22,
+      "harvester": 2
+    }
+  ],
+  "game_number": 4,
+  "gate_job": "group-2-B",
+  "map": {
+    "cores": [
+      {
+        "id": 1,
+        "position": [
+          0,
+          0
+        ],
+        "team": 0
+      },
+      {
+        "id": 2,
+        "position": [
+          14,
+          14
+        ],
+        "team": 1
+      }
+    ],
+    "height": 16,
+    "width": 16
+  },
+  "map_name": "jackpot",
+  "match_id": "45a4f592-d432-4ecd-b8f3-f067c6553252",
+  "placements": [
+    {
+      "builder": 12,
+      "conveyor": 74,
+      "gunner": 8,
+      "harvester": 17,
+      "sentinel": 2
+    },
+    {
+      "builder": 8,
+      "conveyor": 33,
+      "gunner": 5,
+      "harvester": 8
+    }
+  ],
+  "players": [
+    {
+      "ammo": 26,
+      "resources_collected": 8910,
+      "titanium": 4434,
+      "titanium_collected": 8910
+    },
+    {
+      "ammo": 8,
+      "resources_collected": 2240,
+      "titanium": 79,
+      "titanium_collected": 2240
+    }
+  ],
+  "removals": [
+    {
+      "builder": 1,
+      "conveyor": 21,
+      "gunner": 1,
+      "harvester": 5
+    },
+    {
+      "builder": 6,
+      "conveyor": 12,
+      "gunner": 2,
+      "harvester": 7
+    }
+  ],
+  "turns": 551,
+  "win_condition": "core_destroyed",
+  "winner": 0
+}
